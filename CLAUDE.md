@@ -11,7 +11,7 @@ Le plan des 45 vidéos est dans `scripts/PLAN.md`. Chaque vidéo a sa fiche dans
 - **Public :** commerçants, PME, artistes, personnalités et entrepreneurs d'Afrique francophone (Douala d'abord).
 - **Ton :** premium, sûr de lui, direct. On vouvoie le spectateur.
 - **Clients d'exemple :** toujours des marques **fictives** et locales (Boutique Élégance, Le Mboa Grill…). JAMAIS de vraie marque, de vrai logo ou de vraie interface (pas d'Amazon, Google, BMW, WhatsApp, Spotify, Apple, Revolut…). Les icônes d'applis sont génériques.
-- **Prix :** dans `src/config.ts`, jamais en dur. Valeurs par défaut, à confirmer par Giresse : `PRIX_PUB = "dès 25 000 FCFA"`, `PRIX_SITE = "dès 100 000 FCFA"`, `PRIX_APPLI = "sur devis"`, `DELAI_PUB = "24 h"`, `DELAI_SITE = "7 jours"`. Les chiffres « marketing » des démos (ventes, commandes, %) sont des exemples d'interface, jamais présentés comme les résultats d'un vrai client.
+- **Prix :** dans `src/config.ts`, jamais en dur. Tarifs confirmés par Giresse : tout commence à partir de 7 500 FCFA et le prix varie selon le projet. `PRIX_PUB = "dès 7 500 FCFA"`, `PRIX_SITE = "dès 7 500 FCFA"`, `PRIX_APPLI = "dès 7 500 FCFA, selon le projet"`. À l'oral : « dès sept mille cinq cents francs », `DELAI_PUB = "24 h"`, `DELAI_SITE = "7 jours"`. Les chiffres « marketing » des démos (ventes, commandes, %) sont des exemples d'interface, jamais présentés comme les résultats d'un vrai client.
 
 ## Format commun
 
