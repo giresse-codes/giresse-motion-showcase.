@@ -1,17 +1,46 @@
 # Bibliothèque de sons — Genesis Studio
 
-À télécharger une seule fois (Pixabay, Uppbeat ou YouTube Audio Library, libres de droits).
+À télécharger UNE SEULE FOIS, puis à réutiliser dans toutes les vidéos.
+Source conseillée : **pixabay.com/music** et **pixabay.com/sound-effects** (gratuit, sans attribution, usage commercial autorisé). Tape les mots-clés indiqués, écoute, prends le meilleur, renomme-le exactement comme ci-dessous et range-le dans le bon dossier.
 
-## musiques/
-- `minimal-premium.mp3` : électro minimaliste et élégante (G02, G03, G14)
-- `cinematique-grave.mp3` : nappes graves, montée épique (G10, G11, G45)
-- `tech-sombre.mp3` : beat sombre et moderne (G01, G04, G15, G16)
-- `chaleureux.mp3` : groove chaud et doux (G05, G06, G07, G12)
-- `ludique.mp3` : rythme léger et rebondissant (G08, G13)
+## sons/musiques/ (6 fichiers)
 
-## effets/
-- `whoosh.mp3`, `clic.mp3`, `ding.mp3`, `pop.mp3`, `impact-grave.mp3`, `clavier.mp3`, `notification.mp3`, `scan.mp3`, `pluie.mp3`
+| Fichier | Mots-clés à taper sur Pixabay Music | Ambiance | Styles |
+|---|---|---|---|
+| `afro-premium.mp3` | `afro house` ou `afrobeat instrumental` | Groove afro moderne, élégant, 110-120 BPM | G02, G07, G12, G16 |
+| `minimal-tech.mp3` | `minimal tech house` ou `corporate technology` | Électro propre, beat net, montée progressive | G01, G03, G14 |
+| `trap-sombre.mp3` | `dark trap beat` ou `phonk instrumental` | Basses lourdes, rythme sec, tension | G04, G11, G15 |
+| `cinematique.mp3` | `cinematic trailer epic` ou `dark cinematic` | Nappes graves, montée, gros impact final | G10, G45 |
+| `chaleureux.mp3` | `lofi chill` ou `warm acoustic upbeat` | Doux, chaleureux, lumineux | G05, G06, G09 |
+| `ludique.mp3` | `playful upbeat` ou `quirky pizzicato` | Léger, rebondissant, drôle | G08, G13 |
 
-## Présents dans le dépôt
-- `effets/whoosh.mp3`, `clic.mp3`, `pop.mp3`, `ding.mp3`, `impact-grave.mp3` : **remplaçants synthétisés** (ffmpeg) en attendant les vrais sons.
-- Musiques : **aucune pour l'instant**. Dès que `musiques/minimal-premium.mp3` est ajouté, Genesis #2 l'utilise automatiquement (15 % sous la voix, 25 % ensuite).
+Prends des morceaux d'au moins 60 secondes.
+
+## sons/effets/ (20 fichiers)
+
+| Fichier | Mots-clés à taper sur Pixabay Sound Effects | Quand il joue |
+|---|---|---|
+| `whoosh-rapide.mp3` | `whoosh fast` | Chaque changement de plan |
+| `whoosh-lent.mp3` | `whoosh cinematic` | Grands mouvements de caméra, rotations d'iPhone |
+| `swoosh-texte.mp3` | `swoosh short` | Un mot clé qui entre, un texte qui glisse |
+| `pop.mp3` | `pop bubble ui` | Une carte, une pastille ou une icône qui apparaît |
+| `clic.mp3` | `mouse click` | Un doigt ou un curseur qui appuie sur un bouton |
+| `clavier.mp3` | `keyboard typing` | Texte qui se tape (prompt, recherche, message) |
+| `notification.mp3` | `notification ding` | Notification iOS, message reçu |
+| `paiement.mp3` | `cash register` ou `coin success` | Paiement reçu, montant validé |
+| `succes.mp3` | `success chime ui` | Coche verte, « Confirmé ✓ », étape validée |
+| `tick.mp3` | `ui tick` ou `counter tick` | Chiffre qui compte (en boucle rapide) |
+| `riser.mp3` | `riser cinematic` (1 à 3 s) | Montée juste avant une révélation (logo, résultat) |
+| `impact.mp3` | `cinematic boom impact` | Révélation du logo, mot géant, gros chiffre final |
+| `bass-drop.mp3` | `bass drop` | Moment fort (la musique « tombe » sur le résultat) |
+| `toggle.mp3` | `switch toggle` | Interrupteur qui passe sur ON |
+| `scintillement.mp3` | `sparkle shimmer` | Lumière qui balaie un produit, éclat de bijou, étoile |
+| `glitch-doux.mp3` | `digital transition` | Code qui jaillit, données qui volent (G11, G13) |
+| `papier.mp3` | `paper rustle` | Feuille qui bouge, se plie (G12) |
+| `pluie.mp3` | `rain city night ambience` | Ambiance des scènes de nuit sous la pluie (G10) |
+| `ville.mp3` | `city ambience traffic` | Ambiance de rue, de carte, de livraison (G09) |
+| `scan.mp3` | `barcode scanner beep` | Scan de QR code, validation d'entrée |
+
+## Dépôt
+
+Envoie les fichiers dans le dépôt (`sons/musiques/` et `sons/effets/`). Si GitHub refuse un fichier trop lourd, compresse-le en MP3 128 kbps.
