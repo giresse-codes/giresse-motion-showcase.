@@ -79,12 +79,50 @@ Fond sombre, UI d'appli plein cadre avec **une seule couleur lumineuse** (vert `
 
 UNE seule voix off par vidéo, fournie par Giresse (ElevenLabs) dans `videos/genesis-<n>/voix.mp3`. Les balises entre crochets (`[posé]`, `[pause]`…) sont des indications de jeu : ne JAMAIS les afficher. Le visuel suit EXACTEMENT la voix : chaque phrase = un plan.
 
-## Images et sons
+## Images
 
 - Images communes : `public/commun/` (logo-genesis.png, iphone.png).
 - Images d'une vidéo : `public/genesis-<n>/` (noms indiqués dans la fiche, section « À télécharger »). Si une image manque, fais un remplaçant propre en code et dis-le-moi.
-- Musiques et effets : `sons/` (`musiques/`, `effets/`), décrits dans `sons/LISTE.md`. Ajoute à la liste les sons qui manquent et dis-le-moi.
-- Mixage : voix 100 %, effets 40-60 %, musique 15-25 % avec baisse automatique pendant que la voix parle.
+
+## Design sonore (OBLIGATOIRE : une vidéo sans musique ni effets est REFUSÉE)
+
+Le son, c'est la moitié de l'émotion. Une vidéo Genesis n'est JAMAIS neutre : la musique et les effets portent chaque mouvement. Les fichiers sont décrits dans `sons/LISTE.md` (`sons/musiques/`, `sons/effets/`).
+
+**Avant de rendre :** vérifie que la musique du style et les effets existent. S'il en manque, NE REND PAS la vidéo en silence : arrête-toi et donne-moi la liste exacte des fichiers manquants (nom + mots-clés Pixabay de `sons/LISTE.md`).
+
+**Musique (une par vidéo, selon le style) :**
+G01, G03, G14 → `minimal-tech.mp3` · G02, G07, G12, G16 → `afro-premium.mp3` · G04, G11, G15 → `trap-sombre.mp3` · G05, G06, G09 → `chaleureux.mp3` · G08, G13 → `ludique.mp3` · G10 → `cinematique.mp3`.
+- Elle démarre à l'image 0 (jamais de silence au début), avec un fondu d'entrée de 0,3 s.
+- **Les coupes tombent sur le beat** : détecte le tempo de la musique (BPM) et cale les changements de plan sur les temps forts.
+- Le moment fort de la vidéo (révélation du résultat ou du logo) tombe sur un drop ou un temps fort de la musique.
+- Fondu de sortie de 0,8 s sur l'image finale.
+
+**Effets (règles fixes, plan par plan) :**
+| Ce qui se passe à l'écran | Effet |
+|---|---|
+| Changement de plan | `whoosh-rapide` |
+| Rotation d'iPhone, grand mouvement de caméra | `whoosh-lent` |
+| Mot clé ou texte qui entre | `swoosh-texte` (pas sur chaque mot : 1 par phrase) |
+| Carte, pastille, icône qui apparaît | `pop` |
+| Bouton pressé, curseur qui clique | `clic` |
+| Texte qui se tape | `clavier` (calé sur les lettres) |
+| Notification, message reçu | `notification` |
+| Paiement reçu, montant validé | `paiement` |
+| Coche, « Confirmé ✓ », étape validée | `succes` |
+| Chiffre qui compte | `tick` en boucle, qui s'arrête pile avec le chiffre |
+| 1,5 s avant le logo ou le résultat | `riser` |
+| Logo, mot géant, gros chiffre final | `impact` (+ `bass-drop` si la musique le permet) |
+| Interrupteur sur ON | `toggle` |
+| Lumière qui balaie, éclat | `scintillement` |
+| Code qui jaillit, données qui volent | `glitch-doux` |
+| Papier qui bouge ou se plie (G12) | `papier` |
+| Scène de nuit sous la pluie (G10) | `pluie` en fond, 25 % |
+| Carte de la ville, livraison (G09) | `ville` en fond, 20 % |
+| QR code scanné | `scan` |
+
+**Mixage :** voix 100 % ; musique 35 % quand personne ne parle, 18 % sous la voix (baisse et remontée en 0,2 s, pas brutale) ; effets 55 à 75 % ; ambiances 20 à 25 %. Aucun effet ne doit couvrir un mot de la voix : décale-le de quelques images si besoin. Normalise le mix final autour de -14 LUFS (niveau TikTok).
+
+**Feuille de sons :** pour chaque vidéo, écris `videos/genesis-<n>/sons.md` (le temps, l'effet, ce qui se passe) avant le rendu, et montre-la-moi dans ton résumé.
 
 ## Commandes
 
@@ -93,9 +131,10 @@ Quand j'écris `#genesis 7` (ou « Genesis Studio #7 ») :
 1. Lis `scripts/genesis/7.md` (style, voix off, déroulé, images, légende).
 2. Récupère la voix dans `videos/genesis-7/voix.mp3` et calcule son timing mot à mot (whisper si disponible, sinon alignement sur le texte sans les balises).
 3. Crée la composition `Genesis7` en appliquant le style de la fiche, plan par plan, calé sur la voix. Réutilise les composants existants (`src/styles/<style>/`, `src/ui/`).
-4. Rends `out/genesis-7.mp4` et écris `videos/genesis-7/legende.txt` (hook, légende, hashtags).
-5. Vérifie le rendu (captures d'images clés), corrige, puis commit et push.
+4. Applique le design sonore (musique du style + effets plan par plan, feuille `videos/genesis-7/sons.md`). S'il manque des sons, arrête-toi et liste-les.
+5. Rends `out/genesis-7.mp4` et écris `videos/genesis-7/legende.txt` (hook, légende, hashtags).
+6. Vérifie le rendu (captures d'images clés ET niveau sonore : la musique et les effets doivent s'entendre), corrige, puis commit et push.
 
 ## Première tâche (une seule fois)
 
-Installe Remotion en TypeScript (avec `@remotion/three`, `@remotion/google-fonts`, `@remotion/media-utils`), crée `src/config.ts`, `src/ui/` (Logo de fin, iPhone, notification iOS, pastille, carte, texte mot par mot) et `src/styles/` (un dossier par style, rempli au fil des vidéos). Puis fais la vidéo `#genesis 1`.
+Installe Remotion en TypeScript (avec `@remotion/three`, `@remotion/google-fonts`, `@remotion/media-utils`), crée `src/config.ts`, `src/audio/` (un composant `Sfx` qui joue un effet à une image donnée, la musique avec baisse automatique sous la voix, la détection du tempo), `src/ui/` (Logo de fin, iPhone, notification iOS, pastille, carte, texte mot par mot) et `src/styles/` (un dossier par style, rempli au fil des vidéos). Puis fais la vidéo `#genesis 1`.
