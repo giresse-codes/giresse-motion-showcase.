@@ -1,11 +1,9 @@
 import React from "react";
 import {
   AbsoluteFill,
-  Audio,
   Freeze,
   Img,
   Sequence,
-  getStaticFiles,
   interpolate,
   staticFile,
   useCurrentFrame,
@@ -46,6 +44,7 @@ import {
   MaqMotion,
   MaqSite,
 } from "./Maquettes";
+import { SonsGenesis2 } from "./Sons";
 
 /* Découpage calé sur la voix (secondes, mesurées avec whisper : videos/genesis-2/timing.json) */
 const T = {
@@ -914,14 +913,6 @@ const Plan12: React.FC = () => {
   );
 };
 
-/* ---------------- Sons ---------------- */
-const MUSIQUE = "sons/musiques/minimal-premium.mp3";
-const Effet: React.FC<{ a: number; f: string; v?: number }> = ({ a, f, v = 0.5 }) => (
-  <Sequence from={s(a)} durationInFrames={s(1.5)} layout="none">
-    <Audio src={staticFile(`sons/effets/${f}.mp3`)} volume={v} />
-  </Sequence>
-);
-
 const PLANS: [number, number, React.FC][] = [
   [T.s1, T.s2, Plan1],
   [T.s2, T.s3, Plan2],
@@ -938,7 +929,6 @@ const PLANS: [number, number, React.FC][] = [
 
 export const Genesis2: React.FC = () => {
   const f = useCurrentFrame();
-  const musique = getStaticFiles().some((x) => x.name === MUSIQUE);
   return (
     <AbsoluteFill style={{ background: G03.fond }}>
       {f < G2_FIGE ? <Fond /> : <Freeze frame={G2_FIGE}><Fond /></Freeze>}
@@ -951,26 +941,7 @@ export const Genesis2: React.FC = () => {
         {f < G2_FIGE ? <Plan12 /> : <Freeze frame={G2_FIGE - s(T.s12)}><Plan12 /></Freeze>}
       </Sequence>
 
-      <Audio src={staticFile("videos/genesis-2/voix.mp3")} volume={1} />
-      {musique && (
-        <Audio
-          src={staticFile(MUSIQUE)}
-          volume={(fr) => (fr / 30 < T.finVoix ? 0.15 : 0.25)}
-        />
-      )}
-      <Effet a={1.1} f="pop" v={0.45} />
-      <Effet a={5.98} f="whoosh" v={0.55} />
-      <Effet a={9.12} f="impact-grave" v={0.5} />
-      <Effet a={10.56} f="clic" v={0.4} />
-      <Effet a={11.64} f="clic" v={0.4} />
-      <Effet a={12.4} f="clic" v={0.4} />
-      <Effet a={13.3} f="clic" v={0.4} />
-      <Effet a={16.7} f="pop" v={0.45} />
-      <Effet a={18.48} f="whoosh" v={0.4} />
-      <Effet a={19.62} f="clic" v={0.55} />
-      <Effet a={22.45} f="whoosh" v={0.55} />
-      <Effet a={26.48} f="ding" v={0.4} />
-      <Effet a={30.0} f="pop" v={0.45} />
+      <SonsGenesis2 dureeTotale={G2_DUREE} />
     </AbsoluteFill>
   );
 };

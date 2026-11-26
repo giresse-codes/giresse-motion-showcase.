@@ -44,3 +44,9 @@ Prends des morceaux d'au moins 60 secondes.
 ## Dépôt
 
 Envoie les fichiers dans le dépôt (`sons/musiques/` et `sons/effets/`). Si GitHub refuse un fichier trop lourd, compresse-le en MP3 128 kbps.
+
+## État de la bibliothèque (fournie par Giresse le 26/11/2026)
+Toutes les musiques et tous les effets sont présents. Les effets ont été normalisés (pic à −3 dBFS) et `pluie.mp3` coupé à 90 s.
+- Musiques : `minimal-tech` (Digital Reality), `afro-premium` (afro instrumental), `trap-sombre` (dark trap), `cinematique` (epic hollywood trailer), `chaleureux` (warm acoustic), `ludique` (sneaky quirky).
+- ⚠️ `scintillement.mp3` est un **remplaçant synthétisé** (pas de fichier fourni) : à remplacer par un vrai `sparkle shimmer`.
+- `tick.mp3` est un tic-tac d'horloge (1 tic / 0,25 s) : on le joue en ×2 pour les compteurs.
