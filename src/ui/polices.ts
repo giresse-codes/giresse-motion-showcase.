@@ -1,5 +1,5 @@
 import { continueRender, delayRender } from "remotion";
-import { INTER_WOFF2, SERIF_WOFF2 } from "./polices-data";
+import { INTER_WOFF2, OSWALD_WOFF2, SERIF_WOFF2 } from "./polices-data";
 
 /**
  * Polices embarquées (copies de public/commun/polices) : le rendu ne dépend
@@ -7,6 +7,7 @@ import { INTER_WOFF2, SERIF_WOFF2 } from "./polices-data";
  */
 export const INTER = "Inter";
 export const SERIF = "Instrument Serif";
+export const OSWALD = "Oswald"; // majuscules condensées (G10, G11)
 
 const buffer = (b64: string) => {
   const bin = atob(b64);
@@ -32,3 +33,4 @@ const charger = (famille: string, b64: string, desc: FontFaceDescriptors) => {
 
 charger(INTER, INTER_WOFF2, { weight: "100 900", style: "normal" });
 charger(SERIF, SERIF_WOFF2, { weight: "400", style: "italic" });
+charger(OSWALD, OSWALD_WOFF2, { weight: "200 700", style: "normal" });

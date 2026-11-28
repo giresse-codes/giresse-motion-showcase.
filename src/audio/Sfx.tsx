@@ -1,7 +1,7 @@
 import React from "react";
 import { Audio, Sequence, interpolate, staticFile } from "remotion";
 import { FPS } from "../config";
-import type { MotVoix } from "./temps";
+import type { MotVoix } from "../ui/temps";
 
 /**
  * Instant (s) du « coup » dans chaque fichier de sons/effets : l'effet est

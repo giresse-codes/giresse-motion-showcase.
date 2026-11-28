@@ -2,7 +2,7 @@ import React from "react";
 import { Audio, staticFile } from "remotion";
 import timing from "../../../videos/genesis-2/timing.json";
 import { FPS } from "../../config";
-import { Coup, Effet, Musique } from "../../ui/Son";
+import { Coup, Effet, Musique } from "../../audio/Sfx";
 import type { MotVoix } from "../../ui/temps";
 
 /**
