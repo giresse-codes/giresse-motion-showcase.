@@ -4,6 +4,7 @@ import { FPS, HAUTEUR, LARGEUR } from "./config";
 import { G2_DUREE, Genesis2 } from "./videos/genesis2/Genesis2";
 import { G3_DUREE, Genesis3, Genesis3Produit } from "./videos/genesis3/Genesis3";
 import { G4_DUREE, Genesis4 } from "./videos/genesis4/Genesis4";
+import { G5_DUREE, Genesis5 } from "./videos/genesis5/Genesis5";
 
 export const Root: React.FC = () => (
   <>
@@ -11,5 +12,6 @@ export const Root: React.FC = () => (
     <Composition id="Genesis3" component={Genesis3} durationInFrames={G3_DUREE} fps={FPS} width={LARGEUR} height={HAUTEUR} />
     <Composition id="Genesis3Produit" component={Genesis3Produit} durationInFrames={1} fps={FPS} width={LARGEUR} height={HAUTEUR} />
     <Composition id="Genesis4" component={Genesis4} durationInFrames={G4_DUREE} fps={FPS} width={LARGEUR} height={HAUTEUR} />
+    <Composition id="Genesis5" component={Genesis5} durationInFrames={G5_DUREE} fps={FPS} width={LARGEUR} height={HAUTEUR} />
   </>
 );
