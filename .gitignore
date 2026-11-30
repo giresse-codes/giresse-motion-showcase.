@@ -3,3 +3,4 @@ out/*.png
 .DS_Store
 out/check/
 out/genesis-3-brut.mp4
+out/*-brut.mp4
