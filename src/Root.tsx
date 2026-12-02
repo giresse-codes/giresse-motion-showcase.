@@ -6,6 +6,7 @@ import { G3_DUREE, Genesis3, Genesis3Produit } from "./videos/genesis3/Genesis3"
 import { G4_DUREE, Genesis4 } from "./videos/genesis4/Genesis4";
 import { G5_DUREE, Genesis5 } from "./videos/genesis5/Genesis5";
 import { G6_DUREE, Genesis6 } from "./videos/genesis6/Genesis6";
+import { PROMO_DUREE, PromoGenesis } from "./videos/promo/Promo";
 
 export const Root: React.FC = () => (
   <>
@@ -15,5 +16,7 @@ export const Root: React.FC = () => (
     <Composition id="Genesis4" component={Genesis4} durationInFrames={G4_DUREE} fps={FPS} width={LARGEUR} height={HAUTEUR} />
     <Composition id="Genesis5" component={Genesis5} durationInFrames={G5_DUREE} fps={FPS} width={LARGEUR} height={HAUTEUR} />
     <Composition id="Genesis6" component={Genesis6} durationInFrames={G6_DUREE} fps={FPS} width={LARGEUR} height={HAUTEUR} />
+    <Composition id="PromoVertical" component={PromoGenesis} durationInFrames={PROMO_DUREE} fps={FPS} width={1080} height={1920} />
+    <Composition id="PromoHorizontal" component={PromoGenesis} durationInFrames={PROMO_DUREE} fps={FPS} width={1920} height={1080} />
   </>
 );
