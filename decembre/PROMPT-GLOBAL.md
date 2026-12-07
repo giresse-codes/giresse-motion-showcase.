@@ -18,7 +18,9 @@ Le diagnostic de la version 1 (ratée) et les vrais problèmes des clients y son
   - Toujours en FCFA.
 - **Logo :** `public/commun/logo-genesis.png` (monogramme G et S, gris, taupe, noir doux). Jamais recoloré ni déformé. Le **monogramme seul** (`public/promo/monogramme.png`) est visible en petit dans un coin **dès 0 s** (60 à 70 % d'opacité) jusqu'à la moitié de la vidéo. **Jamais d'intro avec le logo en grand.**
 - **Ton :** sûr de lui, concret, jamais arrogant. FR : on vouvoie le client. EN : « you », phrases courtes.
-- **Exemples clients :** marques **fictives** et crédibles (pas de noms clichés). JAMAIS de vraie marque, de vrai logo ni de vraie interface (pas de WhatsApp, Google, Apple, Instagram…) : icônes et écrans génériques (bulle verte stylisée, barre de recherche neutre).
+- **Engagements de Genesis (confirmés) :** avant de commencer, récapitulatif écrit sur WhatsApp : ce qui est livré, date de la première version, retouches incluses, paiement (vidéo : 50 % avant, 50 % à la livraison ; site : acompte puis paiement par étape livrée), propriété (une fois payé, tout est au client, domaine et hébergement à son nom). Les fichiers de projet (code) restent à Genesis sauf option.
+- **Vrais travaux :** les réalisations de Giresse pour JP Service Express Urbaine, Djam's Real Estate et MIDIGRAD peuvent être montrées, **avec l'accord écrit du client** (message WhatsApp gardé).
+- **Exemples clients :** sinon, marques **fictives** et crédibles (pas de noms clichés). JAMAIS de grande marque extérieure, de vrai logo ni de vraie interface (pas de WhatsApp, Google, Apple, Instagram…) : icônes et écrans génériques (bulle verte stylisée, barre de recherche neutre).
 - **Aucun faux résultat** (« ce client a fait +300 % »), **aucun faux témoignage**, **aucune promesse non confirmée** (délai, retouches, paiement en deux fois) : ces points sont marqués « À CONFIRMER PAR GIRESSE » dans la fiche, et la vidéo ne sort pas tant que ce n'est pas validé.
 
 ## 2. Le contexte : DÉCEMBRE

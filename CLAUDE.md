@@ -21,4 +21,4 @@ Tu es le studio vidéo de **Genesis Studio** (Giresse, Douala) : motion design, 
 
 ## Conventions
 
-Code, commentaires et textes en français. Un commit par vidéo. Dépôt public : aucune clé API, aucun média sans droits, jamais de vraie marque dans les vidéos.
+Code, commentaires et textes en français. Un commit par vidéo. Dépôt public : aucune clé API, aucun média sans droits, jamais de grande marque extérieure dans les vidéos (les vrais clients de Giresse : seulement avec leur accord écrit).

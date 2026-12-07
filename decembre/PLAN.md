@@ -15,7 +15,7 @@ Langues : 15 FR · 15 EN · 15 MIX. Prix : vidéo pub **dès 7 500 FCFA** ; site
 | 5 | Ven 11 · 7 h | EN | Beaucoup de vues, aucune vente | Radiographie d'une pub ratée · noir + cyan radiologie | "12,000 views. Zero orders. Let's X-ray it." |
 | 6 | Ven 11 · 19 h | MIX | Le menu de fêtes envoyé en PDF flou que personne n'ouvre | Menu-vidéo gourmand, plats en typo · bordeaux + crème + doré | « Votre menu de Noël en PDF ? Nobody opens that. » |
 | 7 | Sam 12 · 7 h | FR | Les acheteurs se méfient : faux comptes, arnaques | Enquête : dossier avec indices · kraft + noir + surligneur orange | « Vos clients se demandent si vous êtes une arnaque. » |
-| 8 | Sam 12 · 19 h | EN | « Mes photos sont nulles, je ne peux pas faire de pub » | POV créateur, écran filmé, de 3 photos floues à une pub finie · pièce sombre, lumière d'écran | "3 blurry photos. 3 hours. Watch." |
+| 8 | Sam 12 · 19 h | EN | « Mes photos sont nulles, je ne peux pas faire de pub » | POV créateur, écran filmé, de 3 photos floues à une pub finie · pièce sombre, lumière d'écran | "3 blurry photos. One morning. Watch." |
 | 9 | Dim 13 · 7 h | MIX | Logo pixellisé récupéré sur WhatsApp | Zoom macro dans les pixels, reconstruction · blanc clinique + bleu encre | « Zoom sur votre logo. » → "Yeah… we need to talk." |
 | 10 | Dim 13 · 19 h | FR | Introuvable quand on cherche la boutique en ligne | Défi en direct au spectateur, barre de recherche · vert forêt + blanc | « Cherchez le nom de votre boutique sur internet. Maintenant. » |
 | 11 | Lun 14 · 7 h | EN | Répondre aux mêmes questions à 2 h du matin (automatisation, sur devis) | Horloge géante jour/nuit · indigo + ambre de lampe | "2:14 AM. Still answering 'Is it available?'" |
@@ -46,12 +46,12 @@ Langues : 15 FR · 15 EN · 15 MIX. Prix : vidéo pub **dès 7 500 FCFA** ; site
 | 36 | Sam 26 · 19 h | MIX | Papeterie : la rentrée de janvier arrive, rien n'est prêt | Fournitures en vue de dessus · jaune crayon + bleu cahier | « La rentrée de janvier arrive. Your ad isn't ready. » |
 | 37 | Dim 27 · 7 h | FR | Fidéliser : offrir aux clients le bilan 2026 de la boutique | Diapos de bilan de l'année · orange + bleu | « Et si vos clients recevaient le bilan 2026 de votre boutique ? » |
 | 38 | Dim 27 · 19 h | EN | Vendre sans savoir ce qui se vend (tableau de bord, sur devis) | Course de barres · graphite + vert menthe | "Quick question: what was your best seller this month?" |
-| 39 | Lun 28 · 7 h | MIX | Prouver le sérieux de Genesis avec de vrais chiffres (à fournir) | Bilan Genesis 2026 · gris, taupe, blanc | « Genesis Studio 2026. The real numbers. » |
+| 39 | Lun 28 · 7 h | MIX | Prouver le sérieux de Genesis : vrais chiffres et vrais travaux (JP Service, Djam's Real Estate, MIDIGRAD, avec accord écrit) | Bilan Genesis 2026 · gris, taupe, blanc | « Genesis Studio 2026. The real numbers. » |
 | 40 | Lun 28 · 19 h | FR | Une belle vidéo ne suffit pas, il faut des clients | Affiche-citation éditoriale · blanc + noir + taupe | « Un client m'a dit : "Je ne veux pas une belle vidéo." » |
 | 41 | Mar 29 · 7 h | EN | Un site qui perd le visiteur en 5 secondes (sur devis) | Compte à rebours sur un site qui défile · blanc + bleu électrique | "You have 5 seconds. Then they leave." |
 | 42 | Mar 29 · 19 h | MIX | La résolution « poster tous les jours » qui épuise sans vendre | Post-it de résolutions barrés · jaune post-it + gris | « Résolution 2027 : poster tous les jours. Bad idea. » |
 | 43 | Mer 30 · 7 h | FR | Le 2 janvier, les clients reviennent : rien n'est prêt (sur devis) | Téléphone qui vibre sur une table · bois + blanc | « Le 2 janvier, votre téléphone va sonner. Vous serez prêt ? » |
-| 44 | Mer 30 · 19 h | EN | Faire confiance à un studio jeune : l'histoire vraie (À CONFIRMER) | Carnet de croquis animé · crayon sur papier | "I started Genesis Studio with one laptop." |
+| 44 | Mer 30 · 19 h | EN | Faire confiance à un studio jeune : l'histoire vraie de Giresse et ses vrais travaux (accord écrit des clients) | Carnet de croquis animé · crayon sur papier | "I started Genesis Studio with one laptop." |
 | 45 | Jeu 31 · 7 h | MIX | Entrer en 2027 avec une marque qui bouge | Décompte 10 → 0 · noir + confettis | « 10, 9, 8… Your brand, moving in 2027. » |
 
 **Rappels :** le hook ne se simplifie jamais · clients d'exemple fictifs · aucun faux résultat · tout engagement non confirmé est marqué « À CONFIRMER PAR GIRESSE ».
