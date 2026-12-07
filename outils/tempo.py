@@ -1,6 +1,6 @@
 """Détection du tempo et des drops d'une musique (librosa).
 
-usage : python3 outils/tempo.py sons/musiques/trap-sombre.mp3 [sortie.json]
+usage : python3 outils/tempo.py sons/banque/musiques/trap-sombre.mp3 [sortie.json]
 Affiche le BPM, les premiers temps, et les « retours de basse » (drops) :
 instants où les basses reviennent après au moins 0,6 s de coupure.
 """

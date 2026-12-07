@@ -4,7 +4,7 @@ import { FPS } from "../config";
 import type { MotVoix } from "../ui/temps";
 
 /**
- * Instant (s) du « coup » dans chaque fichier de sons/effets : l'effet est
+ * Instant (s) du « coup » dans chaque fichier de sons/banque/effets : l'effet est
  * démarré plus tôt pour que son pic tombe pile sur l'événement à l'écran.
  */
 export const PIC: Record<string, number> = {
@@ -30,7 +30,7 @@ export const PIC: Record<string, number> = {
 
 export type Coup = {
   t: number; // instant (s) de l'événement à l'écran
-  e: string; // nom du fichier dans sons/effets (sans .mp3)
+  e: string; // nom du fichier dans sons/banque/effets (sans .mp3)
   v?: number; // volume (0.55 à 0.75)
   duree?: number; // durée max jouée (s), coupée avec un fondu court
   vitesse?: number; // playbackRate
@@ -47,7 +47,7 @@ export const Effet: React.FC<{ c: Coup }> = ({ c }) => {
   return (
     <Sequence from={from} durationInFrames={dur} layout="none">
       <Audio
-        src={staticFile(`sons/effets/${c.e}.mp3`)}
+        src={staticFile(`sons/banque/effets/${c.e}.mp3`)}
         startFrom={Math.round(saute * FPS)}
         playbackRate={vit}
         volume={(f) =>
@@ -96,6 +96,6 @@ export const Musique: React.FC<{
     return base * entree * sortie;
   };
   return (
-    <Audio src={staticFile(`sons/musiques/${fichier}`)} startFrom={Math.round(depuis * FPS)} volume={vol} />
+    <Audio src={staticFile(`sons/banque/musiques/${fichier}`)} startFrom={Math.round(depuis * FPS)} volume={vol} />
   );
 };

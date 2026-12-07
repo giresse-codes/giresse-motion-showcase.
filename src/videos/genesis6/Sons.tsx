@@ -48,7 +48,7 @@ const Ville: React.FC = () => {
   return (
     <Sequence from={s(3.35)} durationInFrames={d} layout="none">
       <Audio
-        src={staticFile("sons/effets/ville.mp3")}
+        src={staticFile("sons/banque/ambiances/ville.mp3")}
         loop
         volume={(f) => 0.2 * interpolate(f, [0, 10, d - 10, d], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
       />
