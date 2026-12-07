@@ -1,12 +1,12 @@
 import React from "react";
 import { Audio, staticFile } from "remotion";
-import timing from "../../../videos/genesis-2/timing.json";
+import timing from "../../../videos/novembre/genesis-2/timing.json";
 import { FPS } from "../../config";
 import { Coup, Effet, Musique } from "../../audio/Sfx";
 import type { MotVoix } from "../../ui/temps";
 
 /**
- * Design sonore Genesis #2 (voir videos/genesis-2/sons.md).
+ * Design sonore Genesis #2 (voir videos/novembre/genesis-2/sons.md).
  * Musique minimal-tech (117,5 BPM) lue depuis 36,25 s : le drop du morceau
  * (62,6 s) tombe sur la révélation du logo final (26,45 s), et la cassure
  * qui le précède (24,4 → 26,4 s) laisse la place au riser.
@@ -69,7 +69,7 @@ export const G2_COUPS: Coup[] = [
 
 export const SonsGenesis2: React.FC<{ dureeTotale: number }> = ({ dureeTotale }) => (
   <>
-    <Audio src={staticFile("videos/genesis-2/voix.mp3")} volume={1} />
+    <Audio src={staticFile("videos/novembre/genesis-2/voix.mp3")} volume={1} />
     <Musique
       fichier="minimal-tech.mp3"
       depuis={G2_MUSIQUE_DEPUIS}

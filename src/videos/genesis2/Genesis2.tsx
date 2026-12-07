@@ -46,7 +46,7 @@ import {
 } from "./Maquettes";
 import { SonsGenesis2 } from "./Sons";
 
-/* Découpage calé sur la voix (secondes, mesurées avec whisper : videos/genesis-2/timing.json) */
+/* Découpage calé sur la voix (secondes, mesurées avec whisper : videos/novembre/genesis-2/timing.json) */
 const T = {
   s1: 0,
   s2: 2.1,

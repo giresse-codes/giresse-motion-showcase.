@@ -31,6 +31,8 @@ export const PIC: Record<string, number> = {
   erreur: 0.6,
   "whoosh-cinema": 2.45,
   ping: 0.33,
+  "impact-grave-2": 0.02,
+  etincelle: 0.02,
 };
 
 export type Coup = {
