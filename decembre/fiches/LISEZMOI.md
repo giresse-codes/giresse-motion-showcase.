@@ -1,3 +1,6 @@
-# Fiches Genesis : en réécriture (version 2)
+# Fiches Genesis — version 2
 
-Les anciennes fiches sont dans `archives-v1/`. **Ne pas les produire** : les prix y sont faux (7 500 FCFA concerne uniquement la vidéo publicitaire ; sites, applis et automatisation sont sur devis).
+- Fiches 1 à 10 : écrites (test), à valider par Giresse avant production.
+- Fiches 11 à 45 : à écrire après validation, d'après `decembre/PLAN.md`.
+- Anciennes fiches : `decembre/archives-v1/` (prix faux, ne pas produire).
+- Les points marqués « À CONFIRMER PAR GIRESSE » bloquent la publication tant qu'ils ne sont pas validés.

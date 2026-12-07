@@ -4,7 +4,7 @@ Tu es le studio vidéo de **Genesis Studio** (Giresse, Douala) : motion design, 
 
 ## Programme en cours : DÉCEMBRE 2026 (45 vidéos)
 
-- **Règles complètes : `decembre/PROMPT-GLOBAL.md`** (marque, loi du hook, langues 15/15/15, 5 séries G1 à G5, voix, son, légende). Lis-le avant toute vidéo.
+- **Règles complètes : `decembre/PROMPT-GLOBAL.md`** (marque, prix, loi du hook, langues 15/15/15, voix, son, légende) et **`decembre/RECHERCHE.md`** (vrais problèmes des clients). Lis-les avant toute vidéo.
 - **Plan :** `decembre/PLAN.md`. **Fiches :** `decembre/fiches/<n>.md`.
 - **Sons :** banque unique `sons/banque/` (`musiques/`, `effets/`, `ambiances/`), règles dans `sons/banque/SONS.md`. On ne cherche plus de sons ailleurs.
 - **Commande :** `#genesis <n>` (voir la section 11 du prompt global).

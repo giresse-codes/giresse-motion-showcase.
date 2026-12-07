@@ -5,8 +5,10 @@ export const WHATSAPP_LIEN = "wa.me/237673236084";
 export const VILLE = "Douala";
 
 export const PRIX_PUB = "dès 7 500 FCFA";
-export const PRIX_SITE = "dès 7 500 FCFA";
-export const PRIX_APPLI = "dès 7 500 FCFA, selon le projet";
+// 7 500 FCFA concerne UNIQUEMENT la vidéo publicitaire. Sites, applis et automatisation : sur devis.
+export const PRIX_SITE = "sur devis";
+export const PRIX_APPLI = "sur devis";
+export const PRIX_AUTOMATISATION = "sur devis";
 export const PRIX_ORAL = "dès sept mille cinq cents francs";
 export const DELAI_PUB = "24 h";
 export const DELAI_SITE = "7 jours";
