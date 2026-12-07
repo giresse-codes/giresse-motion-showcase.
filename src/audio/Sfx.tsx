@@ -26,6 +26,11 @@ export const PIC: Record<string, number> = {
   "glitch-doux": 0.22,
   papier: 0.35,
   scan: 0.01,
+  "impact-grave-1": 0.05,
+  frappe: 0.45,
+  erreur: 0.6,
+  "whoosh-cinema": 2.45,
+  ping: 0.33,
 };
 
 export type Coup = {

@@ -5,6 +5,7 @@ export const WHATSAPP_LIEN = "wa.me/237673236084";
 export const VILLE = "Douala";
 
 export const PRIX_PUB = "dès 7 500 FCFA";
+export const PRIX_PUB_MONTANT = 7500; // pour les compteurs animés (FCFA)
 // 7 500 FCFA concerne UNIQUEMENT la vidéo publicitaire. Sites, applis et automatisation : sur devis.
 export const PRIX_SITE = "sur devis";
 export const PRIX_APPLI = "sur devis";
