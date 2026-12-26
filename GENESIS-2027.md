@@ -1,6 +1,6 @@
 # Genesis Studio 2027
 
-Nouveau départ. Ce fichier remplace tous les anciens plans et toutes les anciennes fiches. On écrit le prompt d'une vidéo au moment de la produire, une semaine à la fois, d'après les tendances du moment.
+Nouveau départ. Ce fichier remplace tous les anciens plans et toutes les anciennes fiches. On prépare une semaine à la fois, d'après les tendances du moment.
 
 ## Règles
 
@@ -37,9 +37,9 @@ Seulement quand la vidéo en a besoin. Chaque plan est rangé dans `public/banqu
 | 3 | Mardi 29 | 13:00 | MIX | She asked at 9:02 pm. Vous avez répondu le lendemain. | Une bulle de message attend dans une boutique vide. L'horloge s'emballe, la bulle vieillit, puis une autre boutique répond. On montre la page qui répond toute seule la nuit. | Tic-tac qui accélère, puis silence. | Sans Veo |
 | 4 | Mardi 29 | 20:00 | FR | Il y a une erreur dans cette pub. Elle fait fuir vos clients. | Une pub de baskets superbe, vraiment superbe. On la rejoue trois fois avant de révéler l'erreur : personne ne sait comment commander. | Effet jeu télé, buzzer, puis révélation. | Veo : V003, basket en couleur |
 | 5 | Mercredi 30 | 13:00 | EN | This shop closed at 6. It sold until midnight. | Une rue en 3D. Les rideaux tombent partout, sauf une vitrine qui reste allumée : son site. Les commandes sortent par la fenêtre. | Ambiance de rue, notifications espacées. | Sans Veo |
-| 6 | Mercredi 30 | 20:00 | MIX | We made an ad for a brand that doesn't exist. Devinez ce qu'elle vend. | Couleurs, matière, éclaboussures : le public devine avant la fin. Le produit n'apparaît qu'à la dernière image, un jus de mangue. | Percussions liquides, montée, coupure. | Veo : V004, jus et éclaboussure |
-| 7 | Jeudi 31 | 13:00 | FR | Citez une seule de vos publications de 2026. | Un an de publications défile à toute vitesse sur un mur, puis tout s'arrête. Il n'en reste qu'une, celle qui bougeait. | Son de bilan d'année, défilement de papier. | Sans Veo |
-| 8 | Jeudi 31 | 18:00 | EN | Two stands. Same product. Only one has a queue. | Deux stands identiques vus du ciel, une foule miniature en 3D. On change une seule chose sur le stand vide et la foule traverse. | Foule qui change de côté dans les écouteurs. | Sans Veo |
+| 6 | Mercredi 30 | 20:00 | MIX | We made an ad for a brand that doesn't exist. Devinez ce qu'elle vend. | Couleurs, matière, éclaboussures : le public devine avant la fin. Le produit n'apparaît qu'à la dernière image, un jus de mangue. | Percussions liquides, montée, coupure. | Veo : V004 et V006, le jus |
+| 7 | Jeudi 31 | 13:00 | FR | Citez une seule de vos publications de 2026. | Un an de publications défile à toute vitesse sur un mur, puis tout s'arrête. Il n'en reste qu'une, celle où il se passait quelque chose. | Son de bilan d'année, défilement de papier. | Sans Veo |
+| 8 | Jeudi 31 | 18:00 | EN | Two stands. Same doughnuts. Only one has a queue. | Deux stands identiques vus du ciel, une foule miniature en 3D. On déplace un beignet géant et la foule traverse. | Foule qui change de côté dans les écouteurs. | Sans Veo |
 | 9 | Vendredi 1er | 13:00 | MIX | New year. Même flyer ? | Le flyer de l'an dernier est collé au mur. Il se décolle, se plie, sort du cadre et devient une pub qui marche toute seule. | Papier, puis beat de fête. | Sans Veo |
 | 10 | Vendredi 1er | 20:00 | FR | Coupez le son. Maintenant, remettez-le. | La même scène deux fois, muette puis sonore. Le public joue avec son propre téléphone. | Tout le sujet est là : bruitages très proches. | Réutilise V002 et V004 |
 | 11 | Samedi 2 | 15:00 | EN | Watch a website build itself in 40 seconds. | Un écran blanc. Les blocs tombent, s'empilent, prennent couleur, et on finit par commander sur le site terminé. | Chaque bloc tombe sur un temps. | Sans Veo |
@@ -47,7 +47,7 @@ Seulement quand la vidéo en a besoin. Chaque plan est rangé dans `public/banqu
 | 13 | Dimanche 3 | 9:00 | FR | Votre client vous cherche. Il vient de trouver votre voisin. | Un point avance sur une carte en 3D, passe devant votre porte et entre chez le concurrent, parce que lui apparaît dans la recherche. | Pas dans la rue, puis clochette de porte. | Sans Veo |
 | 14 | Dimanche 3 | 20:00 | EN | Give us the most boring object you own. | Un seau en plastique reçoit une bande-annonce de cinéma. On finit par demander l'objet suivant en commentaire : la semaine d'après part de leurs réponses. | Bande-annonce épique pour un seau. | Veo : V005, le seau |
 
-## Vidéo 1
+## Vidéo 1 : Ce burger n'existe pas. Vous avez faim quand même.
 
 ### Voix off
 ```
@@ -124,4 +124,1057 @@ Rends deux fichiers : out/g27-01.mp4 (complet) et out/g27-01-sans-musique.mp4 (v
 
 AVANT DE ME LE DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. Le burger doit occuper l'écran dès la première image, chaque texte se lire en une seconde, et rien ne doit passer sous les boutons TikTok. Corrige, écris videos/g27-01/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 2 : Your ad has 3 seconds. You spent them on your logo.
+
+### Voix off
+```
+[dry, amused] Your ad has three seconds. You just spent them on your logo.
+
+[playful] Watch. Two ads. Same hair salon, same song, same day. Left side: a logo spins. It sparkles. It spins some more. [flat] And… everyone's gone.
+
+[quicker] Right side. No logo. Just a woman at the mirror, and only half her hair is done. [whispering] You're still here, aren't you? You want to see the other half.
+
+[warm] People stay when something isn't finished. Your logo is finished. It's been finished for years.
+
+[curious] So let's fix the left one. Take the logo, move it to the end. [small laugh] It'll survive. Now open on the messy part: the before, the mistake, the thing about to fall.
+
+[confident] Here comes the same thumb. It slows down. It stops.
+
+[slow, satisfied] And there it is. The other half.
+
+[friendly] Now show your logo. This time, they'll read it.
+
+[inviting] Send us the ad you've got. We'll find its first three seconds. We're on WhatsApp.
+```
+### Consigne de voix
+Female voice, early 30s, natural American English, dry humour, close to the mic. She sounds like a friend watching over your shoulder. Quick, then a real slowdown on the whispered part.
+
+### Légende
+```
+Your logo can wait. Your customer won't ⏱️
+Which side did you watch?
+
+#videoads #smallbusiness #marketingtips #hairsalon #motiondesign
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 2, « Your ad has 3 seconds. You spent them on your logo. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-02/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Aucun plan Veo : toutes les images sont faites en code.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2702, dossier src/videos/g27/v02/. Textes à l'écran : en anglais.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. "three seconds" : écran coupé en deux dès l'image 0, les deux pubs jouent déjà. Un chrono 3, 2, 1 énorme au centre. Texte : YOUR AD HAS 3 SECONDS.
+2. "on your logo" : le logo de gauche (salon fictif « Maison Lila ») grossit jusqu'à écraser le chrono.
+3. "It spins some more" : à gauche, des dizaines de pouces glissent vers le haut, la moitié gauche se vide et devient grise.
+4. "a woman at the mirror" : la moitié droite prend tout l'écran. Femme illustrée vue de dos, le visage n'est jamais visible. La moitié gauche de sa coiffure est défaite, l'autre est en tresses parfaites. La caméra tourne lentement.
+5. "You want to see" : elle commence à se retourner, arrêt net. Texte : WAIT…
+6. "People stay" : une barre de chargement bloquée à 90 %, un puzzle auquel il manque une pièce, une tasse au bord d'une table. Un objet par moitié de phrase.
+7. "Take the logo" : on revient à la pub de gauche vue comme une ligne de montage. Une main attrape le bloc logo et le dépose à la fin.
+8. "Here comes the same thumb" : le pouce arrive, ralentit, s'arrête, se pose.
+9. "The other half" : la coiffure terminée apparaît en entier, tour complet de la caméra. C'est la plus belle image de la vidéo.
+10. "show your logo" : le logo du salon, petit et propre. Texte : NOW THEY READ IT.
+11. "Send us" : logo Genesis Studio + WhatsApp.
+
+COULEURS
+Rose vif et crème pour le salon, vert sapin pour la ligne de montage. La moitié gauche perd sa couleur au plan 3.
+
+SON
+Pioche seulement dans sons/banque/. minimal-tech.mp3. À gauche, le son est étouffé comme derrière un mur. À droite, il est clair. Musique coupée sur le chuchotement. Mix final à -14 LUFS. Rends deux fichiers : out/g27-02.mp4 (complet) et out/g27-02-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-02/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 3 : She asked at 9:02 pm. Vous avez répondu le lendemain.
+
+### Voix off
+```
+[low, intriguing] She asked at nine-oh-two pm. [sec] Vous avez répondu le lendemain.
+
+[conteuse] Vingt et une heures deux. Elle est dans son canapé. Elle a vu votre robe, elle la veut pour samedi. Elle écrit : « Bonsoir, vous l'avez en bleu ? »
+
+[quiet] Nine ten. Nothing. Nine twenty-five. She checks again. Still nothing.
+
+[amusée] Vous, vous dormez. C'est normal, vous avez travaillé toute la journée.
+
+[tense] Nine thirty-one. She opens another page. [vite] Et là, quelqu'un répond. « Oui, en bleu. Quelle taille ? »
+
+[flat] Nine thirty-four. Sold. Just not by you.
+
+[grimace] Le matin, vous écrivez « Bonjour, oui, disponible ». Et elle vous laisse en vu.
+
+[brighter] So here's what we build: a page that knows your sizes, your colours and your stock. It answers while you sleep.
+
+[chaleureuse] On rejoue la scène. Vingt et une heures deux : « Vous l'avez en bleu ? » Vingt et une heures deux : « Oui. Je vous la garde ? »
+
+[smiling] Good night.
+
+[complice] Dites-nous sur WhatsApp ce que vos clients demandent le plus souvent. [rire] Promis, on répond.
+```
+### Consigne de voix
+Voix de femme, 30 ans, parfaitement bilingue, sans accent marqué dans les deux langues. Elle raconte une petite histoire du soir, avec de l'humour. Elle change de langue sans changer de voix.
+
+### Légende
+```
+21 h 02, elle voulait l'acheter 💙
+Vous répondez en combien de temps, honnêtement ?
+
+#boutiqueenligne #siteweb #entrepreneur #smallbusiness #cameroun
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 3, « She asked at 9:02 pm. Vous avez répondu le lendemain. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-03/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Aucun plan Veo : toutes les images sont faites en code.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2703, dossier src/videos/g27/v03/. Textes à l'écran : dans la langue de la phrase dite à ce moment.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. "She asked" : boutique de robes en 3D, la nuit, vue à travers la vitrine. Une bulle de message lumineuse frappe la vitre dès l'image 0. Texte : 9:02 PM.
+2. « le lendemain » : le soleil se lève d'un coup, la bulle est couverte de poussière. Texte : 9 H 14.
+3. « Elle est dans son canapé » : retour à la nuit. Coupe d'un salon façon maison de poupée, silhouette de dos, robe bleue sur son écran.
+4. "Nothing" : une grande horloge murale tourne, la bulle attend sur le comptoir et tape du pied.
+5. « Vous dormez » : l'étage au-dessus de la boutique, une couette qui monte et descend.
+6. "another page" : la rue pivote, une deuxième boutique s'allume. La réponse part comme un avion en papier.
+7. "Sold" : un panneau SOLD tombe sur la robe bleue de l'autre boutique.
+8. « elle vous laisse en vu » : deux petites coches, puis une mouche se pose dessus.
+9. "what we build" : la vitrine devient une page de boutique. Tailles, couleurs et stock se rangent comme sur des cintres.
+10. « On rejoue » : même plan que le 1. Cette fois la bulle entre, une réponse sort dans la même seconde. Texte : 21:02 ET 21:02.
+11. "Good night" : la lampe de chevet s'éteint, la vitrine reste allumée.
+12. « Dites-nous » : logo Genesis Studio + WhatsApp.
+
+COULEURS
+Bleu nuit chaud, lumière ambre, robe bleu électrique. Le matin est rose pâle. Bulles de message génériques.
+
+SON
+Pioche seulement dans sons/banque/. Aucune musique jusqu'à "what we build", seulement tick.mp3 qui accélère. Ensuite chaleureux.mp3, très bas. Mix final à -14 LUFS. Rends deux fichiers : out/g27-03.mp4 (complet) et out/g27-03-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-03/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 4 : Il y a une erreur dans cette pub. Elle fait fuir vos clients.
+
+### Voix off
+```
+[défi, sourire] Il y a une erreur dans cette pub. Elle fait fuir vos clients. Vous avez trois essais.
+
+[jeu télé] Premier passage. Regardez bien. [pause] La basket tourne, la lumière glisse, la semelle rebondit. [taquin] Alors ? La couleur ? Non.
+
+[plus vite] Deuxième passage. Oubliez la chaussure, regardez autour. [pause] La musique ? Non plus. Le montage ? Il est propre.
+
+[suspense] Dernier passage. Cette fois, imaginez que vous la voulez. Vous connaissez déjà votre pointure. [pause] Et maintenant ? Vous faites quoi ?
+
+[silence] [sec] Voilà. Vous ne savez pas.
+
+[direct] Aucun numéro, aucune adresse, même pas un « écrivez-nous ». La pub vous a donné envie, et elle est partie sans vous dire où aller.
+
+[vif] On corrige ? Une phrase, à la fin. Trois secondes. [pause] Là. Maintenant, vous savez.
+
+[chaleureux] Allez voir votre dernière publication. Si l'erreur y est, envoyez-la-nous sur WhatsApp.
+
+[clin d'œil] Vous voyez ? Une phrase, et vous savez où aller.
+```
+### Consigne de voix
+Voix d'homme, 35 ans, animateur de jeu qui s'amuse vraiment. Il taquine, il laisse le temps de chercher. Sur « Et maintenant ? », il redevient calme.
+
+### Légende
+```
+Vous l'avez trouvée au combientième passage ? 👟
+Soyez honnête en commentaire.
+
+#publicite #videopub #marketingdigital #sneakers #entrepreneur
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 4, « Il y a une erreur dans cette pub. Elle fait fuir vos clients. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-04/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V003-basket-couleur.mp4
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2704, dossier src/videos/g27/v04/. Textes à l'écran : en français.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. « Il y a une erreur » : V003 plein écran dès l'image 0, avec un cadre rouge qui cherche partout sur l'image. Texte : TROUVEZ L'ERREUR.
+2. « trois essais » : trois gros points jaunes en haut, sous la zone de sécurité.
+3. « Premier passage » : V003 en entier, sans rien par-dessus. À « Non », buzzer, un point s'éteint.
+4. « Deuxième passage » : V003 recadré plus large, dans un décor de rue en code. Des loupes inspectent la musique, puis le montage. Buzzer, deuxième point éteint.
+5. « Dernier passage » : V003 au ralenti. La basket avance vers nous jusqu'à être à portée de main.
+6. « Vous faites quoi ? » : la pub se termine, image vide couleur menthe. On reste devant le vide pendant le silence. Un petit curseur clignote.
+7. « Aucun numéro » : trois formes vides en pointillés apparaissent là où il devrait y avoir un numéro, une adresse, une phrase.
+8. « On corrige » : la fin de la pub se rejoue. Une phrase s'écrit : « Écrivez-nous, on vous garde votre pointure. » Les trois points se rallument en vert.
+9. « Allez voir » : un fil de publications génériques, le cadre du début les scanne une à une.
+10. « envoyez-la-nous » : logo Genesis Studio + WhatsApp, bien visible, jusqu'à la fin.
+
+COULEURS
+Menthe, corail et jaune. Le cadre qui cherche est rouge et disparaît dès que l'erreur est trouvée.
+
+SON
+Pioche seulement dans sons/banque/. ludique.mp3. erreur.mp3 pour les buzzers, succes.mp3 à la correction. Silence total au plan 6. Mix final à -14 LUFS. Rends deux fichiers : out/g27-04.mp4 (complet) et out/g27-04-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-04/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 5 : This shop closed at 6. It sold until midnight.
+
+### Voix off
+```
+[storyteller] This shop closed at six. It sold until midnight.
+
+[curious] Nobody stayed late. The lights are off, the shutter's down, and the owner is having dinner with her kids.
+
+[playful] Seven fifteen. A guy on a bus buys a lamp. Eight forty. Someone in another country orders two. Ten oh five. A woman who can't sleep gets the last one in green.
+
+[quiet] And the street? Empty. Every other shop went dark at six, and stayed dark.
+
+[warm] This one just has a second window. A website. You see the lamp. You turn it around. You pick your colour, you pay, and you go back to your evening.
+
+[soft] Morning. She unlocks the door. The orders are already on the counter. [smiling] She makes coffee first.
+
+[curious] So what would your shop sell tonight, if it didn't have to close?
+
+[inviting] Tell us on WhatsApp. We'll build the window.
+```
+### Consigne de voix
+Male voice, 40s, warm storyteller, natural British or neutral English. Bedtime-story calm with a smile. He enjoys every small detail.
+
+### Légende
+```
+The shutter was down. The orders weren't 🌙
+What would your shop sell tonight?
+
+#onlinestore #webdesign #smallbusiness #ecommerce #shopowner
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 5, « This shop closed at 6. It sold until midnight. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-05/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Aucun plan Veo : toutes les images sont faites en code.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2705, dossier src/videos/g27/v05/. Textes à l'écran : en anglais.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. "closed at six" : rue miniature en 3D, vue de face. Tous les rideaux de fer tombent l'un après l'autre dès l'image 0, comme des dominos. Texte : CLOSED AT 6.
+2. "until midnight" : une seule vitrine se rallume, orange vif. Texte : SOLD UNTIL MIDNIGHT.
+3. "having dinner" : la caméra monte à l'étage, une famille en silhouettes autour d'une table.
+4. "a guy on a bus" : un bus traverse, une lampe jaune sort de la vitrine et saute par la fenêtre du bus.
+5. "another country" : la rue se plie comme une carte postale, deux lampes s'envolent avec un timbre.
+6. "in green" : une chambre sombre en haut d'un immeuble, une lampe verte s'y allume.
+7. "And the street?" : plan très large, toute la rue noire, une seule fenêtre orange.
+8. "A website" : la caméra entre dans la vitrine, qui devient une page de boutique. On tourne la lampe, on change trois fois sa couleur, on commande.
+9. "Morning" : lumière du matin, la porte s'ouvre, une pile de commandes attend. Une tasse se pose à côté.
+10. "tonight" : toute la rue dans la nuit, une vitrine vide au centre. Texte : YOUR SHOP?
+11. "Tell us" : la vitrine s'allume avec le logo Genesis Studio + WhatsApp.
+
+COULEURS
+Rue en bleu et prune, vitrine orange, lampes jaune, corail et verte. Le matin est pêche et ciel clair.
+
+SON
+Pioche seulement dans sons/banque/. ambiance-ville.mp3 basse, paiement.mp3 pour chaque vente, chaleureux.mp3 à partir du plan 8. Mix final à -14 LUFS. Rends deux fichiers : out/g27-05.mp4 (complet) et out/g27-05-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-05/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 6 : We made an ad for a brand that doesn't exist. Devinez ce qu'elle vend.
+
+### Voix off
+```
+[mysterious, smiling] We made an ad for a brand that doesn't exist. [joueuse] Devinez ce qu'elle vend.
+
+[slow] First clue. It's cold. [frisson] Très froid. Vous voyez les gouttes ?
+
+[curious] Second clue. It's orange. [taquine] Non, pas une orange. Ce serait trop facile.
+
+[plus vite] Troisième indice. Ça coule, ça colle aux doigts, et quand on était petits, on en avait partout sur le tee-shirt.
+
+[whispering] Someone in the comments already knows.
+
+[ça monte] Dernier indice. Écoutez. [pause] [joyful] Mango! Du jus de mangue !
+
+[amused] You just watched a whole ad… for a brand that doesn't exist. [rire] Et personne ne vous a forcé.
+
+[confident] You stayed for the answer.
+
+[chaleureuse] Votre produit aussi peut se faire deviner. Envoyez-nous une photo sur WhatsApp, et on cache la réponse.
+
+[playful] And the brand name? Pick one in the comments.
+```
+### Consigne de voix
+Voix de femme, 25 ans, bilingue, joueuse, elle s'amuse à faire deviner. Elle rit vraiment sur la fin. Même énergie en anglais et en français.
+
+### Légende
+```
+Vous aviez deviné avant la fin ? 🥭
+Name this brand in the comments.
+
+#motiondesign #videopub #juice #branding #publicite
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 6, « We made an ad for a brand that doesn't exist. Devinez ce qu'elle vend. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-06/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V004-jus-eclaboussure.mp4
+- public/banque-veo/V006-jus-matiere.mp4
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2706, dossier src/videos/g27/v06/. Textes à l'écran : dans la langue de la phrase dite à ce moment.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. "We made an ad" : V006 plein écran dès l'image 0, matière orange en mouvement, impossible à identifier. Texte : THIS BRAND DOESN'T EXIST.
+2. « Devinez » : la matière se referme en un rond au centre d'un fond turquoise, comme un trou de serrure. Texte : DEVINEZ.
+3. "It's cold" : le trou de serrure montre un très gros plan des gouttes sur le verre (recadrage serré de V004). Texte : INDICE 1.
+4. "It's orange" : tout l'écran devient orange. Une orange en 3D arrive, un gros X la barre, elle roule dehors.
+5. « Ça coule » : V006 de nouveau, plus serré. Un tee-shirt blanc dessiné reçoit trois taches.
+6. "in the comments" : des bulles de réponses défilent : ABRICOT ? MIEL ? PEINTURE ? Aucune n'est juste.
+7. « Écoutez » : écran turquoise vide, on entend seulement le liquide et les glaçons.
+8. "Mango!" : V004 en entier, plein écran, éclaboussure au moment exact du mot. Texte : JUS DE MANGUE !
+9. "You just watched" : la vidéo se rembobine en accéléré jusqu'au premier plan.
+10. « Votre produit aussi » : le trou de serrure revient, sur une forme cachée sous un tissu.
+11. « Envoyez-nous » : logo Genesis Studio + WhatsApp, puis une étiquette vide. Texte : NAME IT.
+
+COULEURS
+Turquoise et orange, avec un peu de blanc. Rien d'autre.
+
+SON
+Pioche seulement dans sons/banque/. Percussions légères tirées de ludique.mp3, coupées net au plan 7. Le son de V004 passe au premier plan au plan 8. Mix final à -14 LUFS. Rends deux fichiers : out/g27-06.mp4 (complet) et out/g27-06-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-06/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 7 : Citez une seule de vos publications de 2026.
+
+### Voix off
+```
+[direct, sourire] Citez une seule de vos publications de 2026. [pause] Une seule. Prenez votre temps.
+
+[faussement gentil] Allez, je vous aide. Il y a eu la photo du produit sur la table. Et la photo du produit… sur l'autre table. Il y a eu « Bonne fête à toutes les mamans ». Et « Nous sommes ouverts ».
+
+[accélère] Janvier, février, mars, ça défile, avril, mai, l'été, la rentrée, décembre. [stop] Attendez.
+
+[doux] Revenez en arrière. Celle-là.
+
+[curieux] Quinze secondes, un peu floues. Quelqu'un rit derrière la caméra. Vous emballez une commande trop vite, et le ruban vous explose dans les mains.
+
+[amusé] Vous aviez hésité à la publier. Et c'est la seule dont vos clients vous ont reparlé.
+
+[posé] Il s'y passait quelque chose. On voulait voir la suite.
+
+[élan] Alors en 2027, gardez le ruban. Et laissez les tables tranquilles. [rire] Elles ont eu leur année.
+
+[chaleureux] Pour vos prochaines vidéos, on est sur WhatsApp. Et dites-nous en commentaire : la vôtre, c'était laquelle ?
+```
+### Consigne de voix
+Voix d'homme, 30 ans, copain un peu moqueur mais tendre. Il parle vite pendant le défilé des mois, puis s'arrête net et s'adoucit.
+
+### Légende
+```
+La photo du produit sur la table. Encore. 🎀
+Votre seule publication mémorable de 2026, c'était laquelle ?
+
+#bilan2026 #entrepreneur #communitymanager #publicite #marketing
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 7, « Citez une seule de vos publications de 2026. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-07/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Aucun plan Veo : toutes les images sont faites en code.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2707, dossier src/videos/g27/v07/. Textes à l'écran : en français.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. « Citez une seule » : un mur immense couvert de centaines de petites publications génériques, la caméra le survole déjà à toute vitesse à l'image 0. Texte : CITEZ-EN UNE.
+2. « Prenez votre temps » : arrêt brutal. Toutes les vignettes sont floues. Un point d'interrogation pousse au milieu.
+3. « sur la table » : une vignette grandit : un pot sur une table. Puis une autre, le même pot, une autre table. Coupe comique, exactement le même cadrage.
+4. « Bonne fête » : deux affiches tièdes, fleurs et police fatiguée, puis un panneau OUVERT.
+5. « Janvier, février » : un éphéméride géant s'effeuille, une page par mois, les vignettes tombent comme de la pluie de papier.
+6. « Attendez » : tout se fige en l'air. Une seule vignette bouge encore, tout au fond.
+7. « Celle-là » : la caméra traverse les papiers suspendus jusqu'à elle.
+8. « le ruban » : la scène prend tout l'écran, illustrée : un comptoir, deux mains, un ruban rose qui part comme un ressort et envahit l'image.
+9. « vos clients » : des petites bulles de rire entourent la scène.
+10. « gardez le ruban » : le ruban s'échappe et écrit 2027 en 3D, d'un seul trait.
+11. « Pour vos prochaines vidéos » : le ruban fait un nœud autour du logo Genesis Studio + WhatsApp.
+
+COULEURS
+Mur beige et gris bleu, volontairement fade. Le ruban est fuchsia et apporte toute la couleur.
+
+SON
+Pioche seulement dans sons/banque/. papier.mp3 pour les feuilles, tick.mp3 pour les mois. Pas de musique avant « Celle-là », puis afro-premium.mp3 bas. Mix final à -14 LUFS. Rends deux fichiers : out/g27-07.mp4 (complet) et out/g27-07-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-07/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 8 : Two stands. Same doughnuts. Only one has a queue.
+
+### Voix off
+```
+[hushed commentator] Two stands. Same doughnuts. Only one has a queue.
+
+[amused] Same recipe, by the way. They're sisters.
+
+[observing] Left side, eleven people waiting. Right side… one pigeon.
+
+[curious] So what's going on? The smell? It's the same. The smile? Hers is actually nicer.
+
+[leaning in] Come down to street level. On the right you see a table, a cloth and a box. Is it food? Is it phone chargers? Nobody knows, so nobody stops.
+
+[impressed] On the left: one giant doughnut, turning above the stand, dropping sugar like snow.
+
+[quick] Let's test it. We take the big doughnut. We move it to the right. [pause]
+
+[excited] Here they come. One. Three. Oh, they're crossing the road! [laugh] Even the pigeon is confused.
+
+[warm] Online, your page is the stand. People walk past fast. They stop for what they understand in one look.
+
+[inviting] Show us yours on WhatsApp. We'll hang the doughnut.
+```
+### Consigne de voix
+Male voice, 40s, sports commentator whispering at a golf match, then losing his calm. Natural English. Very funny because he takes it seriously.
+
+### Légende
+```
+Even the pigeon is confused 🍩
+Which stand does your page look like?
+
+#smallbusiness #marketingtips #foodbusiness #3danimation #videoads
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 8, « Two stands. Same doughnuts. Only one has a queue. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-08/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Aucun plan Veo : toutes les images sont faites en code.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2708, dossier src/videos/g27/v08/. Textes à l'écran : en anglais.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. "Two stands" : place vue du ciel en 3D, foule miniature déjà en marche à l'image 0. Deux stands, une seule file. Texte : SAME DOUGHNUTS.
+2. "They're sisters" : les deux vendeuses, même tablier, se regardent de côté.
+3. "one pigeon" : zoom brutal sur le pigeon, seul devant le stand de droite. Texte : 11 VS 1 PIGEON.
+4. "The smell?" : deux nuages d'odeur identiques, puis deux sourires, celui de droite est plus grand.
+5. "street level" : la caméra plonge à hauteur de passant. On marche devant le stand de droite : une nappe, une boîte fermée.
+6. "phone chargers" : au-dessus de la boîte, des points d'interrogation, un chargeur, un poisson, une chaussette.
+7. "giant doughnut" : à gauche, un beignet rose géant tourne et lâche du sucre qui tombe devant l'objectif.
+8. "We move it" : retour vue du ciel. Une grue de chantier miniature transporte le beignet. Silence, la foule lève la tête.
+9. "Here they come" : la foule se retourne d'un bloc et traverse. Compteur géant : 1, 3, 9, 20.
+10. "the pigeon" : le pigeon reste au milieu de la route et regarde des deux côtés.
+11. "your page is the stand" : le stand se plie et devient un écran de téléphone, la foule passe devant.
+12. "Show us yours" : la grue accroche le logo Genesis Studio + WhatsApp.
+
+COULEURS
+Place jaune paille, un stand bleu ciel, un stand vert, beignet rose vif. Foule multicolore.
+
+SON
+Pioche seulement dans sons/banque/. foule.mp3 qui passe d'une oreille à l'autre avec la file. Pas de musique avant la grue, puis ludique.mp3. Mix final à -14 LUFS. Rends deux fichiers : out/g27-08.mp4 (complet) et out/g27-08-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-08/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 9 : New year. Même flyer ?
+
+### Voix off
+```
+[teasing] New year. [sec] Même flyer ?
+
+[le flyer, fatigué] Bonjour. C'est moi, le flyer. Je suis collé ici depuis mars.
+
+[tired] I've seen rain. I've seen sun. Someone put gum on my phone number.
+
+[las] Les gens passent. Ils me regardent comme on regarde un mur.
+
+[curious] But last night, something happened. Minuit. Le feu d'artifice. Et là… mon coin s'est décollé.
+
+[amazed] I moved! [stupéfait] J'ai bougé !
+
+[ça monte] Alors j'ai tiré. One arm. Un deuxième. Le poisson que j'ai sur le ventre depuis mars s'est mis à griller pour de vrai.
+
+[proud] And people stopped! Une dame a sorti son téléphone. Un petit a crié : « Maman, regarde ! »
+
+[tendre] Même papier, même poisson. Same number, minus the gum.
+
+[smiling] They call me a video now.
+
+[voix normale, chaleureuse] Vous avez un flyer qui s'ennuie ? Envoyez-le-nous sur WhatsApp. On le réveille.
+
+[wink] Happy New Year.
+```
+### Consigne de voix
+Voix d'homme, 45 ans, bilingue. Il joue un flyer fatigué, grognon et attachant, puis de plus en plus vivant. Sur la dernière phrase en français, il reprend sa voix normale.
+
+### Légende
+```
+Il est collé là depuis mars 😅
+Montrez-nous votre plus vieux flyer.
+
+#bonneannee #flyer #motiondesign #restaurant #smallbusiness
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 9, « New year. Même flyer ? ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-09/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Aucun plan Veo : toutes les images sont faites en code.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2709, dossier src/videos/g27/v09/. Textes à l'écran : dans la langue de la phrase dite à ce moment.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. "New year" : explosion de feu d'artifice plein écran à l'image 0, puis zoom arrière brutal : ce n'est qu'un reflet sur un vieux mur. Texte : NEW YEAR.
+2. « Même flyer ? » : un flyer délavé de restaurant de poisson (nom fictif « Chez Mado »), un peu déchiré. Texte : MÊME FLYER ?
+3. « C'est moi » : le flyer cligne des yeux, deux plis du papier. Il ne bouge que ça.
+4. "rain, sun" : la pluie, le soleil, le chewing-gum rose s'écrasent dessus, trois plans d'une seconde.
+5. « Les gens passent » : des ombres de passants, vues depuis le mur. Aucune ne s'arrête.
+6. « mon coin » : très gros plan, le coin du papier se soulève. Lumière du feu d'artifice dessous.
+7. "I moved!" : le papier se cambre, se plie en bonhomme, tire sur ses bras.
+8. « Le poisson » : le poisson imprimé gonfle, sort du papier en relief, grille, fume. Les couleurs reviennent.
+9. "people stopped" : les ombres s'arrêtent, se retournent, des téléphones se lèvent.
+10. "minus the gum" : le chewing-gum saute, un numéro fictif caché derrière un pli apparaît à moitié.
+11. "a video now" : le flyer sort du mur et du cadre, il danse devant un fond jaune.
+12. « Envoyez-le-nous » : il se replie en enveloppe et s'ouvre sur le logo Genesis Studio + WhatsApp.
+
+COULEURS
+Mur gris vert et papier délavé, puis bleu mer, citron et rouge vif dès que le flyer bouge.
+
+SON
+Pioche seulement dans sons/banque/. papier.mp3 pour chaque mouvement, feu d'artifice avec bass-drop.mp3, afro-premium.mp3 à partir du plan 7. Mix final à -14 LUFS. Rends deux fichiers : out/g27-09.mp4 (complet) et out/g27-09-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-09/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 10 : Coupez le son. Maintenant, remettez-le.
+
+### Voix off
+```
+[complice] Coupez le son. Oui, vous. Coupez.
+
+[tout près] Vous revoilà. [chuchoté] Vous entendez ? Ça grille juste à côté de vous.
+
+[calme] Il y a quelques secondes, c'était la même image. Le même fromage. Vous avez regardé poliment.
+
+[gourmand] Maintenant, écoutez la plaque. [pause] Votre ventre a compris avant vous.
+
+[joueur] On recommence. Un verre. [pause] Muet, c'est un verre. [pause] Avec les glaçons, c'est l'été.
+
+[amusé] Et ça ? Aucune image. [pause] Un clavier. Une notification. [soupir] Vous venez de voir un bureau, un lundi matin. Je n'ai rien montré.
+
+[posé] Votre produit a une voix, lui aussi. Souvent, on met une musique par-dessus, et on ne l'entend plus.
+
+[curieux] Le vôtre, il fait quel bruit ? Un zip, un bouchon, des ciseaux, un moteur ?
+
+[chaleureux] Dites-le en commentaire. Ou enregistrez-le et envoyez-le-nous sur WhatsApp. On construit la pub autour.
+```
+### Consigne de voix
+Voix d'homme, 30 ans, très proche du micro, presque dans l'oreille. Calme, joueur. Il chuchote sans forcer et laisse de vrais silences.
+
+### Légende
+```
+Remettez le son. Maintenant. 🔊
+Votre produit, il fait quel bruit ?
+
+#sounddesign #videopub #motiondesign #asmr #publicite
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 10, « Coupez le son. Maintenant, remettez-le. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-10/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V002-burger-fromage-corail.mp4
+- public/banque-veo/V004-jus-eclaboussure.mp4
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2710, dossier src/videos/g27/v10/. Textes à l'écran : en français.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. « Coupez le son » : V002 plein écran dès l'image 0. Texte immense : COUPEZ LE SON.
+2. Après « Coupez. », insère 6 secondes de silence total dans la voix. V002 continue, muet. Textes seuls, l'un après l'autre : ENCORE UN PEU. / C'EST JOLI, NON ? / REMETTEZ LE SON.
+3. « Vous revoilà » : le grésillement de V002 revient d'un coup, très proche. Une onde sonore corail part du fromage.
+4. « La même image » : l'écran se coupe en deux, V002 deux fois. À gauche MUET, à droite SONORE. Seul le côté droit vibre avec le son.
+5. « écoutez la plaque » : zoom très lent dans le fromage, rien d'autre.
+6. « Un verre » : V004 muet, image un peu terne. À « l'été », le son arrive et les couleurs deviennent franches.
+7. « Aucune image » : écran bleu uni. Chaque bruit dessine une seule ligne blanche : des touches, une cloche, une tasse. La pièce apparaît peu à peu, au trait.
+8. « une voix, lui aussi » : une nappe de musique épaisse recouvre l'écran comme une couverture et étouffe le petit son. Puis on la retire.
+9. « quel bruit ? » : zip, bouchon, ciseaux, moteur, un objet par mot, chacun trace son onde.
+10. « envoyez-le-nous » : une onde vocale devient le logo Genesis Studio + WhatsApp.
+
+COULEURS
+Corail, puis turquoise, puis bleu uni. Une couleur par son.
+
+SON
+Pioche seulement dans sons/banque/. Aucune musique, sauf au plan 8. Tout repose sur le son de V002 et V004, clavier.mp3, notification.mp3 et papier.mp3. Pas de version sans musique : un seul fichier. Mix final à -14 LUFS. Rends un seul fichier : out/g27-10.mp4.
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-10/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 11 : Watch a website build itself in 40 seconds.
+
+### Voix off
+```
+[excited, quick] Watch a website build itself in forty seconds. Start the clock.
+
+[brisk] White page. Nothing. First block: the photo. Boom. Big, because people look before they read.
+
+[quick] One sentence. What you sell, and where you are. [dry] Nobody came for your life story.
+
+[brisk] A button. No, bigger. There. A thumb has to hit it on a moving bus.
+
+[playful] Colours: yours, straight from your sign. Fonts: readable ones, please.
+
+[faster] Products drop in. One, two, six. Tap one, it opens. Size, colour, add.
+
+[quick] Squeeze it down to a phone. [satisfied] Look at that. Nothing broke.
+
+[tense] Ten seconds. Payment? In. Map? In. Opening hours? In.
+
+[breath] And… open.
+
+[laughing, relaxed] Okay, honestly? Yours will take us longer than forty seconds. We ask questions first. We test it on old phones.
+
+[soft] But the moment your first order comes in? That part feels exactly like this.
+
+[inviting] Tell us what you sell. We're on WhatsApp.
+```
+### Consigne de voix
+Male voice, late 20s, fast and cheerful, natural English, like a chef cooking against the clock. He relaxes completely after "open".
+
+### Légende
+```
+40 seconds. We counted ⏱️
+What would your website sell?
+
+#webdesign #websitedesign #smallbusiness #webdeveloper #motiondesign
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 11, « Watch a website build itself in 40 seconds. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-11/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Aucun plan Veo : toutes les images sont faites en code.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2711, dossier src/videos/g27/v11/. Textes à l'écran : en anglais.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. "Watch a website" : une page blanche en relief tombe du ciel et claque au sol, image 0. Un chrono énorme affiche 40. Texte : 40 SECONDS.
+2. "Start the clock" : le chrono part. C'est un vrai chrono, en secondes réelles. Il doit atteindre 0 sur le mot "open". Règle les silences de la voix pour y arriver. Si l'écart dépasse 4 secondes, préviens-moi.
+3. "the photo" : une photo de plante en pot dessinée en code tombe et rebondit, la page tremble. Le site est celui d'une jardinerie fictive, « Racine ».
+4. "One sentence" : la phrase s'emboîte : PLANTS THAT SURVIVE YOU. Un long paragraphe essaie d'entrer, il est éjecté.
+5. "A button" : un bouton minuscule gonfle deux fois. Un pouce tente de l'atteindre dans un bus qui saute.
+6. "Colours" : un seau de vert et un seau de rose se renversent sur la page.
+7. "Products drop in" : six plantes tombent dans leurs cases, une s'ouvre, tourne, change de pot.
+8. "Squeeze it down" : deux mains compriment la page comme un accordéon, elle devient un téléphone, tout se range.
+9. "Ten seconds" : écran rouge clair, trois pièces s'enclenchent sur les trois "In".
+10. "open" : tout s'arrête. Le site brille, un ruban tombe. Texte : OPEN.
+11. "honestly" : l'envers du décor : une table, un vieux téléphone rayé, une liste de questions cochées.
+12. "first order" : une seule notification, au centre, dans le silence.
+13. "Tell us" : logo Genesis Studio + WhatsApp.
+
+COULEURS
+Blanc, vert plante, rose et terre. Rouge clair seulement pendant les dix dernières secondes.
+
+SON
+Pioche seulement dans sons/banque/. minimal-tech.mp3, chaque bloc tombe sur un temps. tick.mp3 pour les dix dernières secondes. Silence avant la notification. Mix final à -14 LUFS. Rends deux fichiers : out/g27-11.mp4 (complet) et out/g27-11-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-11/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 12 : Everybody saw it. Personne ne s'en souvient.
+
+### Voix off
+```
+[spooky, playful] Everybody saw it. [chuchoté] Personne ne s'en souvient.
+
+[conteuse] On l'appelle… la pub fantôme.
+
+[low] She walks through your screen every day. Vous l'avez croisée ce matin, entre un chat et une recette. [taquine] C'était pour quelle marque ? [pause] Voilà.
+
+[funny] She has a nice photo. A nice font. « Qualité et satisfaction. » And nobody home.
+
+[enquêtrice] Pour la reconnaître, cachez le logo. If it could be selling shoes, or insurance, or yoghurt… c'est un fantôme.
+
+[tendre] La pauvre. Elle aimerait bien qu'on la voie.
+
+[brighter] So let's give her a body. Une basket. Un geste : elle saute dans une flaque. And one line only she could say: « J'ai fait trois mariages et un déménagement. »
+
+[amazed] Look! On la voit !
+
+[chaleureuse] Ce soir, faites le test sur votre dernière pub. Cachez le logo.
+
+[smiling] And if you see a ghost… écrivez-nous sur WhatsApp. On n'a pas peur.
+```
+### Consigne de voix
+Voix de femme, 35 ans, bilingue. Elle raconte une histoire de fantôme à des enfants : mystérieuse, drôle, jamais effrayante. Elle s'attendrit pour le fantôme.
+
+### Légende
+```
+Cachez le logo de votre dernière pub. On reconnaît encore ? 👻
+Dites-nous la vérité.
+
+#publicite #branding #marketingdigital #videopub #smallbusiness
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 12, « Everybody saw it. Personne ne s'en souvient. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-12/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V003-basket-couleur.mp4
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2712, dossier src/videos/g27/v12/. Textes à l'écran : dans la langue de la phrase dite à ce moment.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. "Everybody saw it" : un fantôme en drap, mignon et transparent, traverse l'écran vers nous à l'image 0. Une foule le regarde passer. Texte : EVERYBODY SAW IT.
+2. « Personne ne s'en souvient » : la foule se retourne vers nous et hausse les épaules, toute ensemble.
+3. « la pub fantôme » : titre façon générique de dessin animé, lettres qui se cachent derrière un arbre. Texte : LA PUB FANTÔME.
+4. "every day" : un fil de publications génériques. Un chat, une recette, et entre les deux, une case où passe le drap.
+5. « quelle marque ? » : la case se vide. Trois secondes de rien, un grillon.
+6. "nobody home" : on soulève le drap : en dessous, une affiche tiède. On soulève l'affiche : rien.
+7. « cachez le logo » : une main pose un doigt sur le logo. L'affiche devient tour à tour chaussures, assurance, yaourt. Elle marche à chaque fois, et c'est le problème.
+8. « La pauvre » : le fantôme est assis sur un banc, seul.
+9. "give her a body" : le drap tombe sur V003. La basket prend forme dessous, puis le drap s'envole.
+10. « une flaque » : la basket saute, éclaboussure en code au premier plan. La phrase s'affiche en petit, comme une bulle.
+11. « On la voit ! » : la même foule qu'au plan 1, cette fois tous les bras en l'air.
+12. « écrivez-nous » : le fantôme sort de derrière le logo Genesis Studio + WhatsApp et fait coucou.
+
+COULEURS
+Lilas pâle et bleu ciel de dessin animé pour le monde du fantôme, puis menthe et corail quand la basket arrive. Jamais noir.
+
+SON
+Pioche seulement dans sons/banque/. magie-lumiere.mp3 et vent-doux.mp3 au début, ludique.mp3 dès « give her a body ». Mix final à -14 LUFS. Rends deux fichiers : out/g27-12.mp4 (complet) et out/g27-12-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-12/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 13 : Votre client vous cherche. Il vient de trouver votre voisin.
+
+### Voix off
+```
+[suspense] Votre client vous cherche. [pause] Il vient de trouver votre voisin.
+
+[à voix basse] Il est là, le petit point. Son téléphone est cassé, il est pressé. Il a cherché « réparation téléphone, près d'ici ».
+
+[espoir] Il descend la rue. Il vient vers vous. Cent mètres. Cinquante. Vingt.
+
+[aïe] Il passe devant votre porte. Il ne lève même pas la tête.
+
+[agacé, drôle] Et il entre en face. Chez celui qui a ouvert il y a trois mois.
+
+[explicatif] Vous réparez peut-être mieux que lui. Mais sur la carte, lui, il a un nom, des horaires, des photos, un bouton pour appeler. Vous, vous êtes un rectangle gris.
+
+[vif] On rembobine. On pose votre nom. Vos horaires. Trois photos de l'atelier. Une page qui s'ouvre vite.
+
+[espoir] Il fait la même recherche. Il descend la même rue. Cinquante mètres. Vingt. [joyeux] Bonjour !
+
+[complice] Faites l'essai maintenant. Cherchez votre métier et votre quartier. [pause] Vous y êtes ?
+
+[chaleureux] Si c'est non, écrivez-nous sur WhatsApp. [clin d'œil] On ne dira rien au voisin.
+```
+### Consigne de voix
+Voix d'homme, 40 ans, commentateur d'une course au ralenti. Il espère, il souffre, il s'agace, il jubile. Naturel et drôle, jamais professeur.
+
+### Légende
+```
+Cherchez votre métier et votre quartier. Vous apparaissez ? 📍
+Dites-nous ce que vous trouvez.
+
+#siteweb #commercelocal #entrepreneur #referencement #cameroun
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 13, « Votre client vous cherche. Il vient de trouver votre voisin. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-13/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Aucun plan Veo : toutes les images sont faites en code.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2713, dossier src/videos/g27/v13/. Textes à l'écran : en français.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. « Votre client vous cherche » : carte en 3D en relief, un point bleu fonce déjà vers nous à l'image 0. Texte : IL VOUS CHERCHE.
+2. « votre voisin » : le point tourne d'un coup sec et entre dans la porte d'en face. Texte : IL A TROUVÉ LE VOISIN.
+3. « Il est là » : retour au début. Le point devient un petit bonhomme bleu avec un téléphone fissuré plus grand que lui.
+4. « Il a cherché » : une barre de recherche générique se déploie dans la rue comme une banderole.
+5. « Cent mètres » : compte à rebours géant peint sur la route : 100, 50, 20.
+6. « devant votre porte » : ralenti. Votre boutique est un bloc gris sans enseigne. Il passe.
+7. « il entre en face » : la boutique d'en face est rouge vif, avec une enseigne, une cloche et un tapis.
+8. « un rectangle gris » : les deux boutiques côte à côte. Les infos du voisin poussent comme des drapeaux. Sur la vôtre, une boule de paille roule.
+9. « On rembobine » : tout repart en arrière, visiblement.
+10. « On pose votre nom » : le bloc gris reçoit son enseigne, ses horaires, trois photos, puis s'ouvre comme une page. Il devient vert émeraude.
+11. « la même rue » : même plan qu'au 5. Le bonhomme lève la tête, sourit, pousse la porte.
+12. « Vous y êtes ? » : la barre de recherche revient, vide, face à nous. Texte : ET VOUS ?
+13. « écrivez-nous » : logo Genesis Studio + WhatsApp. Derrière, le voisin regarde par la fenêtre.
+
+COULEURS
+Carte sable et bleu clair, voisin rouge, votre boutique grise puis vert émeraude.
+
+SON
+Pioche seulement dans sons/banque/. Bruits de pas, ville.mp3, carillon.mp3 pour les portes. chaleureux.mp3 après « On rembobine ». Mix final à -14 LUFS. Rends deux fichiers : out/g27-13.mp4 (complet) et out/g27-13-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-13/legende.txt, puis commit et push sur genesis-2027.
+```
+
+## Vidéo 14 : Give us the most boring object you own.
+
+### Voix off
+```
+[casual] Give us the most boring object you own. [beat] Okay. A bucket. [sigh] Fine.
+
+[deep trailer voice] The rain came at midnight. The roof gave up. The towels… were not enough.
+
+[whispering] Only one was called.
+
+[epic] Bucket.
+
+[deep] Ten litres. One handle. No fear.
+
+[faster] He has carried water. He has carried fish. He has been a chair, a drum… and once, a hat.
+
+[emotional] They left him behind the house. [pause] He waited.
+
+[huge] And this Sunday… he's back. [casual] Because it's leaking again.
+
+[laughing, natural voice] See? You just watched a movie trailer about a bucket.
+
+[warm] We gave him a problem, a job, and a very serious voice. That's all he needed. Whatever you sell, it's got more going for it than he does.
+
+[challenging] Your turn. Put the most boring thing you own in the comments. We'll pick one and make its trailer.
+
+[smiling] And if you actually sell it, message us on WhatsApp. We'll take it very seriously.
+```
+### Consigne de voix
+Male voice with range, natural English. Casual at first, then full movie-trailer voice, deep and dramatic, totally serious about a bucket. Back to a normal friendly voice at "See?".
+
+### Légende
+```
+The most serious trailer ever made about a bucket 🪣
+Your turn: what's the most boring thing you own?
+
+#movietrailer #smallbusiness #motiondesign #funnyads #videoads
+```
+### Prompt
+```
+Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 14, « Give us the most boring object you own. ».
+
+FICHIERS QUE J'AI DÉPOSÉS
+- videos/g27-14/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V005-seau-cinema.mp4
+- public/banque-veo/I006-seau-orange.png
+S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+
+FORMAT
+1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
+Composition G2714, dossier src/videos/g27/v14/. Textes à l'écran : en anglais.
+
+DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+1. "the most boring object" : un tapis roulant d'objets ennuyeux défile vite à l'image 0 : éponge, cintre, tuyau, tabouret. Texte : MOST BORING OBJECT.
+2. "A bucket" : le tapis s'arrête sur un seau bleu en 3D. Il oscille un peu, tout seul. Texte : FINE.
+3. "The rain came" : bandes noires de cinéma en haut et en bas. Toit de tôle, première goutte au ralenti.
+4. "The towels" : une pile de serviettes, plouf.
+5. "Only one was called" : couloir, contre-jour orange, silhouette du seau au bout.
+6. "Bucket" : V005 plein écran sur le mot. Titre de film immense : BUCKET.
+7. "Ten litres" : trois coupes sèches en 3D sur trois détails, un par phrase.
+8. "carried water, fish" : montage rapide, le même seau dans cinq rôles, une seconde chacun : eau, poissons, chaise, tambour, chapeau.
+9. "He waited" : I006, travelling arrière très lent, une feuille tombe dedans.
+10. "he's back" : V005 au ralenti, la caméra tremble. Texte : THIS SUNDAY.
+11. "leaking again" : les bandes noires s'ouvrent. Le même seau, dans une cuisine jaune, sous une fuite. Ploc.
+12. "Your turn" : le tapis roulant repart, avec une case vide éclairée. Texte : YOURS?
+13. "message us" : logo Genesis Studio + WhatsApp. Le seau est posé à côté.
+
+COULEURS
+Bleu du seau contre orange de coucher de soleil. Cuisine jaune à la fin. Les bandes noires ne servent que pendant la bande-annonce.
+
+SON
+Pioche seulement dans sons/banque/. cinematique.mp3 du plan 3 au plan 10, avec riser.mp3 et impact-grave-1.mp3 sur le titre, puis coupure nette. pluie.mp3 au début. Mix final à -14 LUFS. Rends deux fichiers : out/g27-14.mp4 (complet) et out/g27-14-sans-musique.mp4 (voix + bruitages).
+
+RÈGLES
+- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
+- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
+- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
+- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
+- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
+- Aucune vraie marque, aucune vraie interface.
+- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+
+AVANT DE ME LA DONNER
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-14/legende.txt, puis commit et push sur genesis-2027.
 ```
