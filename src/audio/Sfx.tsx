@@ -41,6 +41,7 @@ export type Coup = {
   v?: number; // volume (0.55 à 0.75)
   duree?: number; // durée max jouée (s), coupée avec un fondu court
   vitesse?: number; // playbackRate
+  fondu?: number; // durée du fondu de sortie (images), 3 par défaut
   quoi?: string; // description (feuille de sons)
 };
 
@@ -58,7 +59,7 @@ export const Effet: React.FC<{ c: Coup }> = ({ c }) => {
         startFrom={Math.round(saute * FPS)}
         playbackRate={vit}
         volume={(f) =>
-          c.duree ? v * interpolate(f, [dur - 3, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : v
+          c.duree ? v * interpolate(f, [dur - (c.fondu ?? 3), dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : v
         }
       />
     </Sequence>
