@@ -54,8 +54,8 @@ export const LogoTournant: React.FC<{ largeur: number; angle: number }> = ({ lar
   return (
     <div style={{ width: largeur, height: largeur * 0.84, perspective: 1600 }}>
       <div style={{ position: "relative", transformStyle: "preserve-3d", transform: `rotateY(${a}deg)` }}>
-        {Array.from({ length: 13 }, (_, i) => (
-          <div key={i} style={{ ...face, backfaceVisibility: "visible", transform: `translateZ(${((i - 6) / 6) * e}px)` }}><Fleur taille={largeur * 0.52} c="#B50C50" coeur="#B50C50" /></div>
+        {Array.from({ length: 37 }, (_, i) => (
+          <div key={i} style={{ ...face, backfaceVisibility: "visible", transform: `translateZ(${((i - 18) / 18) * e}px)` }}><Fleur taille={largeur * 0.52} c="#B50C50" coeur="#B50C50" /></div>
         ))}
         <div style={{ ...face, transform: `translateZ(${e + 1}px)` }}><LogoLila largeur={largeur} /></div>
         <div style={{ ...face, transform: `rotateY(180deg) translateZ(${e + 1}px)` }}><LogoLila largeur={largeur} /></div>
@@ -110,11 +110,11 @@ export const SousTitres: React.FC<{ t: number; sauf: [number, number][] }> = ({ 
 };
 
 const FORMAT = 3.2; // hauteur / largeur affichée du pouce
-export const Pouce: React.FC<{ ton?: "a" | "b" | "c" | "d"; x: number; y: number; l: number; rot?: number; o?: number; flou?: number }> = ({ ton = "a", x, y, l, rot = 0, o = 1, flou = 0 }) => (
+export const Pouce: React.FC<{ ton?: "a" | "b" | "c" | "d"; x: number; y: number; l: number; rot?: number; o?: number; flou?: number; fondu?: boolean }> = ({ ton = "a", x, y, l, rot = 0, o = 1, flou = 0, fondu }) => (
   // x, y : bout du pouce
   <Img
     src={img(`pouce_${ton}.png`)}
-    style={{ position: "absolute", width: l, left: x - l / 2, top: y - l * 0.09, transformOrigin: "50% 4%", transform: `rotate(${rot}deg)`, opacity: o, filter: `${flou ? `blur(${flou}px) ` : ""}drop-shadow(-8px 16px 14px rgba(46,10,27,.35))`, maxHeight: l * FORMAT }}
+    style={{ position: "absolute", width: l, left: x - l / 2, top: y - l * 0.09, transformOrigin: "50% 4%", transform: `rotate(${rot}deg)`, opacity: o, filter: `${flou ? `blur(${flou}px) ` : ""}drop-shadow(-8px 16px 14px rgba(46,10,27,.35))`, maxHeight: l * FORMAT, maskImage: fondu ? "linear-gradient(#000 48%, transparent 97%)" : undefined }}
   />
 );
 

@@ -121,7 +121,7 @@ const Ecrans: React.FC<{ t: number }> = ({ t }) => {
         if (p < 0 || p > 1) return null;
         const y = interpolate(p, [0, 0.35, 1], [1960, 1250 - 300 * hasard(`h${i}`), -900], { easing: (x) => x });
         const l = 150 + 90 * hasard(`l${i}`);
-        return <Pouce key={i} ton={(["a", "c", "b", "d"] as const)[i % 4]} x={70 + (milieu - 140) * hasard(`x${i}`)} y={y} l={l} rot={-14 + 28 * hasard(`o${i}`)} flou={p > 0.35 ? 3 : 0} />;
+        return <Pouce key={i} ton={(["a", "c", "b", "d"] as const)[i % 4]} x={70 + (milieu - 140) * hasard(`x${i}`)} y={y} l={l} rot={-14 + 28 * hasard(`o${i}`)} flou={p > 0.35 ? 3 : 0} fondu />;
       })}
       {t > T.more - 0.05 && t < T.right + 0.1 && (
         <div style={{ position: "absolute", left: milieu / 2 - 190, top: 215, width: 380, height: 150, borderRadius: 75, background: PRUNE, display: "flex", alignItems: "center", justifyContent: "center", gap: 26, transform: `scale(${ressort(t, T.more - 0.05) * (1 + 0.18 * Math.exp(-Math.max(0, t - T.gone) * 8) * (t > T.gone ? 1 : 0))})` }}>
@@ -312,7 +312,7 @@ const FilPouce: React.FC<{ t: number }> = ({ t }) => {
   const y = 210 - (freine - 4) * H;
   const cycle = t < T.slows ? ((t - T.here) / 0.44) % 1 : 0;
   const pose = va(t, T.stops - 0.1, 0.25);
-  const py = t < T.slows ? interpolate(cycle, [0, 0.3, 0.8, 1], [1500, 1350, 760, 760]) : 1330 - 230 * va(t, T.slows, T.stops - T.slows);
+  const py = t < T.slows ? interpolate(cycle, [0, 0.3, 0.8, 1], [1500, 1400, 1030, 1030]) : 1330 - 230 * va(t, T.slows, T.stops - T.slows);
   const px = t < T.slows ? 640 + interpolate(cycle, [0, 0.3, 0.8, 1], [140, 0, 30, 140]) : 650;
   const onde = t > T.stops ? (t - T.stops) / 0.7 : -1;
   const plein = va(t, T.there - 0.02, 0.35, deux);
