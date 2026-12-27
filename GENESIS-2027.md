@@ -161,47 +161,33 @@ Vous avez regardé quel côté ?
 ### Prompt
 ```
 Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
-Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 2, « Votre pub a 3 secondes. Vous les avez données à votre logo. ».
+Lis CLAUDE.md puis GENESIS-2027.md. La vidéo n° 2 existe déjà en anglais (composition G2702). Passe-la entièrement en français. Ne refais pas les images et ne change pas la mise en scène.
 
-FICHIERS QUE J'AI DÉPOSÉS
-- videos/g27-02/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Aucun plan Veo : toutes les images sont faites en code.
+FICHIER QUE J'AI DÉPOSÉ
+- videos/g27-02/voix-fr.wav : la nouvelle voix off (texte exact dans GENESIS-2027.md, vidéo 2)
+S'il manque, arrête-toi et dis-le-moi.
 
-FORMAT
-1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
-Composition G2702, dossier src/videos/g27/v02/. Textes à l'écran : en français.
-
-DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. « trois secondes » : écran coupé en deux dès l'image 0, les deux pubs jouent déjà. Un chrono 3, 2, 1 énorme au centre. Texte : VOTRE PUB A 3 SECONDES.
-2. « à votre logo » : le logo de gauche (salon fictif « Maison Lila ») grossit jusqu'à écraser le chrono.
-3. « Il tourne encore » : à gauche, des dizaines de pouces glissent vers le haut, la moitié gauche se vide et devient grise.
-4. « une femme devant le miroir » : la moitié droite prend tout l'écran. Femme illustrée vue de dos, le visage n'est jamais visible. La moitié gauche de sa coiffure est défaite, l'autre est en tresses parfaites. La caméra tourne lentement.
-5. « Vous voulez voir » : elle commence à se retourner, arrêt net. Texte : ATTENDEZ…
-6. « On reste quand » : une barre de chargement bloquée à 90 %, un puzzle auquel il manque une pièce, une tasse au bord d'une table. Un objet par moitié de phrase.
-7. « Le logo, on le met » : on revient à la pub de gauche vue comme une ligne de montage. Une main attrape le bloc logo et le dépose à la fin.
-8. « le même pouce » : le pouce arrive, ralentit, s'arrête, se pose.
-9. « l'autre moitié » : la coiffure terminée apparaît en entier, tour complet de la caméra. C'est la plus belle image de la vidéo.
-10. « montrez votre logo » : le logo du salon, petit et propre. Texte : LÀ, ON LE LIT.
-11. « Envoyez-nous » : logo Genesis Studio + WhatsApp.
-
-COULEURS
-Rose vif et crème pour le salon, vert sapin pour la ligne de montage. La moitié gauche perd sa couleur au plan 3.
-
-SON
-Pioche seulement dans sons/banque/. minimal-tech.mp3. À gauche, le son est étouffé comme derrière un mur. À droite, il est clair. Musique coupée sur le chuchotement. Mix final à -14 LUFS. Rends deux fichiers : out/g27-02.mp4 (complet) et out/g27-02-sans-musique.mp4 (voix + bruitages).
+À FAIRE
+1. Garde voix.wav et mots.json de côté sous les noms voix-en.wav et mots-en.json. N'efface rien.
+2. Cale la nouvelle voix mot à mot, puis refais tous les repères de src/videos/g27/v02/temps.ts avec les mots français.
+3. Adapte G2702_DUREE à la nouvelle voix (fin de la voix + 1,5 s) et la durée de chaque plan. Si un clip devient trop court, ralentis-le un peu ou fige sa dernière image. Ne le laisse pas repartir au début.
+4. Traduis tous les textes à l'écran :
+- YOUR AD HAS 3 SECONDS : VOTRE PUB A 3 SECONDES
+- WAIT… : ATTENDEZ…
+- BEFORE : L'AVANT
+- MISTAKE : LE RATÉ
+- ABOUT TO FALL : ÇA VA TOMBER
+- NOW THEY READ IT : LÀ, ON LE LIT
+Cherche ensuite tout autre mot anglais dans G2702.tsx et Elements.tsx, y compris dans les fausses publications, et traduis-le. Réduis la taille d'un texte s'il déborde.
+5. Sous-titres mot à mot en français, avec les accents. Vérifie que la police les affiche.
+6. Recale les bruitages de sons.md sur les nouveaux repères et refais les deux mixages, à -14 LUFS.
+7. Rends out/g27-02.mp4 et out/g27-02-sans-musique.mp4, et remplace videos/g27-02/legende.txt par la légende française.
 
 RÈGLES
-- Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
-- Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
-- Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
-- Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
-- Cette vidéo ne doit ressembler à aucune autre de la semaine : décor, typographie et transitions à elle.
-- Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Aucun prix. WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
 
 AVANT DE ME LA DONNER
-Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-02/legende.txt, puis commit et push sur genesis-2027.
+Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. Il ne doit rester aucun mot anglais. Commit et push sur genesis-2027.
 ```
 
 ## Vidéo 3 : She asked at 9:02 pm. Vous avez répondu le lendemain.
@@ -804,7 +790,7 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 10, « Coupez le son. 
 
 FICHIERS QUE J'AI DÉPOSÉS
 - videos/g27-10/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
-- public/banque-veo/V002-burger-fromage-corail.mp4
+- public/g27-01/V002-vertical.mp4
 - public/banque-veo/V004-jus-eclaboussure.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
 
@@ -813,6 +799,7 @@ FORMAT
 Composition G2710, dossier src/videos/g27/v10/. Textes à l'écran : en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
+(V002 désigne ici la version verticale déjà faite pour la vidéo 1.)
 1. « Coupez le son » : V002 plein écran dès l'image 0. Texte immense : COUPEZ LE SON.
 2. Après « Coupez. », insère 6 secondes de silence total dans la voix. V002 continue, muet. Textes seuls, l'un après l'autre : ENCORE UN PEU. / C'EST JOLI, NON ? / REMETTEZ LE SON.
 3. « Vous revoilà » : le grésillement de V002 revient d'un coup, très proche. Une onde sonore corail part du fromage.

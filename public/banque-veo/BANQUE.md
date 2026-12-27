@@ -4,8 +4,8 @@ Plans propres, colorés, sans texte, sans logo, sans visage. On les réutilise. 
 
 | Numéro | Fichier | Ce qu'on voit | Vidéos | État |
 |---|---|---|---|---|
-| V001 | `V001-burger-couches-jaune.mp4` | Les couches se séparent puis se remettent en place, fond jaune | 1, puis toute vidéo restaurant | à générer |
-| V002 | `V002-burger-fromage-corail.mp4` | Fromage qui coule et vapeur, très près, fond corail | 1, 10 | à générer |
+| V001 | `V001-burger-couches-jaune.mp4` | Les couches se séparent puis se remettent en place, fond jaune | 1, puis toute vidéo restaurant | prêt (paysage 1280x720, 10 s) ; version verticale : `public/g27-01/V001-vertical.mp4` |
+| V002 | `V002-burger-fromage-corail.mp4` | Fromage qui coule et vapeur, très près, fond corail | 1, 10 | prêt (paysage 1280x720, 10 s) ; version verticale : `public/g27-01/V002-vertical.mp4` |
 | V003 | `V003-basket-couleur.mp4` | Une basket sans marque, fond vif | 4, 12 | à générer |
 | V004 | `V004-jus-eclaboussure.mp4` | Jus de mangue et éclaboussure au ralenti | 6, 10 | à générer |
 | V005 | `V005-seau-cinema.mp4` | Un seau en plastique filmé comme une star | 14 | à générer |
