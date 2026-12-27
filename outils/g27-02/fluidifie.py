@@ -1,7 +1,7 @@
 """Vidéo 2 : complète les images manquantes (caméra lente calculée 1 image sur 3 ou 4) par flux optique, puis encode les clips.
 python3 outils/g27-02/fluidifie.py <dossier des images> <plan> ..."""
 import cv2, numpy as np, glob, re, subprocess, sys
-cv2.setNumThreads(3)
+cv2.setNumThreads(2)
 src = sys.argv[1]; W, H = 1080, 1920
 dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
 def lit(f): return cv2.resize(cv2.imread(f), (W, H), interpolation=cv2.INTER_LANCZOS4)
