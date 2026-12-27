@@ -5,7 +5,7 @@ Nouveau départ. Ce fichier remplace tous les anciens plans et toutes les ancien
 ## Règles
 
 - Grandes vidéos : environ une minute, 1080 x 1920, 30 i/s. Deux par jour.
-- Langues en rotation : français, anglais, français et anglais.
+- Langues : français, ou français et anglais mélangés. Jamais de vidéo entièrement en anglais, le public est francophone.
 - **Aucun prix**, ni à l'écran, ni dans la voix, ni dans la légende. N'importe jamais `PRIX_*` ni `DELAI_*`.
 - Image 0 : déjà du mouvement, jamais de logo. L'accroche doit surprendre et se comprendre sans le son.
 - Quatre mots maximum par écran, sauf l'accroche. Rien d'important dans les 150 px du haut ni les 380 px du bas.
@@ -33,19 +33,19 @@ Seulement quand la vidéo en a besoin. Chaque plan est rangé dans `public/banqu
 | N | Jour | Heure | Langue | Accroche | Idée | Son | Veo |
 |---|---|---|---|---|---|---|---|
 | 1 | Lundi 28 | 13:00 | FR | Ce burger n'existe pas. Vous avez faim quand même. | Un burger magnifique s'efface sous vos yeux. Puis on refait l'envie en trois gestes : lumière, mouvement, son. | Voix + grésillement. Écran noir de 2 secondes au milieu. | Veo : V001 et V002 |
-| 2 | Lundi 28 | 20:00 | EN | Your ad has 3 seconds. You spent them on your logo. | Deux pubs du même salon de coiffure jouent côte à côte. À gauche le logo tourne, et les pouces glissent. À droite, une coupe se transforme dès la première image. | Beat net. Le côté gauche sonne creux, le droit claque. | Sans Veo |
+| 2 | Lundi 28 | 20:00 | FR | Votre pub a 3 secondes. Vous les avez données à votre logo. | Deux pubs du même salon de coiffure jouent côte à côte. À gauche le logo tourne, et les pouces glissent. À droite, une coupe se transforme dès la première image. | Beat net. Le côté gauche sonne creux, le droit claque. | Sans Veo |
 | 3 | Mardi 29 | 13:00 | MIX | She asked at 9:02 pm. Vous avez répondu le lendemain. | Une bulle de message attend dans une boutique vide. L'horloge s'emballe, la bulle vieillit, puis une autre boutique répond. On montre la page qui répond toute seule la nuit. | Tic-tac qui accélère, puis silence. | Sans Veo |
 | 4 | Mardi 29 | 20:00 | FR | Il y a une erreur dans cette pub. Elle fait fuir vos clients. | Une pub de baskets superbe, vraiment superbe. On la rejoue trois fois avant de révéler l'erreur : personne ne sait comment commander. | Effet jeu télé, buzzer, puis révélation. | Veo : V003, basket en couleur |
-| 5 | Mercredi 30 | 13:00 | EN | This shop closed at 6. It sold until midnight. | Une rue en 3D. Les rideaux tombent partout, sauf une vitrine qui reste allumée : son site. Les commandes sortent par la fenêtre. | Ambiance de rue, notifications espacées. | Sans Veo |
+| 5 | Mercredi 30 | 13:00 | FR | Cette boutique a fermé à 18 h. Elle a vendu jusqu'à minuit. | Une rue en 3D. Les rideaux tombent partout, sauf une vitrine qui reste allumée : son site. Les commandes sortent par la fenêtre. | Ambiance de rue, notifications espacées. | Sans Veo |
 | 6 | Mercredi 30 | 20:00 | MIX | We made an ad for a brand that doesn't exist. Devinez ce qu'elle vend. | Couleurs, matière, éclaboussures : le public devine avant la fin. Le produit n'apparaît qu'à la dernière image, un jus de mangue. | Percussions liquides, montée, coupure. | Veo : V004 et V006, le jus |
 | 7 | Jeudi 31 | 13:00 | FR | Citez une seule de vos publications de 2026. | Un an de publications défile à toute vitesse sur un mur, puis tout s'arrête. Il n'en reste qu'une, celle où il se passait quelque chose. | Son de bilan d'année, défilement de papier. | Sans Veo |
-| 8 | Jeudi 31 | 18:00 | EN | Two stands. Same doughnuts. Only one has a queue. | Deux stands identiques vus du ciel, une foule miniature en 3D. On déplace un beignet géant et la foule traverse. | Foule qui change de côté dans les écouteurs. | Sans Veo |
+| 8 | Jeudi 31 | 18:00 | FR | Deux stands. Les mêmes beignets. Une seule file d'attente. | Deux stands identiques vus du ciel, une foule miniature en 3D. On déplace un beignet géant et la foule traverse. | Foule qui change de côté dans les écouteurs. | Sans Veo |
 | 9 | Vendredi 1er | 13:00 | MIX | New year. Même flyer ? | Le flyer de l'an dernier est collé au mur. Il se décolle, se plie, sort du cadre et devient une pub qui marche toute seule. | Papier, puis beat de fête. | Sans Veo |
 | 10 | Vendredi 1er | 20:00 | FR | Coupez le son. Maintenant, remettez-le. | La même scène deux fois, muette puis sonore. Le public joue avec son propre téléphone. | Tout le sujet est là : bruitages très proches. | Réutilise V002 et V004 |
-| 11 | Samedi 2 | 15:00 | EN | Watch a website build itself in 40 seconds. | Un écran blanc. Les blocs tombent, s'empilent, prennent couleur, et on finit par commander sur le site terminé. | Chaque bloc tombe sur un temps. | Sans Veo |
+| 11 | Samedi 2 | 15:00 | FR | Regardez un site se construire en 40 secondes. | Un écran blanc. Les blocs tombent, s'empilent, prennent couleur, et on finit par commander sur le site terminé. | Chaque bloc tombe sur un temps. | Sans Veo |
 | 12 | Samedi 2 | 20:00 | MIX | Everybody saw it. Personne ne s'en souvient. | On donne un nom au problème : la pub fantôme. Elle traverse les écrans, transparente, jusqu'à ce qu'on lui rende un corps. | Ambiance de maison hantée, drôle, pas sombre. | Réutilise V003 |
 | 13 | Dimanche 3 | 9:00 | FR | Votre client vous cherche. Il vient de trouver votre voisin. | Un point avance sur une carte en 3D, passe devant votre porte et entre chez le concurrent, parce que lui apparaît dans la recherche. | Pas dans la rue, puis clochette de porte. | Sans Veo |
-| 14 | Dimanche 3 | 20:00 | EN | Give us the most boring object you own. | Un seau en plastique reçoit une bande-annonce de cinéma. On finit par demander l'objet suivant en commentaire : la semaine d'après part de leurs réponses. | Bande-annonce épique pour un seau. | Veo : V005, le seau |
+| 14 | Dimanche 3 | 20:00 | FR | Donnez-nous l'objet le plus ennuyeux que vous ayez. | Un seau en plastique reçoit une bande-annonce de cinéma. On finit par demander l'objet suivant en commentaire : la semaine d'après part de leurs réponses. | Bande-annonce épique pour un seau. | Veo : V005, le seau |
 
 ## Vidéo 1 : Ce burger n'existe pas. Vous avez faim quand même.
 
@@ -126,42 +126,42 @@ AVANT DE ME LE DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. Le burger doit occuper l'écran dès la première image, chaque texte se lire en une seconde, et rien ne doit passer sous les boutons TikTok. Corrige, écris videos/g27-01/legende.txt, puis commit et push sur genesis-2027.
 ```
 
-## Vidéo 2 : Your ad has 3 seconds. You spent them on your logo.
+## Vidéo 2 : Votre pub a 3 secondes. Vous les avez données à votre logo.
 
 ### Voix off
 ```
-[dry, amused] Your ad has three seconds. You just spent them on your logo.
+[pince-sans-rire] Votre pub a trois secondes. Vous venez de les donner à votre logo.
 
-[playful] Watch. Two ads. Same hair salon, same song, same day. Left side: a logo spins. It sparkles. It spins some more. [flat] And… everyone's gone.
+[joueuse] Regardez. Deux pubs. Le même salon de coiffure, la même musique, le même jour. À gauche, un logo tourne. Il brille. Il tourne encore. [plat] Et… tout le monde est parti.
 
-[quicker] Right side. No logo. Just a woman at the mirror, and only half her hair is done. [whispering] You're still here, aren't you? You want to see the other half.
+[plus vite] À droite, pas de logo. Juste une femme devant le miroir, coiffée d'un seul côté. [chuchoté] Vous êtes encore là, vous. Vous voulez voir l'autre moitié.
 
-[warm] People stay when something isn't finished. Your logo is finished. It's been finished for years.
+[chaleureuse] On reste quand quelque chose n'est pas fini. Votre logo, lui, il est fini. Depuis des années.
 
-[curious] So let's fix the left one. Take the logo, move it to the end. [small laugh] It'll survive. Now open on the messy part: the before, the mistake, the thing about to fall.
+[curieuse] Alors on répare celle de gauche. Le logo, on le met à la fin. [petit rire] Il s'en remettra. Et on ouvre sur le désordre : l'avant, le raté, le truc qui va tomber.
 
-[confident] Here comes the same thumb. It slows down. It stops.
+[sûre d'elle] Voilà le même pouce qui revient. Il ralentit. Il s'arrête.
 
-[slow, satisfied] And there it is. The other half.
+[lentement, satisfaite] Et voilà l'autre moitié.
 
-[friendly] Now show your logo. This time, they'll read it.
+[amicale] Maintenant, montrez votre logo. Cette fois, on va le lire.
 
-[inviting] Send us the ad you've got. We'll find its first three seconds. We're on WhatsApp.
+[chaleureuse] Envoyez-nous votre pub sur WhatsApp. On vous dit où sont ses trois premières secondes.
 ```
 ### Consigne de voix
-Female voice, early 30s, natural American English, dry humour, close to the mic. She sounds like a friend watching over your shoulder. Quick, then a real slowdown on the whispered part.
+Voix de femme, 30 ans, français naturel, humour pince-sans-rire, proche du micro. On dirait une amie qui regarde l'écran par-dessus votre épaule. Rapide, puis un vrai ralenti sur le passage chuchoté.
 
 ### Légende
 ```
-Your logo can wait. Your customer won't ⏱️
-Which side did you watch?
+Votre logo peut attendre. Votre client, non ⏱️
+Vous avez regardé quel côté ?
 
-#videoads #smallbusiness #marketingtips #hairsalon #motiondesign
+#publicite #videopub #salondecoiffure #entrepreneur #motiondesign
 ```
 ### Prompt
 ```
 Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
-Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 2, « Your ad has 3 seconds. You spent them on your logo. ».
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 2, « Votre pub a 3 secondes. Vous les avez données à votre logo. ».
 
 FICHIERS QUE J'AI DÉPOSÉS
 - videos/g27-02/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
@@ -170,20 +170,20 @@ Aucun plan Veo : toutes les images sont faites en code.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
-Composition G2702, dossier src/videos/g27/v02/. Textes à l'écran : en anglais.
+Composition G2702, dossier src/videos/g27/v02/. Textes à l'écran : en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. "three seconds" : écran coupé en deux dès l'image 0, les deux pubs jouent déjà. Un chrono 3, 2, 1 énorme au centre. Texte : YOUR AD HAS 3 SECONDS.
-2. "on your logo" : le logo de gauche (salon fictif « Maison Lila ») grossit jusqu'à écraser le chrono.
-3. "It spins some more" : à gauche, des dizaines de pouces glissent vers le haut, la moitié gauche se vide et devient grise.
-4. "a woman at the mirror" : la moitié droite prend tout l'écran. Femme illustrée vue de dos, le visage n'est jamais visible. La moitié gauche de sa coiffure est défaite, l'autre est en tresses parfaites. La caméra tourne lentement.
-5. "You want to see" : elle commence à se retourner, arrêt net. Texte : WAIT…
-6. "People stay" : une barre de chargement bloquée à 90 %, un puzzle auquel il manque une pièce, une tasse au bord d'une table. Un objet par moitié de phrase.
-7. "Take the logo" : on revient à la pub de gauche vue comme une ligne de montage. Une main attrape le bloc logo et le dépose à la fin.
-8. "Here comes the same thumb" : le pouce arrive, ralentit, s'arrête, se pose.
-9. "The other half" : la coiffure terminée apparaît en entier, tour complet de la caméra. C'est la plus belle image de la vidéo.
-10. "show your logo" : le logo du salon, petit et propre. Texte : NOW THEY READ IT.
-11. "Send us" : logo Genesis Studio + WhatsApp.
+1. « trois secondes » : écran coupé en deux dès l'image 0, les deux pubs jouent déjà. Un chrono 3, 2, 1 énorme au centre. Texte : VOTRE PUB A 3 SECONDES.
+2. « à votre logo » : le logo de gauche (salon fictif « Maison Lila ») grossit jusqu'à écraser le chrono.
+3. « Il tourne encore » : à gauche, des dizaines de pouces glissent vers le haut, la moitié gauche se vide et devient grise.
+4. « une femme devant le miroir » : la moitié droite prend tout l'écran. Femme illustrée vue de dos, le visage n'est jamais visible. La moitié gauche de sa coiffure est défaite, l'autre est en tresses parfaites. La caméra tourne lentement.
+5. « Vous voulez voir » : elle commence à se retourner, arrêt net. Texte : ATTENDEZ…
+6. « On reste quand » : une barre de chargement bloquée à 90 %, un puzzle auquel il manque une pièce, une tasse au bord d'une table. Un objet par moitié de phrase.
+7. « Le logo, on le met » : on revient à la pub de gauche vue comme une ligne de montage. Une main attrape le bloc logo et le dépose à la fin.
+8. « le même pouce » : le pouce arrive, ralentit, s'arrête, se pose.
+9. « l'autre moitié » : la coiffure terminée apparaît en entier, tour complet de la caméra. C'est la plus belle image de la vidéo.
+10. « montrez votre logo » : le logo du salon, petit et propre. Texte : LÀ, ON LE LIT.
+11. « Envoyez-nous » : logo Genesis Studio + WhatsApp.
 
 COULEURS
 Rose vif et crème pour le salon, vert sapin pour la ligne de montage. La moitié gauche perd sa couleur au plan 3.
@@ -364,40 +364,40 @@ AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-04/legende.txt, puis commit et push sur genesis-2027.
 ```
 
-## Vidéo 5 : This shop closed at 6. It sold until midnight.
+## Vidéo 5 : Cette boutique a fermé à 18 h. Elle a vendu jusqu'à minuit.
 
 ### Voix off
 ```
-[storyteller] This shop closed at six. It sold until midnight.
+[conteur] Cette boutique a fermé à dix-huit heures. Elle a vendu jusqu'à minuit.
 
-[curious] Nobody stayed late. The lights are off, the shutter's down, and the owner is having dinner with her kids.
+[curieux] Personne n'est resté. Les lumières sont éteintes, le rideau est baissé, et la patronne dîne avec ses enfants.
 
-[playful] Seven fifteen. A guy on a bus buys a lamp. Eight forty. Someone in another country orders two. Ten oh five. A woman who can't sleep gets the last one in green.
+[joueur] Dix-neuf heures quinze. Un homme dans le bus achète une lampe. Vingt heures quarante. Quelqu'un, dans un autre pays, en commande deux. Vingt-deux heures cinq. Une femme qui n'arrive pas à dormir prend la dernière en vert.
 
-[quiet] And the street? Empty. Every other shop went dark at six, and stayed dark.
+[tout bas] Et la rue ? Vide. Les autres boutiques se sont éteintes à dix-huit heures, et elles sont restées éteintes.
 
-[warm] This one just has a second window. A website. You see the lamp. You turn it around. You pick your colour, you pay, and you go back to your evening.
+[chaleureux] Celle-ci a juste une deuxième vitrine. Un site. Vous voyez la lampe. Vous la tournez. Vous choisissez la couleur, vous payez, et vous reprenez votre soirée.
 
-[soft] Morning. She unlocks the door. The orders are already on the counter. [smiling] She makes coffee first.
+[doux] Le matin, elle ouvre la porte. Les commandes l'attendent sur le comptoir. [sourire] Elle se fait d'abord un café.
 
-[curious] So what would your shop sell tonight, if it didn't have to close?
+[curieux] Et vous, qu'est-ce que vous vendriez cette nuit, si votre boutique n'était pas obligée de fermer ?
 
-[inviting] Tell us on WhatsApp. We'll build the window.
+[chaleureux] Dites-le-nous sur WhatsApp. La vitrine, on s'en occupe.
 ```
 ### Consigne de voix
-Male voice, 40s, warm storyteller, natural British or neutral English. Bedtime-story calm with a smile. He enjoys every small detail.
+Voix d'homme, 45 ans, conteur chaleureux, français naturel. Le calme d'une histoire du soir, avec le sourire. Il savoure chaque petit détail.
 
 ### Légende
 ```
-The shutter was down. The orders weren't 🌙
-What would your shop sell tonight?
+Le rideau était baissé. Pas les commandes 🌙
+Vous vendriez quoi cette nuit ?
 
-#onlinestore #webdesign #smallbusiness #ecommerce #shopowner
+#boutiqueenligne #siteweb #commercant #entrepreneur #cameroun
 ```
 ### Prompt
 ```
 Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
-Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 5, « This shop closed at 6. It sold until midnight. ».
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 5, « Cette boutique a fermé à 18 h. Elle a vendu jusqu'à minuit. ».
 
 FICHIERS QUE J'AI DÉPOSÉS
 - videos/g27-05/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
@@ -406,20 +406,20 @@ Aucun plan Veo : toutes les images sont faites en code.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
-Composition G2705, dossier src/videos/g27/v05/. Textes à l'écran : en anglais.
+Composition G2705, dossier src/videos/g27/v05/. Textes à l'écran : en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. "closed at six" : rue miniature en 3D, vue de face. Tous les rideaux de fer tombent l'un après l'autre dès l'image 0, comme des dominos. Texte : CLOSED AT 6.
-2. "until midnight" : une seule vitrine se rallume, orange vif. Texte : SOLD UNTIL MIDNIGHT.
-3. "having dinner" : la caméra monte à l'étage, une famille en silhouettes autour d'une table.
-4. "a guy on a bus" : un bus traverse, une lampe jaune sort de la vitrine et saute par la fenêtre du bus.
-5. "another country" : la rue se plie comme une carte postale, deux lampes s'envolent avec un timbre.
-6. "in green" : une chambre sombre en haut d'un immeuble, une lampe verte s'y allume.
-7. "And the street?" : plan très large, toute la rue noire, une seule fenêtre orange.
-8. "A website" : la caméra entre dans la vitrine, qui devient une page de boutique. On tourne la lampe, on change trois fois sa couleur, on commande.
-9. "Morning" : lumière du matin, la porte s'ouvre, une pile de commandes attend. Une tasse se pose à côté.
-10. "tonight" : toute la rue dans la nuit, une vitrine vide au centre. Texte : YOUR SHOP?
-11. "Tell us" : la vitrine s'allume avec le logo Genesis Studio + WhatsApp.
+1. « a fermé » : rue miniature en 3D, vue de face. Tous les rideaux de fer tombent l'un après l'autre dès l'image 0, comme des dominos. Texte : FERMÉ À 18 H.
+2. « jusqu'à minuit » : une seule vitrine se rallume, orange vif. Texte : VENDU JUSQU'À MINUIT.
+3. « dîne avec ses enfants » : la caméra monte à l'étage, une famille en silhouettes autour d'une table.
+4. « dans le bus » : un bus traverse, une lampe jaune sort de la vitrine et saute par la fenêtre du bus.
+5. « un autre pays » : la rue se plie comme une carte postale, deux lampes s'envolent avec un timbre.
+6. « en vert » : une chambre sombre en haut d'un immeuble, une lampe verte s'y allume.
+7. « Et la rue ? » : plan très large, toute la rue noire, une seule fenêtre orange.
+8. « Un site » : la caméra entre dans la vitrine, qui devient une page de boutique. On tourne la lampe, on change trois fois sa couleur, on commande.
+9. « Le matin » : lumière du matin, la porte s'ouvre, une pile de commandes attend. Une tasse se pose à côté.
+10. « cette nuit » : toute la rue dans la nuit, une vitrine vide au centre. Texte : ET LA VÔTRE ?
+11. « Dites-le-nous » : la vitrine s'allume avec le logo Genesis Studio + WhatsApp.
 
 COULEURS
 Rue en bleu et prune, vitrine orange, lampes jaune, corail et verte. Le matin est pêche et ciel clair.
@@ -599,44 +599,44 @@ AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-07/legende.txt, puis commit et push sur genesis-2027.
 ```
 
-## Vidéo 8 : Two stands. Same doughnuts. Only one has a queue.
+## Vidéo 8 : Deux stands. Les mêmes beignets. Une seule file d'attente.
 
 ### Voix off
 ```
-[hushed commentator] Two stands. Same doughnuts. Only one has a queue.
+[commentateur, à voix basse] Deux stands. Les mêmes beignets. Une seule file d'attente.
 
-[amused] Same recipe, by the way. They're sisters.
+[amusé] La même recette, je précise. Elles sont sœurs.
 
-[observing] Left side, eleven people waiting. Right side… one pigeon.
+[observateur] À gauche, onze personnes. À droite… un pigeon.
 
-[curious] So what's going on? The smell? It's the same. The smile? Hers is actually nicer.
+[curieux] Alors, qu'est-ce qui se passe ? L'odeur ? C'est la même. Le sourire ? Franchement, le sien est plus beau.
 
-[leaning in] Come down to street level. On the right you see a table, a cloth and a box. Is it food? Is it phone chargers? Nobody knows, so nobody stops.
+[il se penche] Descendez au niveau de la rue. À droite, vous voyez une table, une nappe, une boîte. C'est à manger ? C'est des chargeurs de téléphone ? Personne ne sait, donc personne ne s'arrête.
 
-[impressed] On the left: one giant doughnut, turning above the stand, dropping sugar like snow.
+[impressionné] À gauche : un beignet géant, qui tourne au-dessus du stand et qui lâche du sucre comme de la neige.
 
-[quick] Let's test it. We take the big doughnut. We move it to the right. [pause]
+[vite] On teste. On prend le gros beignet. On le met à droite. [pause]
 
-[excited] Here they come. One. Three. Oh, they're crossing the road! [laugh] Even the pigeon is confused.
+[excité] Les voilà. Un. Trois. Oh, ils traversent la route ! [rire] Même le pigeon est perdu.
 
-[warm] Online, your page is the stand. People walk past fast. They stop for what they understand in one look.
+[chaleureux] Sur internet, votre page, c'est le stand. Les gens passent vite. Ils s'arrêtent quand ils comprennent d'un seul regard.
 
-[inviting] Show us yours on WhatsApp. We'll hang the doughnut.
+[chaleureux] Montrez-nous le vôtre sur WhatsApp. On accroche le beignet.
 ```
 ### Consigne de voix
-Male voice, 40s, sports commentator whispering at a golf match, then losing his calm. Natural English. Very funny because he takes it seriously.
+Voix d'homme, 45 ans, commentateur sportif qui chuchote comme au golf, puis perd son calme. Français naturel. C'est drôle parce qu'il prend tout au sérieux.
 
 ### Légende
 ```
-Even the pigeon is confused 🍩
-Which stand does your page look like?
+Même le pigeon est perdu 🍩
+Votre page ressemble à quel stand ?
 
-#smallbusiness #marketingtips #foodbusiness #3danimation #videoads
+#entrepreneur #marketingdigital #restauration #animation3d #publicite
 ```
 ### Prompt
 ```
 Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
-Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 8, « Two stands. Same doughnuts. Only one has a queue. ».
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 8, « Deux stands. Les mêmes beignets. Une seule file d'attente. ».
 
 FICHIERS QUE J'AI DÉPOSÉS
 - videos/g27-08/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
@@ -645,21 +645,21 @@ Aucun plan Veo : toutes les images sont faites en code.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
-Composition G2708, dossier src/videos/g27/v08/. Textes à l'écran : en anglais.
+Composition G2708, dossier src/videos/g27/v08/. Textes à l'écran : en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. "Two stands" : place vue du ciel en 3D, foule miniature déjà en marche à l'image 0. Deux stands, une seule file. Texte : SAME DOUGHNUTS.
-2. "They're sisters" : les deux vendeuses, même tablier, se regardent de côté.
-3. "one pigeon" : zoom brutal sur le pigeon, seul devant le stand de droite. Texte : 11 VS 1 PIGEON.
-4. "The smell?" : deux nuages d'odeur identiques, puis deux sourires, celui de droite est plus grand.
-5. "street level" : la caméra plonge à hauteur de passant. On marche devant le stand de droite : une nappe, une boîte fermée.
-6. "phone chargers" : au-dessus de la boîte, des points d'interrogation, un chargeur, un poisson, une chaussette.
-7. "giant doughnut" : à gauche, un beignet rose géant tourne et lâche du sucre qui tombe devant l'objectif.
-8. "We move it" : retour vue du ciel. Une grue de chantier miniature transporte le beignet. Silence, la foule lève la tête.
-9. "Here they come" : la foule se retourne d'un bloc et traverse. Compteur géant : 1, 3, 9, 20.
-10. "the pigeon" : le pigeon reste au milieu de la route et regarde des deux côtés.
-11. "your page is the stand" : le stand se plie et devient un écran de téléphone, la foule passe devant.
-12. "Show us yours" : la grue accroche le logo Genesis Studio + WhatsApp.
+1. « Deux stands » : place vue du ciel en 3D, foule miniature déjà en marche à l'image 0. Deux stands, une seule file. Texte : LES MÊMES BEIGNETS.
+2. « Elles sont sœurs » : les deux vendeuses, même tablier, se regardent de côté.
+3. « un pigeon » : zoom brutal sur le pigeon, seul devant le stand de droite. Texte : 11 CONTRE 1 PIGEON.
+4. « L'odeur ? » : deux nuages d'odeur identiques, puis deux sourires, celui de droite est plus grand.
+5. « au niveau de la rue » : la caméra plonge à hauteur de passant. On marche devant le stand de droite : une nappe, une boîte fermée.
+6. « des chargeurs » : au-dessus de la boîte, des points d'interrogation, un chargeur, un poisson, une chaussette.
+7. « un beignet géant » : à gauche, un beignet rose géant tourne et lâche du sucre qui tombe devant l'objectif.
+8. « On le met à droite » : retour vue du ciel. Une grue de chantier miniature transporte le beignet. Silence, la foule lève la tête.
+9. « Les voilà » : la foule se retourne d'un bloc et traverse. Compteur géant : 1, 3, 9, 20.
+10. « le pigeon » : le pigeon reste au milieu de la route et regarde des deux côtés.
+11. « c'est le stand » : le stand se plie et devient un écran de téléphone, la foule passe devant.
+12. « Montrez-nous » : la grue accroche le logo Genesis Studio + WhatsApp.
 
 COULEURS
 Place jaune paille, un stand bleu ciel, un stand vert, beignet rose vif. Foule multicolore.
@@ -843,48 +843,48 @@ AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-10/legende.txt, puis commit et push sur genesis-2027.
 ```
 
-## Vidéo 11 : Watch a website build itself in 40 seconds.
+## Vidéo 11 : Regardez un site se construire en 40 secondes.
 
 ### Voix off
 ```
-[excited, quick] Watch a website build itself in forty seconds. Start the clock.
+[excité, rapide] Regardez un site se construire en quarante secondes. Chrono !
 
-[brisk] White page. Nothing. First block: the photo. Boom. Big, because people look before they read.
+[vif] Page blanche. Rien. Premier bloc : la photo. Boum. En grand, parce qu'on regarde avant de lire.
 
-[quick] One sentence. What you sell, and where you are. [dry] Nobody came for your life story.
+[rapide] Une phrase. Ce que vous vendez, et où vous êtes. [pince-sans-rire] Personne n'est venu lire votre biographie.
 
-[brisk] A button. No, bigger. There. A thumb has to hit it on a moving bus.
+[vif] Un bouton. Non, plus gros. Voilà. Un pouce doit l'attraper dans un bus qui secoue.
 
-[playful] Colours: yours, straight from your sign. Fonts: readable ones, please.
+[joueur] Les couleurs : les vôtres, celles de l'enseigne. Les lettres : lisibles, s'il vous plaît.
 
-[faster] Products drop in. One, two, six. Tap one, it opens. Size, colour, add.
+[plus vite] Les produits tombent. Un, deux, six. Vous touchez, ça s'ouvre. Taille, couleur, panier.
 
-[quick] Squeeze it down to a phone. [satisfied] Look at that. Nothing broke.
+[rapide] On écrase tout pour le téléphone. [satisfait] Regardez-moi ça. Rien n'a cassé.
 
-[tense] Ten seconds. Payment? In. Map? In. Opening hours? In.
+[tendu] Dix secondes. Le paiement ? C'est bon. La carte ? C'est bon. Les horaires ? C'est bon.
 
-[breath] And… open.
+[souffle] Et… ouvert.
 
-[laughing, relaxed] Okay, honestly? Yours will take us longer than forty seconds. We ask questions first. We test it on old phones.
+[rire, détendu] Bon, honnêtement ? Le vôtre nous prendra plus de quarante secondes. On pose des questions d'abord. On teste sur de vieux téléphones.
 
-[soft] But the moment your first order comes in? That part feels exactly like this.
+[doux] Mais votre première commande qui arrive ? Là, c'est exactement comme ça.
 
-[inviting] Tell us what you sell. We're on WhatsApp.
+[chaleureux] Dites-nous ce que vous vendez. On est sur WhatsApp.
 ```
 ### Consigne de voix
-Male voice, late 20s, fast and cheerful, natural English, like a chef cooking against the clock. He relaxes completely after "open".
+Voix d'homme, 28 ans, rapide et joyeux, français naturel, comme un cuisinier qui court contre la montre. Il se détend complètement après « ouvert ».
 
 ### Légende
 ```
-40 seconds. We counted ⏱️
-What would your website sell?
+40 secondes, chrono en main ⏱️
+Votre site, il vendrait quoi ?
 
-#webdesign #websitedesign #smallbusiness #webdeveloper #motiondesign
+#siteweb #creationsiteweb #entrepreneur #developpeurweb #motiondesign
 ```
 ### Prompt
 ```
 Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
-Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 11, « Watch a website build itself in 40 seconds. ».
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 11, « Regardez un site se construire en 40 secondes. ».
 
 FICHIERS QUE J'AI DÉPOSÉS
 - videos/g27-11/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
@@ -893,22 +893,22 @@ Aucun plan Veo : toutes les images sont faites en code.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
-Composition G2711, dossier src/videos/g27/v11/. Textes à l'écran : en anglais.
+Composition G2711, dossier src/videos/g27/v11/. Textes à l'écran : en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. "Watch a website" : une page blanche en relief tombe du ciel et claque au sol, image 0. Un chrono énorme affiche 40. Texte : 40 SECONDS.
-2. "Start the clock" : le chrono part. C'est un vrai chrono, en secondes réelles. Il doit atteindre 0 sur le mot "open". Règle les silences de la voix pour y arriver. Si l'écart dépasse 4 secondes, préviens-moi.
-3. "the photo" : une photo de plante en pot dessinée en code tombe et rebondit, la page tremble. Le site est celui d'une jardinerie fictive, « Racine ».
-4. "One sentence" : la phrase s'emboîte : PLANTS THAT SURVIVE YOU. Un long paragraphe essaie d'entrer, il est éjecté.
-5. "A button" : un bouton minuscule gonfle deux fois. Un pouce tente de l'atteindre dans un bus qui saute.
-6. "Colours" : un seau de vert et un seau de rose se renversent sur la page.
-7. "Products drop in" : six plantes tombent dans leurs cases, une s'ouvre, tourne, change de pot.
-8. "Squeeze it down" : deux mains compriment la page comme un accordéon, elle devient un téléphone, tout se range.
-9. "Ten seconds" : écran rouge clair, trois pièces s'enclenchent sur les trois "In".
-10. "open" : tout s'arrête. Le site brille, un ruban tombe. Texte : OPEN.
-11. "honestly" : l'envers du décor : une table, un vieux téléphone rayé, une liste de questions cochées.
-12. "first order" : une seule notification, au centre, dans le silence.
-13. "Tell us" : logo Genesis Studio + WhatsApp.
+1. « Regardez un site » : une page blanche en relief tombe du ciel et claque au sol, image 0. Un chrono énorme affiche 40. Texte : 40 SECONDES.
+2. « Chrono ! » : le chrono part. C'est un vrai chrono, en secondes réelles. Il doit atteindre 0 sur le mot « ouvert ». Règle les silences de la voix pour y arriver. Si l'écart dépasse 4 secondes, préviens-moi.
+3. « la photo » : une photo de plante en pot dessinée en code tombe et rebondit, la page tremble. Le site est celui d'une jardinerie fictive, « Racine ».
+4. « Une phrase » : la phrase s'emboîte : DES PLANTES QUI VOUS SURVIVENT. Un long paragraphe essaie d'entrer, il est éjecté.
+5. « Un bouton » : un bouton minuscule gonfle deux fois. Un pouce tente de l'atteindre dans un bus qui saute.
+6. « Les couleurs » : un seau de vert et un seau de rose se renversent sur la page.
+7. « Les produits tombent » : six plantes tombent dans leurs cases, une s'ouvre, tourne, change de pot.
+8. « On écrase tout » : deux mains compriment la page comme un accordéon, elle devient un téléphone, tout se range.
+9. « Dix secondes » : écran rouge clair, trois pièces s'enclenchent sur les trois « C'est bon ».
+10. « ouvert » : tout s'arrête. Le site brille, un ruban tombe. Texte : OUVERT.
+11. « honnêtement » : l'envers du décor : une table, un vieux téléphone rayé, une liste de questions cochées.
+12. « première commande » : une seule notification, au centre, dans le silence.
+13. « Dites-nous » : logo Genesis Studio + WhatsApp.
 
 COULEURS
 Blanc, vert plante, rose et terre. Rouge clair seulement pendant les dix dernières secondes.
@@ -1092,48 +1092,48 @@ AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g27-13/legende.txt, puis commit et push sur genesis-2027.
 ```
 
-## Vidéo 14 : Give us the most boring object you own.
+## Vidéo 14 : Donnez-nous l'objet le plus ennuyeux que vous ayez.
 
 ### Voix off
 ```
-[casual] Give us the most boring object you own. [beat] Okay. A bucket. [sigh] Fine.
+[normal] Donnez-nous l'objet le plus ennuyeux que vous ayez. [pause] D'accord. Un seau. [soupir] Bon.
 
-[deep trailer voice] The rain came at midnight. The roof gave up. The towels… were not enough.
+[voix de bande-annonce, grave] La pluie est arrivée à minuit. Le toit a lâché. Les serviettes… n'ont pas suffi.
 
-[whispering] Only one was called.
+[chuchoté] Il n'en restait qu'un.
 
-[epic] Bucket.
+[épique] Le seau.
 
-[deep] Ten litres. One handle. No fear.
+[grave] Dix litres. Une anse. Aucune peur.
 
-[faster] He has carried water. He has carried fish. He has been a chair, a drum… and once, a hat.
+[plus vite] Il a porté de l'eau. Il a porté du poisson. Il a été chaise, tambour… et une fois, chapeau.
 
-[emotional] They left him behind the house. [pause] He waited.
+[ému] Ils l'ont laissé derrière la maison. [pause] Il a attendu.
 
-[huge] And this Sunday… he's back. [casual] Because it's leaking again.
+[immense] Et ce dimanche… il revient. [normal] Parce que ça fuit encore.
 
-[laughing, natural voice] See? You just watched a movie trailer about a bucket.
+[rire, voix naturelle] Vous voyez ? Vous venez de regarder la bande-annonce d'un seau.
 
-[warm] We gave him a problem, a job, and a very serious voice. That's all he needed. Whatever you sell, it's got more going for it than he does.
+[chaleureux] On lui a donné un problème, un rôle et une voix très sérieuse. Ça lui a suffi. Ce que vous vendez est forcément plus intéressant que lui.
 
-[challenging] Your turn. Put the most boring thing you own in the comments. We'll pick one and make its trailer.
+[défi] À vous. Mettez en commentaire l'objet le plus ennuyeux de chez vous. On en choisit un, et on lui fait sa bande-annonce.
 
-[smiling] And if you actually sell it, message us on WhatsApp. We'll take it very seriously.
+[sourire] Et si vous le vendez pour de vrai, écrivez-nous sur WhatsApp. On le prendra très au sérieux.
 ```
 ### Consigne de voix
-Male voice with range, natural English. Casual at first, then full movie-trailer voice, deep and dramatic, totally serious about a bucket. Back to a normal friendly voice at "See?".
+Voix d'homme avec du coffre, français naturel. Normal au début, puis vraie voix de bande-annonce de cinéma, grave et dramatique, totalement sérieux pour un seau. Il redevient un ami à « Vous voyez ? ».
 
 ### Légende
 ```
-The most serious trailer ever made about a bucket 🪣
-Your turn: what's the most boring thing you own?
+La bande-annonce la plus sérieuse du monde. Pour un seau 🪣
+Et chez vous, l'objet le plus ennuyeux, c'est quoi ?
 
-#movietrailer #smallbusiness #motiondesign #funnyads #videoads
+#bandeannonce #publicite #entrepreneur #motiondesign #humour
 ```
 ### Prompt
 ```
 Tu travailles dans le dépôt giresse-motion-showcase., branche genesis-2027.
-Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 14, « Give us the most boring object you own. ».
+Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 14, « Donnez-nous l'objet le plus ennuyeux que vous ayez. ».
 
 FICHIERS QUE J'AI DÉPOSÉS
 - videos/g27-14/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
@@ -1143,22 +1143,22 @@ S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s (environ une minute).
-Composition G2714, dossier src/videos/g27/v14/. Textes à l'écran : en anglais.
+Composition G2714, dossier src/videos/g27/v14/. Textes à l'écran : en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. "the most boring object" : un tapis roulant d'objets ennuyeux défile vite à l'image 0 : éponge, cintre, tuyau, tabouret. Texte : MOST BORING OBJECT.
-2. "A bucket" : le tapis s'arrête sur un seau bleu en 3D. Il oscille un peu, tout seul. Texte : FINE.
-3. "The rain came" : bandes noires de cinéma en haut et en bas. Toit de tôle, première goutte au ralenti.
-4. "The towels" : une pile de serviettes, plouf.
-5. "Only one was called" : couloir, contre-jour orange, silhouette du seau au bout.
-6. "Bucket" : V005 plein écran sur le mot. Titre de film immense : BUCKET.
-7. "Ten litres" : trois coupes sèches en 3D sur trois détails, un par phrase.
-8. "carried water, fish" : montage rapide, le même seau dans cinq rôles, une seconde chacun : eau, poissons, chaise, tambour, chapeau.
-9. "He waited" : I006, travelling arrière très lent, une feuille tombe dedans.
-10. "he's back" : V005 au ralenti, la caméra tremble. Texte : THIS SUNDAY.
-11. "leaking again" : les bandes noires s'ouvrent. Le même seau, dans une cuisine jaune, sous une fuite. Ploc.
-12. "Your turn" : le tapis roulant repart, avec une case vide éclairée. Texte : YOURS?
-13. "message us" : logo Genesis Studio + WhatsApp. Le seau est posé à côté.
+1. « le plus ennuyeux » : un tapis roulant d'objets ennuyeux défile vite à l'image 0 : éponge, cintre, tuyau, tabouret. Texte : L'OBJET LE PLUS ENNUYEUX.
+2. « Un seau » : le tapis s'arrête sur un seau bleu en 3D. Il oscille un peu, tout seul. Texte : BON.
+3. « La pluie est arrivée » : bandes noires de cinéma en haut et en bas. Toit de tôle, première goutte au ralenti.
+4. « Les serviettes » : une pile de serviettes, plouf.
+5. « Il n'en restait qu'un » : couloir, contre-jour orange, silhouette du seau au bout.
+6. « Le seau » : V005 plein écran sur le mot. Titre de film immense : LE SEAU.
+7. « Dix litres » : trois coupes sèches en 3D sur trois détails, un par phrase.
+8. « porté de l'eau, du poisson » : montage rapide, le même seau dans cinq rôles, une seconde chacun : eau, poissons, chaise, tambour, chapeau.
+9. « Il a attendu » : I006, travelling arrière très lent, une feuille tombe dedans.
+10. « il revient » : V005 au ralenti, la caméra tremble. Texte : CE DIMANCHE.
+11. « ça fuit encore » : les bandes noires s'ouvrent. Le même seau, dans une cuisine jaune, sous une fuite. Ploc.
+12. « À vous » : le tapis roulant repart, avec une case vide éclairée. Texte : ET CHEZ VOUS ?
+13. « écrivez-nous » : logo Genesis Studio + WhatsApp. Le seau est posé à côté.
 
 COULEURS
 Bleu du seau contre orange de coucher de soleil. Cuisine jaune à la fin. Les bandes noires ne servent que pendant la bande-annonce.
