@@ -13,7 +13,7 @@ Série en cours : **g28**, 10 vidéos. Les voix off et les prompts de la série 
 - Image 0 : déjà du mouvement, jamais de logo. L'accroche doit surprendre et se comprendre sans le son.
 - Quatre mots maximum par écran, sauf l'accroche. Rien d'important dans les 150 px du haut ni les 380 px du bas.
 - Chaque vidéo a sa mise en scène et ses couleurs. Couleurs franches et propres, jamais une seule qui écrase tout.
-- Fin naturelle, vers WhatsApp : +237 673 236 084. Jamais de formule robotique.
+- Fin naturelle, **sur TikTok** : on invite à écrire en DM, en message privé ou en commentaire. Aucun numéro et aucune mention de WhatsApp dans la vidéo ni dans la légende : on y passe seulement ensuite, dans la conversation privée. Jamais de formule robotique.
 - Aucune vraie marque, aucun faux résultat, aucun faux témoignage. Vrais clients : seulement avec leur accord.
 - Voix : Google AI Studio. Les balises entre crochets ne s'affichent jamais.
 - Sons : `sons/banque/`. Mix à -14 LUFS. Toujours rendre aussi une version sans musique, pour poser un son TikTok autorisé aux comptes pro.
@@ -66,7 +66,7 @@ Seulement quand la vidéo en a besoin. Chaque plan est rangé dans `public/banqu
 
 [chaleureux] Alors, tu veux cette qualité pour ton entreprise ? Un plat, une coiffure, une robe, une paire de chaussures : Genesis Studio s'en occupe.
 
-[complice] Envoie-nous ton produit sur WhatsApp. On te montre ce qu'on peut en faire.
+[complice] Envoie-nous une photo de ton produit en DM. On te montre ce qu'on peut en faire.
 ```
 ### Consigne de voix
 Voix d'homme, 30 ans, français naturel, très proche du micro. Il commence par un vrai rire d'adulte, franc, puis il devient presque hypnotisé par l'image. Il tutoie, il taquine sans humilier.
@@ -74,7 +74,7 @@ Voix d'homme, 30 ans, français naturel, très proche du micro. Il commence par 
 ### Légende
 ```
 Zoome. Vas-y, zoome 👀
-Ta dernière photo produit tient la comparaison ?
+Envoie-nous ton produit en DM, on te montre.
 
 #publicite #videopub #entrepreneur #photoproduit #cameroun
 ```
@@ -106,7 +106,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 8. « Il passe » : le pouce chasse la photo.
 9. « ton produit est bon » : le carré flou devient net d'un coup, on découvre un beau plat dedans (V001, dernière image).
 10. « Un plat, une coiffure » : quatre cadres se remplissent, un par mot. Les deux derniers restent vides avec un point lumineux. Texte : ET LE TIEN ?
-11. « Envoie-nous » : logo Genesis Studio + WhatsApp.
+11. « Envoie-nous » : logo Genesis Studio + texte de fin.
 
 COULEURS
 Jaune du burger, rose des tresses, puis fond blanc cassé propre pour la fin.
@@ -115,14 +115,14 @@ SON
 Pioche seulement dans sons/banque/. Rire de la voix à découvert, sans musique. ludique.mp3 à partir de « Des tresses ». ping.mp3 sur le silence gêné. Mix final à -14 LUFS. Rends deux fichiers : out/g28-01.mp4 (complet) et out/g28-01-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « ÉCRIS-NOUS EN DM », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-01/legende.txt, puis commit et push sur genesis-2027.
@@ -136,7 +136,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [moqueur] « Bonjour, administrateur. » Bonjour !
 
-[joueur] Alors, qu'est-ce qu'on a ici ? Tes produits. Supprimés. Ton numéro WhatsApp ? Je mets le mien. Ta belle photo d'accueil ? Tiens, une chèvre.
+[joueur] Alors, qu'est-ce qu'on a ici ? Tes produits. Supprimés. Ton numéro ? Je mets le mien. Ta belle photo d'accueil ? Tiens, une chèvre.
 
 [plus bas] Et j'installe un petit plugin. Comme ça, même si tu changes ton mot de passe, je reviens.
 
@@ -148,7 +148,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [assuré] Chez Genesis Studio, on ferme la porte avant de peindre la maison. Formulaires vérifiés, accès protégés, sauvegardes.
 
-[chaleureux] Tu ne sais pas si ton site est solide ? Écris-nous sur WhatsApp, on le regarde avec toi. [clin d'œil] La chèvre reste dehors.
+[chaleureux] Tu ne sais pas si ton site est solide ? Laisse-nous un message privé, on le regarde avec toi. [clin d'œil] La chèvre reste dehors.
 ```
 ### Consigne de voix
 Voix d'homme, 30 ans, complice, un peu voyou au début : il chuchote, il s'amuse, il rit de surprise. Il redevient calme et sûr de lui à « Respire ».
@@ -156,7 +156,7 @@ Voix d'homme, 30 ans, complice, un peu voyou au début : il chuchote, il s'amuse
 ### Légende
 ```
 Mot de passe : n'importe quoi. Et ça marche 🐐
-Ton site, tu l'as déjà fait vérifier ?
+Un doute sur ton site ? Nos DM sont ouverts.
 
 #siteweb #cybersecurite #php #entrepreneur #cameroun
 ```
@@ -179,14 +179,14 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 2. « n'importe quoi » : les touches sautent en l'air. Dans le champ, on lit seulement des points. N'écris JAMAIS une vraie formule d'attaque à l'écran ni dans le code affiché.
 3. « Je suis dans ton site » : la porte de connexion s'ouvre comme une porte de coffre. Texte : JE SUIS DEDANS.
 4. « Bonjour, administrateur » : tableau de bord générique d'une boutique fictive, « Chez Ondine ».
-5. « Supprimés » : les produits tombent un par un dans un trou. Les chiffres du numéro WhatsApp se remplacent (numéros masqués par des ronds).
+5. « Supprimés » : les produits tombent un par un dans un trou. Les chiffres du numéro de la boutique se remplacent (numéros masqués par des ronds).
 6. « une chèvre » : la photo d'accueil devient une chèvre en 3D qui mâche le logo. Gros plan, elle nous regarde.
 7. « un petit plugin » : une petite boîte noire se branche sous le tableau de bord, une lumière rouge s'allume.
 8. « Respire » : lumière du plateau, on voit que le site est un décor de cinéma. Pancarte : FAUX SITE, VRAIE FAILLE.
 9. « cent cinquante sites » : 150 petites façades de sites en 3D. À « cinq mille », des fissures lumineuses s'ouvrent partout. Petit texte : Source : bilan publié par Cameroon Tribune, sept. 2026.
 10. « un formulaire PHP » : le formulaire est un portier qui dit oui à tout le monde, même à la chèvre.
 11. « on ferme la porte » : trois verrous claquent, un par mot : FORMULAIRES, ACCÈS, SAUVEGARDES.
-12. « Écris-nous » : logo Genesis Studio + WhatsApp. La chèvre colle son nez à la vitre, dehors.
+12. « Écris-nous » : logo Genesis Studio + texte de fin. La chèvre colle son nez à la vitre, dehors.
 
 COULEURS
 Bleu nuit et vert menthe pour l'intrusion, puis plateau de tournage clair et orangé dès « Respire ».
@@ -195,14 +195,14 @@ SON
 Pioche seulement dans sons/banque/. clavier.mp3 et touche.mp3 bien audibles. trap-sombre.mp3 bas, coupé net à « Respire ». impact.mp3 sur chaque verrou, minimal-tech.mp3 à la fin. Mix final à -14 LUFS. Rends deux fichiers : out/g28-02.mp4 (complet) et out/g28-02-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « LAISSE UN MESSAGE PRIVÉ », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-02/legende.txt, puis commit et push sur genesis-2027.
@@ -230,7 +230,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [satisfait] Là, tu t'arrêtes. Tu regardes.
 
-[chaleureux] Ton produit est bon et personne n'achète ? Ne change pas le produit. Appelle Genesis Studio. On est sur WhatsApp, et on adore les enquêtes.
+[chaleureux] Ton produit est bon et personne n'achète ? Ne change pas le produit. Raconte-nous l'affaire en DM. Chez Genesis Studio, on adore les enquêtes.
 ```
 ### Consigne de voix
 Voix d'homme, 45 ans, commissaire de vieux film policier, sérieux au point d'être drôle. Il rit d'un coup quand il trouve le coupable. Il finit chaleureux.
@@ -270,7 +270,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 9. « On reprend » : le bureau du commissaire s'ouvre comme un décor et devient un studio menthe. V003 plein écran.
 10. « à qui elle va plaire » : deux courtes phrases se posent près de la basket : POUR CEUX QUI MARCHENT. / ÉCRIS TA POINTURE.
 11. « Là, tu t'arrêtes » : une foule de pouces s'arrête en même temps.
-12. « Appelle Genesis Studio » : dossier refermé, tampon AFFAIRE CLASSÉE, logo Genesis Studio + WhatsApp.
+12. « Raconte-nous l'affaire » : dossier refermé, tampon AFFAIRE CLASSÉE, logo Genesis Studio + texte de fin.
 
 COULEURS
 Ambre et brun de vieux commissariat, puis menthe, corail et cobalt dès que la basket est bien filmée.
@@ -279,14 +279,14 @@ SON
 Pioche seulement dans sons/banque/. tick.mp3 lent, impact-grave-1.mp3 sur chaque tampon, cinematique.mp3 bas pendant l'enquête, ludique.mp3 dès le studio. Mix final à -14 LUFS. Rends deux fichiers : out/g28-03.mp4 (complet) et out/g28-03-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « RACONTE-NOUS EN DM », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-03/legende.txt, puis commit et push sur genesis-2027.
@@ -312,7 +312,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [fière] Le même restaurant, pensé par Genesis Studio. Tu vois la braise, tu vois la carte, tu commandes.
 
-[voyante] Je vois… un message de toi, sur WhatsApp. [rire] Allez, écris-nous.
+[voyante] Je vois… un message de toi, dans nos DM. [rire] Allez, écris-nous.
 ```
 ### Consigne de voix
 Voix de femme, 40 ans, fausse voyante de fête foraine, grands airs et petits rires. Elle retrouve une voix normale et franche à « Je ne suis pas voyante ».
@@ -348,7 +348,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 7. « deux cents applications » : 200 petites fenêtres, neuf sur dix s'allument en rouge corail. Petit texte : Source : audit de 200 applis publié sur arXiv, 2026.
 8. « poser les questions » : trois questions écrites à la main sur un carnet, une par phrase.
 9. « Le même restaurant » : la page se reconstruit autour du poisson : braises en mouvement, carte lisible, gros bouton COMMANDER. Restaurant fictif « Le Quai 12 ». Montre l'avant et l'après côte à côte pendant une seconde.
-10. « Je vois un message » : la boule se rallume, le logo Genesis Studio + WhatsApp apparaît dedans.
+10. « Je vois un message » : la boule se rallume, le logo Genesis Studio + texte de fin apparaît dedans.
 
 COULEURS
 Violet pendant dix secondes seulement, puis charbon chaud, orange braise et bleu mer.
@@ -357,14 +357,14 @@ SON
 Pioche seulement dans sons/banque/. magie-lumiere.mp3 et scintillement.mp3 au début, silence quand le poisson tombe (impact.mp3), afro-premium.mp3 pour le nouveau site. Mix final à -14 LUFS. Rends deux fichiers : out/g28-04.mp4 (complet) et out/g28-04-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « NOS DM SONT OUVERTS », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-04/legende.txt, puis commit et push sur genesis-2027.
@@ -390,7 +390,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [chaleureux] Ta fête, ton ouverture, ta promo : Genesis Studio te fait l'affiche, et la version qui bouge pour ton statut.
 
-[Père Noël] Écris-nous sur WhatsApp. Moi, je rentre dormir. Ho ho ho !
+[Père Noël] Écris-leur en DM. Moi, je rentre dormir. Ho ho ho !
 ```
 ### Consigne de voix
 Voix d'homme, grosse voix de Père Noël, joyeuse puis exaspérée, très drôle. Il fait aussi le narrateur avec sa voix normale, plus posée, comme s'il retirait la barbe.
@@ -428,7 +428,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 9. « Une image, une phrase, un numéro » : trois éléments se posent, un par mot. Nouvelle affiche superbe : un plat fumant, CE SOIR, 20 H, un faux numéro lisible.
 10. « C'est ce soir » : le Père Noël sort une fourchette.
 11. « la version qui bouge » : la fumée du plat se met à monter, l'affiche devient une vidéo de statut.
-12. « Écris-nous » : logo Genesis Studio + WhatsApp. En fond, le traîneau repart de travers.
+12. « Écris-leur en DM » : logo Genesis Studio + texte de fin. En fond, le traîneau repart de travers.
 
 COULEURS
 Rouge de Noël en petite touche seulement. Nuit bleu pétrole, affiche ratée multicolore, nouvelle affiche crème et vert sapin.
@@ -437,14 +437,14 @@ SON
 Pioche seulement dans sons/banque/. papier.mp3 pour chaque couche arrachée, tick.mp3 pour le chrono, carillon.mp3 pour le traîneau, ludique.mp3 dès « on enlève ». Mix final à -14 LUFS. Rends deux fichiers : out/g28-05.mp4 (complet) et out/g28-05-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « ÉCRIS-NOUS EN DM », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-05/legende.txt, puis commit et push sur genesis-2027.
@@ -470,7 +470,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [élan] Genesis Studio construit ces sites, et on les teste sur un téléphone normal. Pas seulement sur un gros ordinateur.
 
-[chaleureuse] Tu vends quoi ? Dis-le-nous sur WhatsApp. On te dit ce qu'on ferait tourner.
+[chaleureuse] Tu vends quoi ? Dis-le en commentaire. On te répond avec ce qu'on ferait tourner.
 ```
 ### Consigne de voix
 Voix de femme, 28 ans, émerveillée, presque à voix basse comme dans un musée. Un petit rire en voyant le vieux site, puis franche et simple.
@@ -516,14 +516,14 @@ SON
 Pioche seulement dans sons/banque/. whoosh-lent.mp3 calé sur le doigt, magie-lumiere.mp3 dans le tunnel, silence plat sur le vieux site, cinematique.mp3 dès les trois objets. Mix final à -14 LUFS. Rends deux fichiers : out/g28-06.mp4 (complet) et out/g28-06-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « TU VENDS QUOI ? COMMENTE », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-06/legende.txt, puis commit et push sur genesis-2027.
@@ -551,7 +551,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [chante] Genesis ! Oh, oh, oh, oh !
 
-[chaleureux] On est sur WhatsApp. Passe nous dire bonne année.
+[chaleureux] Nos DM sont ouverts. Passe nous dire bonne année.
 ```
 ### Consigne de voix
 Voix d'homme, 28 ans, ambianceur de fête, rythmée, qui chante presque. Laisse un petit temps après chaque « Oh, oh ! » pour que la foule réponde. Au milieu il se pose et parle vrai.
@@ -588,7 +588,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 8. « Tu nous racontes » : trois étapes sur une nappe de papier : un message, une feuille signée, un colis.
 9. « c'est qui, qui t'a fait ça ? » : toute la rue se tourne vers nous et tend l'oreille.
 10. « Genesis ! » : la foule lève les bras, les ballons éclatent, les lettres G E N E S I S tombent en rythme.
-11. « On est sur WhatsApp » : logo Genesis Studio + WhatsApp, la rue danse derrière.
+11. « Nos DM sont ouverts » : logo Genesis Studio + texte de fin, la rue danse derrière.
 
 COULEURS
 Une couleur par boutique : jaune, vert, corail, bleu ciel. Ciel clair du matin, confettis de papier.
@@ -597,14 +597,14 @@ SON
 Pioche seulement dans sons/banque/. afro-premium.mp3 forte pendant les « Oh, oh », baissée au milieu. foule.mp3 répond à chaque « Oh, oh ! ». pop.mp3 pour les ballons. Mix final à -14 LUFS. Rends deux fichiers : out/g28-07.mp4 (complet) et out/g28-07-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « NOS DM SONT OUVERTS », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-07/legende.txt, puis commit et push sur genesis-2027.
@@ -628,7 +628,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [maligne] Tu l'as vu tout de suite, hein ? « Prendre rendez-vous. »
 
-[chaleureuse] Si ton site fatigue les yeux, envoie le lien à Genesis Studio sur WhatsApp. On te dit franchement ce qu'on enlèverait. [rire] On a déjà les lunettes.
+[chaleureuse] Si ton site fatigue les yeux, envoie le lien à Genesis Studio en message privé. On te dit franchement ce qu'on enlèverait. [rire] On a déjà les lunettes.
 ```
 ### Consigne de voix
 Voix de femme, 30 ans, comédienne, elle surjoue la douleur, se perd, s'énerve gentiment, puis soupire de vrai soulagement. Très vivante.
@@ -636,7 +636,7 @@ Voix de femme, 30 ans, comédienne, elle surjoue la douleur, se perd, s'énerve 
 ### Légende
 ```
 Trouve le bouton. Bon courage 🕶️
-Tu connais un site comme ça ? Ne donne pas son nom 😅
+Ton site pique les yeux ? Envoie le lien en DM.
 
 #siteweb #webdesign #refontesite #creationsiteweb #entrepreneur
 ```
@@ -665,7 +665,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 8. « Un bleu calme. Un seul bouton orange » : les deux couleurs reviennent, posent leur mégaphone et prennent leur place.
 9. « Aaah » : la page respire, rien ne bouge pendant deux secondes.
 10. « Tu l'as vu tout de suite » : retour rapide sur l'ancien site, avant et après, puis le bouton PRENDRE RENDEZ-VOUS seul.
-11. « envoie le lien » : logo Genesis Studio + WhatsApp. Le perroquet porte maintenant les lunettes.
+11. « envoie le lien » : logo Genesis Studio + texte de fin. Le perroquet porte maintenant les lunettes.
 
 COULEURS
 Première moitié volontairement criarde, seconde moitié blanche, bleu doux, un seul orange.
@@ -674,14 +674,14 @@ SON
 Pioche seulement dans sons/banque/. glitch-1.mp3 et glitch-2.mp3 au début, toutes les pistes trop fortes ensemble, puis silence complet sur l'interrupteur. chaleureux.mp3 ensuite. Mix final à -14 LUFS. Rends deux fichiers : out/g28-08.mp4 (complet) et out/g28-08-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « ENVOIE TON LIEN EN DM », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-08/legende.txt, puis commit et push sur genesis-2027.
@@ -705,7 +705,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [rythmé] On recommence. Et un ! [surpris] Ah. C'est déjà ouvert.
 
-[chaleureux] Genesis Studio allège ton site, ou t'en construit un neuf. Fais le test : ouvre ton site et compte. [complice] Si tu arrives à quatre, écris-nous sur WhatsApp.
+[chaleureux] Genesis Studio allège ton site, ou t'en construit un neuf. Fais le test : ouvre ton site et compte. [complice] Si tu arrives à quatre, mets ton chiffre en commentaire, on s'en occupe.
 ```
 ### Consigne de voix
 Voix d'homme, 35 ans, prof de danse qui compte les temps, énergique et drôle. Il bâille vraiment. Il est sincèrement surpris à la fin.
@@ -742,7 +742,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 8. « un petit téléphone » : essai en haut d'une colline avec une seule barre de réseau.
 9. « Et un ! » : même plan que le 1. Le chiffre 1 n'a pas fini de tomber que la page est ouverte.
 10. « ouvre ton site et compte » : chrono vide face à nous. Texte : À TOI. COMPTE.
-11. « écris-nous » : le coureur franchit une ligne d'arrivée avec le logo Genesis Studio + WhatsApp.
+11. « mets ton chiffre » : le coureur franchit une ligne d'arrivée avec le logo Genesis Studio + texte de fin.
 
 COULEURS
 Piste d'athlétisme brique et ciel bleu, coureur jaune, frigo menthe.
@@ -751,14 +751,14 @@ SON
 Pioche seulement dans sons/banque/. frappe.mp3 sur chaque chiffre, silence total après « trois ». Le bâillement reste à découvert. ludique.mp3 pour la course, succes.mp3 à l'arrivée. Mix final à -14 LUFS. Rends deux fichiers : out/g28-09.mp4 (complet) et out/g28-09-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « TON CHIFFRE EN COMMENTAIRE », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-09/legende.txt, puis commit et push sur genesis-2027.
@@ -782,7 +782,7 @@ Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la 
 
 [vif] Genesis Studio fait le tour de la maison. On garde les utiles. On les met à jour. On raccompagne les autres. Ou on te construit un site sur mesure, avec juste les portes qu'il faut.
 
-[il frappe] Toc, toc, toc. [rire chaleureux] T'inquiète, cette fois, c'est nous. Ouvre-nous sur WhatsApp.
+[il frappe] Toc, toc, toc. [rire chaleureux] T'inquiète, cette fois, c'est nous. Ouvre-nous en DM.
 ```
 ### Consigne de voix
 Voix d'homme, 40 ans, conteur. Il joue le plugin avec une voix mielleuse et trop polie. Il accélère quand la maison se remplit. Fin souriante.
@@ -820,7 +820,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 9. « en quelques heures » : une horloge fait cinq tours, des ombres approchent du jardin. Reste drôle, pas effrayant.
 10. « le tour de la maison » : une lampe torche passe de pièce en pièce. Les utiles reçoivent un badge, les autres leur manteau.
 11. « juste les portes qu'il faut » : la maison se replie et devient petite, claire, solide.
-12. « cette fois, c'est nous » : même porte qu'au 1. Elle s'ouvre sur le logo Genesis Studio + WhatsApp.
+12. « cette fois, c'est nous » : même porte qu'au 1. Elle s'ouvre sur le logo Genesis Studio + texte de fin.
 
 COULEURS
 Maison de poupée en jaune, bleu canard et brique. Nuit étoilée douce dehors.
@@ -829,14 +829,14 @@ SON
 Pioche seulement dans sons/banque/. frappe.mp3 pour les coups à la porte, pop.mp3 pour chaque arrivée, pluie.mp3 une seconde, ludique.mp3 bas, vent-doux.mp3 pour la cave. Mix final à -14 LUFS. Rends deux fichiers : out/g28-10.mp4 (complet) et out/g28-10-sans-musique.mp4 (voix + bruitages).
 
 RÈGLES
-- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on écrit sur WhatsApp.
+- C'est une publicité pour Genesis Studio. Le problème se comprend dans les 3 premières secondes, la différence se VOIT, puis on invite à écrire en DM ou en commentaire, sur TikTok.
 - Rendu soigné, au niveau des vidéos g27-01 et g27-02 : vraies matières, vraie lumière, ombres, profondeur. Pas de dessin plat ni de formes pauvres.
 - Aucun prix, nulle part. N'importe aucune constante PRIX_ ou DELAI_.
 - Quatre mots maximum par écran, sauf l'accroche et les textes écrits dans le déroulé. Aucun texte dans les 380 pixels du bas ni les 150 du haut.
 - Sous-titres mot à mot, petits. N'affiche jamais les balises entre crochets.
 - Un changement visible au moins toutes les 2 secondes, sauf pendant les silences voulus.
 - Décor, typographie et transitions propres à cette vidéo. Aucune vraie marque, aucune vraie interface.
-- WhatsApp à la fin : +237 673 236 084, fixe pendant la dernière seconde.
+- Fin sur TikTok : le nom Genesis Studio et le texte « ÉCRIS-NOUS EN DM », fixes pendant la dernière seconde. Aucun numéro de téléphone ni autre application, à l'écran comme dans la légende. N'utilise pas FinGenesis tel quel s'il affiche le numéro. Pas de copie du logo ni des boutons de TikTok : une simple bulle de message dessinée par nous.
 
 AVANT DE ME LA DONNER
 Regarde les images à 0 s, 0,5 s, 1 s, 2 s et 3 s, puis une planche de toute la vidéo. L'accroche doit se comprendre sans le son. Corrige, écris videos/g28-10/legende.txt, puis commit et push sur genesis-2027.
