@@ -21,12 +21,12 @@ Série en cours : **g28**, 10 vidéos. Les voix off et les prompts de la série 
 
 ## Veo
 
-Veo sert dans chaque vidéo, y compris pour les visuels des sites 3D. Le code ajoute les textes, les écrans et les logos. Chaque plan est rangé dans `public/banque-veo/` et inscrit dans `public/banque-veo/BANQUE.md` avec son prompt. **Avant de demander un nouveau plan, cherche s'il en existe un qui convient.**
+Quota limité : seuls V009, V014, V016 et V021 sont prioritaires. Si un plan manque, on anime l'image Gemini du même numéro, ou on refait la scène en 3D dans le code, comme indiqué dans chaque prompt. Le code ajoute les textes, les écrans et les logos. Chaque plan est rangé dans `public/banque-veo/` et inscrit dans `public/banque-veo/BANQUE.md` avec son prompt. **Avant de demander un nouveau plan, cherche s'il en existe un qui convient.**
 
 ## Commande `#genesis N`
 
 1. Lis la section « Vidéo N ». Si elle n'existe pas encore, dis-le et arrête-toi.
-2. Vérifie les fichiers demandés. S'il en manque un, dis lequel et arrête-toi.
+2. Vérifie les fichiers demandés. Voix manquante : arrête-toi. Plan Veo manquant : utilise le repli indiqué dans le prompt.
 3. Composition `G28NN` dans `src/videos/g28/vNN/`, calée sur la voix. Fichiers dans `videos/g28-NN/`.
 4. Rends `out/g28-NN.mp4` et `out/g28-NN-sans-musique.mp4`, écris `videos/g28-NN/legende.txt`.
 5. Vérifie les images à 0, 0,5, 1, 2 et 3 s, puis une planche de toute la vidéo. Corrige, commit, push sur `genesis-2027`.
@@ -91,8 +91,13 @@ FICHIERS
 - public/g27-02/macro.mp4
 - public/banque-veo/V008-robe-corail.mp4
 - public/banque-veo/V003-basket-couleur.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V008 absent : pars de I008-robe-corail.png, puis ondule seulement le bas de la robe (déformation douce), lumière qui glisse sur les plis. Si l'image manque aussi, arrête-toi et dis-le-moi.
+- V003 absent : pars de I004-basket-menthe.png, puis découpe la basket, fais-la tourner légèrement, tomber et rebondir une fois, ombre recalculée. Si l'image manque aussi, arrête-toi et dis-le-moi.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -172,8 +177,13 @@ FICHIERS
 - videos/g28-02/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
 - public/banque-veo/V009-chevre-studio.mp4
 - public/banque-veo/V010-coffre-ouvert.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V009 absent : pars de I009-chevre-studio.png, puis mâchoire et oreille découpées en calques, inclinaison de la tête, zoom lent. Si l'image manque aussi, arrête-toi et dis-le-moi.
+- V010 absent : refais la porte de coffre en 3D dans le code, d'après l'image : volant, verrous, ouverture, lumière menthe. Image facultative : I010-coffre-ouvert.png.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -258,8 +268,13 @@ FICHIERS
 - public/banque-veo/I004-basket-menthe.png
 - public/banque-veo/I007-basket-photo-ratee.png
 - public/banque-veo/V011-lampe-interrogatoire.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V003 absent : pars de I004-basket-menthe.png, puis découpe la basket, fais-la tourner légèrement, tomber et rebondir une fois, ombre recalculée. Si l'image manque aussi, arrête-toi et dis-le-moi.
+- V011 absent : refais la lampe, la table et la chaise en 3D dans le code : balancement et ombres réelles. Image facultative : I011-lampe-interrogatoire.png.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -340,8 +355,13 @@ FICHIERS
 - videos/g28-04/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
 - public/banque-veo/V012-boule-violette.mp4
 - public/banque-veo/V013-poisson-braise.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V012 absent : pars de I012-boule-violette.png, puis garde l'image, ajoute la brume violette en code à l'intérieur de la boule, puis éteins-la. Si l'image manque aussi, arrête-toi et dis-le-moi.
+- V013 absent : pars de I013-poisson-braise.png, puis garde l'image, glisse lentement dessus, ajoute vapeur, étincelles et braises qui pulsent. Si l'image manque aussi, arrête-toi et dis-le-moi.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -420,8 +440,13 @@ FICHIERS
 - videos/g28-05/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
 - public/banque-veo/V014-pere-noel-perplexe.mp4
 - public/banque-veo/V015-table-reveillon.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V014 absent : pars de I014-pere-noel-perplexe.png, puis calques : sourcils, lunettes, barbe et corps séparés, rire en secousses, puis il se penche, neige en code. Si l'image manque aussi, arrête-toi et dis-le-moi.
+- V015 absent : pars de I015-table-reveillon.png, puis garde l'image, ajoute la vapeur et le vacillement des bougies en boucle. Si l'image manque aussi, arrête-toi et dis-le-moi.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -503,8 +528,14 @@ FICHIERS
 - public/banque-veo/V016-casque-eclate.mp4
 - public/banque-veo/V017-montre-mecanisme.mp4
 - public/banque-veo/V018-maison-construction.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V016 absent : refais le casque en 3D dans le code, d'après l'image, avec les six pièces qui s'écartent. Image facultative : I016-casque-eclate.png.
+- V017 absent : refais la montre en 3D dans le code : le cadran s'ouvre sur des engrenages dorés. Image facultative : I017-montre-mecanisme.png.
+- V018 absent : refais la maison en 3D dans le code : murs, vitres, toit et lumière arrivent l'un après l'autre. Image facultative : I018-maison-construction.png.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -585,8 +616,12 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 7 de la série g28, «
 FICHIERS
 - videos/g28-07/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
 - public/banque-veo/V019-rue-reveil.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V019 absent : refais la rue en 3D dans le code : quatre rideaux, quatre stores, confettis et ballons. Image facultative : I019-rue-reveil.png.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -663,8 +698,12 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 8 de la série g28, «
 FICHIERS
 - videos/g28-08/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
 - public/banque-veo/V020-perroquet-lunettes.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V020 absent : pars de I020-perroquet-lunettes.png, puis garde l'image, hoche la tête en calque, fais tomber les lunettes de soleil en code. Si l'image manque aussi, arrête-toi et dis-le-moi.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -741,8 +780,12 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 9 de la série g28, «
 FICHIERS
 - videos/g28-09/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
 - public/banque-veo/V021-coureur-frigo.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V021 absent : pars de I021-coureur-frigo.png, puis calques : corps, jambes et frigo séparés, course sur place, piste qui défile en code. Si l'image manque aussi, arrête-toi et dis-le-moi.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -820,8 +863,13 @@ FICHIERS
 - videos/g28-10/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
 - public/banque-veo/V022-porte-jaune.mp4
 - public/banque-veo/V023-maison-poupee.mp4
-S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
+S'il manque la voix, arrête-toi et dis-le-moi.
+
+SI UN PLAN VEO MANQUE (limite atteinte)
+Ne t'arrête pas. Prends son image dans public/banque-veo/ et anime-la toi-même, ou refais la scène en 3D si c'est indiqué, avec profondeur, lumière et ombres. Le résultat doit rester aussi soigné que le reste. Dis-moi à la fin quels plans tu as remplacés.
+- V022 absent : refais la porte en 3D dans le code : trois secousses, puis ouverture sur une lumière dorée. Image facultative : I022-porte-jaune.png.
+- V023 absent : pars de I023-maison-poupee.png, puis garde l'image éteinte et allume les pièces une par une en code, puis zoome vers la cave. Si l'image manque aussi, arrête-toi et dis-le-moi.
+Les plans Veo présents sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
