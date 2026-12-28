@@ -21,7 +21,7 @@ Série en cours : **g28**, 10 vidéos. Les voix off et les prompts de la série 
 
 ## Veo
 
-Seulement quand la vidéo en a besoin. Chaque plan est rangé dans `public/banque-veo/` et inscrit dans `public/banque-veo/BANQUE.md` avec son prompt. **Avant de demander un nouveau plan, cherche s'il en existe un qui convient.**
+Veo sert dans chaque vidéo, y compris pour les visuels des sites 3D. Le code ajoute les textes, les écrans et les logos. Chaque plan est rangé dans `public/banque-veo/` et inscrit dans `public/banque-veo/BANQUE.md` avec son prompt. **Avant de demander un nouveau plan, cherche s'il en existe un qui convient.**
 
 ## Commande `#genesis N`
 
@@ -89,7 +89,10 @@ FICHIERS
 - public/g27-01/V002-vertical.mp4
 - public/g27-02/tour.mp4
 - public/g27-02/macro.mp4
+- public/banque-veo/V008-robe-corail.mp4
+- public/banque-veo/V003-basket-couleur.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -105,7 +108,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 7. « On ne dit rien » : deux secondes sans texte ni musique. Un seul ping gêné.
 8. « Il passe » : le pouce chasse la photo.
 9. « ton produit est bon » : le carré flou devient net d'un coup, on découvre un beau plat dedans (V001, dernière image).
-10. « Un plat, une coiffure » : quatre cadres se remplissent, un par mot. Les deux derniers restent vides avec un point lumineux. Texte : ET LE TIEN ?
+10. « Un plat, une coiffure » : quatre plans plein écran, un par mot : V001, tour.mp4, V008, V003. Puis un cadre vide. Texte : ET LE TIEN ?
 11. « Envoie-nous » : logo Genesis Studio + texte de fin.
 
 COULEURS
@@ -167,8 +170,10 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 2 de la série g28, «
 
 FICHIERS
 - videos/g28-02/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V009-chevre-studio.mp4
+- public/banque-veo/V010-coffre-ouvert.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Aucun plan Veo : toutes les images sont faites en code.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -177,16 +182,16 @@ Composition G2802, dossier src/videos/g28/v02/. Tout est en français.
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 1. « Chut » : écran de connexion géant dans le noir bleu, une main gantée tape déjà à l'image 0. Texte : CHUT.
 2. « n'importe quoi » : les touches sautent en l'air. Dans le champ, on lit seulement des points. N'écris JAMAIS une vraie formule d'attaque à l'écran ni dans le code affiché.
-3. « Je suis dans ton site » : la porte de connexion s'ouvre comme une porte de coffre. Texte : JE SUIS DEDANS.
+3. « Je suis dans ton site » : V010 plein écran, la porte de coffre s'ouvre et on plonge dans la lumière menthe. Texte : JE SUIS DEDANS.
 4. « Bonjour, administrateur » : tableau de bord générique d'une boutique fictive, « Chez Ondine ».
 5. « Supprimés » : les produits tombent un par un dans un trou. Les chiffres du numéro de la boutique se remplacent (numéros masqués par des ronds).
-6. « une chèvre » : la photo d'accueil devient une chèvre en 3D qui mâche le logo. Gros plan, elle nous regarde.
+6. « une chèvre » : V009 remplace la photo d'accueil, d'abord dans la page, puis plein écran. Elle mâche et nous fixe.
 7. « un petit plugin » : une petite boîte noire se branche sous le tableau de bord, une lumière rouge s'allume.
 8. « Respire » : lumière du plateau, on voit que le site est un décor de cinéma. Pancarte : FAUX SITE, VRAIE FAILLE.
 9. « cent cinquante sites » : 150 petites façades de sites en 3D. À « cinq mille », des fissures lumineuses s'ouvrent partout. Petit texte : Source : bilan publié par Cameroon Tribune, sept. 2026.
 10. « un formulaire PHP » : le formulaire est un portier qui dit oui à tout le monde, même à la chèvre.
 11. « on ferme la porte » : trois verrous claquent, un par mot : FORMULAIRES, ACCÈS, SAUVEGARDES.
-12. « Écris-nous » : logo Genesis Studio + texte de fin. La chèvre colle son nez à la vitre, dehors.
+12. « Écris-nous » : logo Genesis Studio + texte de fin. La chèvre (V009) nous regarde derrière une vitre, dehors.
 
 COULEURS
 Bleu nuit et vert menthe pour l'intrusion, puis plateau de tournage clair et orangé dès « Respire ».
@@ -252,18 +257,20 @@ FICHIERS
 - public/banque-veo/V003-basket-couleur.mp4
 - public/banque-veo/I004-basket-menthe.png
 - public/banque-veo/I007-basket-photo-ratee.png
+- public/banque-veo/V011-lampe-interrogatoire.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
 Composition G2803, dossier src/videos/g28/v03/. Tout est en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. « Qui a tué la vente ? » : une lampe d'interrogatoire se balance violemment à l'image 0 et éclaire par à-coups un ticket de caisse vide au sol, entouré à la craie. Texte : QUI A TUÉ LA VENTE ?
+1. « Qui a tué la vente ? » : V011 plein écran dès l'image 0, la lampe se balance. Un ticket de caisse vide, ajouté en code, est posé sur la table et suit la lumière. Texte : QUI A TUÉ LA VENTE ?
 2. « La victime » : I004 sous une bâche transparente qu'on soulève. Un compteur affiche 0.
 3. « Premier suspect » : mur d'identification avec des lignes de taille. La basket avance, lumière franche. Tampon : INNOCENT.
 4. « les clients » : une rangée de silhouettes avec des sacs de courses pleins. Tampon : INNOCENTS.
-5. « Troisième suspect » : silhouette rectangulaire dans l'ombre, elle avance pas à pas.
+5. « Troisième suspect » : V011 encore, la lampe ralentit. Une silhouette rectangulaire avance dans l'ombre.
 6. « C'est lui ! » : projecteur en pleine figure, c'est I007. Texte : LA PHOTO !
 7. « Floue, la nuit, le carrelage » : trois ficelles rouges relient les défauts sur un tableau d'enquête.
 8. « un complice » : une petite bulle « disponible » essaie de sortir du cadre sur la pointe des pieds.
@@ -331,23 +338,25 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 4 de la série g28, «
 
 FICHIERS
 - videos/g28-04/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V012-boule-violette.mp4
+- public/banque-veo/V013-poisson-braise.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Aucun plan Veo : toutes les images sont faites en code.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
 Composition G2804, dossier src/videos/g28/v04/. Tout est en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. « Ne me montre pas » : une main baguée se plaque sur l'écran à l'image 0. Boule de cristal en 3D derrière. Texte : JE DEVINE TON SITE.
-2. « du violet » : la boule se remplit d'un dégradé violet qui déborde partout. C'est le SEUL moment de toute la série où le violet est permis.
+1. « Ne me montre pas » : V012 plein écran dès l'image 0, la boule est claire et vide. Un écran retourné glisse derrière elle. Texte : JE DEVINE TON SITE.
+2. « du violet » : la brume violette de V012 monte, puis le dégradé déborde sur tout l'écran. C'est le SEUL moment de toute la série où le violet est permis.
 3. « trois cartes » : trois cartes identiques sortent de la boule comme des cartes de tarot. On les retourne : la même icône trois fois.
 4. « un grand titre » : la phrase vide s'affiche. Le décor recule : cinquante sites identiques alignés à l'infini.
-5. « poisson braisé » : un vrai poisson en 3D tombe sur la page et casse les trois cartes. Texte : ET LE POISSON ?
-6. « Je ne suis pas voyante » : elle éteint la boule comme une lampe de chevet. Lumière normale.
+5. « poisson braisé » : V013 déchire la page et les trois cartes, plein écran, avec son grésillement. Texte : ET LE POISSON ?
+6. « Je ne suis pas voyante » : la boule de V012 s'éteint d'un clic. Lumière normale.
 7. « deux cents applications » : 200 petites fenêtres, neuf sur dix s'allument en rouge corail. Petit texte : Source : audit de 200 applis publié sur arXiv, 2026.
 8. « poser les questions » : trois questions écrites à la main sur un carnet, une par phrase.
-9. « Le même restaurant » : la page se reconstruit autour du poisson : braises en mouvement, carte lisible, gros bouton COMMANDER. Restaurant fictif « Le Quai 12 ». Montre l'avant et l'après côte à côte pendant une seconde.
+9. « Le même restaurant » : la page se reconstruit autour de V013, qui tourne en fond d'accueil : braises en mouvement, carte lisible, gros bouton COMMANDER. Restaurant fictif « Le Quai 12 ». Montre l'avant et l'après côte à côte pendant une seconde.
 10. « Je vois un message » : la boule se rallume, le logo Genesis Studio + texte de fin apparaît dedans.
 
 COULEURS
@@ -409,25 +418,27 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 5 de la série g28, «
 
 FICHIERS
 - videos/g28-05/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V014-pere-noel-perplexe.mp4
+- public/banque-veo/V015-table-reveillon.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Aucun plan Veo : toutes les images sont faites en code.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
 Composition G2805, dossier src/videos/g28/v05/. Tout est en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. « Ho ho ho ! » : deux grosses bottes atterrissent devant un mur à l'image 0, la neige gicle. Père Noël en illustration 3D ronde, à nous, sans ressembler à une marque connue. Texte : HO HO… HO ?
+1. « Ho ho ho ! » : V014 plein écran dès l'image 0, il éclate de rire, puis se fige. Cale son changement de visage sur le troisième « ho ». Sa bouche ne parle pas : la voix est sa pensée. Texte : HO HO… HO ?
 2. « C'est quoi, ça ? » : contrechamp, une affiche monstrueuse : huit polices, ballons, flammes, étoiles, photos découpées. Fête fictive « Le Réveillon de Tonton Max ».
 3. « huit écritures » : les huit polices se disputent et se poussent. Compteur : 8.
-4. « comme une fourmi » : il sort une loupe. Le numéro est porté par une vraie fourmi. Le numéro reste illisible.
+4. « comme une fourmi » : une loupe balaie l'affiche. Le numéro est porté par une vraie fourmi. Le numéro reste illisible.
 5. « Derrière le ballon » : il pousse le ballon, la date tombe.
 6. « J'ai livré le monde » : globe qui tourne, traîneau en surchauffe, retour devant le mur, toujours perdu.
 7. « deux ou trois secondes » : un passant traverse, un chrono s'arrête à 2,6 s. Il n'a rien retenu.
 8. « on enlève » : à chaque « encore », une couche de l'affiche s'arrache avec un vrai bruit de papier.
-9. « Une image, une phrase, un numéro » : trois éléments se posent, un par mot. Nouvelle affiche superbe : un plat fumant, CE SOIR, 20 H, un faux numéro lisible.
-10. « C'est ce soir » : le Père Noël sort une fourchette.
-11. « la version qui bouge » : la fumée du plat se met à monter, l'affiche devient une vidéo de statut.
+9. « Une image, une phrase, un numéro » : trois éléments se posent, un par mot. Nouvelle affiche superbe, avec V015 en fond et le texte dans son espace vide : CE SOIR, 20 H, un faux numéro lisible.
+10. « C'est ce soir » : retour sur V014, la fin du plan, avec une fourchette dessinée au premier plan.
+11. « la version qui bouge » : l'affiche était figée sur la première image de V015. Le plan démarre, la vapeur monte : elle devient une vidéo.
 12. « Écris-leur en DM » : logo Genesis Studio + texte de fin. En fond, le traîneau repart de travers.
 
 COULEURS
@@ -489,22 +500,25 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 6 de la série g28, «
 
 FICHIERS
 - videos/g28-06/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V016-casque-eclate.mp4
+- public/banque-veo/V017-montre-mecanisme.mp4
+- public/banque-veo/V018-maison-construction.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Aucun plan Veo : toutes les images sont faites en code.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
 Composition G2806, dossier src/videos/g28/v06/. Tout est en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. « Waouh » : un casque audio en 3D (forme à nous, sans marque) fonce vers la caméra et s'arrête à un centimètre, image 0. Texte : WAOUH.
-2. « Pose ton doigt » : un doigt apparaît, une fine barre de défilement à droite. Tout ce qui suit bouge exactement avec ce doigt : s'il s'arrête, tout s'arrête.
-3. « le casque s'ouvre » : vue éclatée, les pièces s'écartent, trois petites étiquettes : MOUSSE, AIMANT, MEMBRANE.
-4. « à l'intérieur » : la caméra traverse la membrane, tunnel de lumière. Le son devient sourd, puis immense.
+1. « Waouh » : V016, le casque entier, fonce vers nous (zoom léger) dès l'image 0. Texte : WAOUH.
+2. « Pose ton doigt » : un doigt apparaît, une fine barre de défilement à droite. Sors V016, V017 et V018 en suites d'images et fais-les avancer avec la position du doigt, comme sur un vrai site : s'il s'arrête, tout s'arrête ; s'il remonte, l'image recule.
+3. « le casque s'ouvre » : V016 s'ouvre pièce par pièce avec le doigt, trois petites étiquettes : MOUSSE, AIMANT, MEMBRANE.
+4. « à l'intérieur » : sur la dernière image de V016, on avance dans la membrane, puis tunnel de lumière en code. Le son devient sourd, puis immense.
 5. « c'est un site web » : zoom arrière, tout cela se passait dans un navigateur générique, sur un téléphone. Texte : C'EST UN SITE.
 6. « le tien » : un vieux site gris de 2015 : menu serré, photo étirée, blocs. Le doigt fait défiler, rien ne se passe. Boutique fictive « Horizon Déco ».
 7. « les deux le même soir » : les deux téléphones côte à côte sur une table de nuit. L'un éclaire toute la chambre, l'autre s'éteint.
-8. « une montre, une maison, une voiture » : trois objets 3D, un par phrase, chacun s'ouvre, se construit ou tourne avec le doigt.
+8. « une montre, une maison, une voiture » : V017 puis V018, un par phrase, chacun avance avec le doigt. La voiture est faite en 3D par le code et tourne avec le doigt.
 9. « on te le dit » : un interrupteur 3D : OUI / NON. Il se pose sur NON, puis un clin d'œil.
 10. « un téléphone normal » : le même site tourne sur un téléphone à l'écran rayé.
 11. « Tu vends quoi ? » : un socle vide tourne avec le doigt. Logo Genesis Studio + texte de fin.
@@ -570,8 +584,9 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 7 de la série g28, «
 
 FICHIERS
 - videos/g28-07/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V019-rue-reveil.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Aucun plan Veo : toutes les images sont faites en code.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -579,7 +594,7 @@ Composition G2807, dossier src/videos/g28/v07/. Tout est en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 1. « Oh, oh, oh, oh ! » : trois enseignes de boutiques sautent en rythme à l'image 0, une par « oh ». Texte géant qui rebondit : OH OH OH !
-2. « Bonne année » : toute une rue commerçante en 3D se réveille, stores qui s'ouvrent en rythme, 2027 en ballons.
+2. « Bonne année » : V019 plein écran, les rideaux se lèvent en rythme avec la voix. 2027 en ballons ajouté en code.
 3. « une affiche » : une affiche se déroule du ciel sur une façade. Texte : T'INQUIÈTE.
 4. « une vidéo » : un mur entier devient un écran, un plat fume dedans.
 5. « Un site, une application, une boutique » : trois portes claquent en rythme : page web, téléphone, panier.
@@ -588,7 +603,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 8. « Tu nous racontes » : trois étapes sur une nappe de papier : un message, une feuille signée, un colis.
 9. « c'est qui, qui t'a fait ça ? » : toute la rue se tourne vers nous et tend l'oreille.
 10. « Genesis ! » : la foule lève les bras, les ballons éclatent, les lettres G E N E S I S tombent en rythme.
-11. « Nos DM sont ouverts » : logo Genesis Studio + texte de fin, la rue danse derrière.
+11. « Nos DM sont ouverts » : logo Genesis Studio + texte de fin, la fin de V019 et ses confettis derrière.
 
 COULEURS
 Une couleur par boutique : jaune, vert, corail, bleu ciel. Ciel clair du matin, confettis de papier.
@@ -647,8 +662,9 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 8 de la série g28, «
 
 FICHIERS
 - videos/g28-08/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V020-perroquet-lunettes.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Aucun plan Veo : toutes les images sont faites en code.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -659,13 +675,13 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 2. « mes lunettes de soleil » : des lunettes tombent devant la caméra, tout devient plus sombre.
 3. « Du rouge, du vert » : la caméra se faufile entre les blocs, chaque couleur la bouscule au moment du mot.
 4. « c'est un bouton, ça ? » : le curseur clique partout, rien ne répond. erreur.mp3.
-5. « un perroquet » : un perroquet en 3D sort d'un cadre à paillettes, posé sur un compteur de visites. Cabinet fictif « Docteur Sourire ».
+5. « un perroquet » : V020 sort d'un cadre à paillettes, posé sur un compteur de visites. Cabinet fictif « Docteur Sourire ».
 6. « Une couleur, ça doit servir » : les couleurs deviennent des petits personnages qui crient tous dans des mégaphones.
 7. « On éteint tout » : une main baisse un gros interrupteur. Noir une demi-seconde, puis blanc très doux.
 8. « Un bleu calme. Un seul bouton orange » : les deux couleurs reviennent, posent leur mégaphone et prennent leur place.
 9. « Aaah » : la page respire, rien ne bouge pendant deux secondes.
 10. « Tu l'as vu tout de suite » : retour rapide sur l'ancien site, avant et après, puis le bouton PRENDRE RENDEZ-VOUS seul.
-11. « envoie le lien » : logo Genesis Studio + texte de fin. Le perroquet porte maintenant les lunettes.
+11. « envoie le lien » : logo Genesis Studio + texte de fin. Fin de V020 : le perroquet porte les lunettes.
 
 COULEURS
 Première moitié volontairement criarde, seconde moitié blanche, bleu doux, un seul orange.
@@ -724,8 +740,9 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 9 de la série g28, «
 
 FICHIERS
 - videos/g28-09/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V021-coureur-frigo.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Aucun plan Veo : toutes les images sont faites en code.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
@@ -736,8 +753,8 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 2. « une page blanche » : la caméra entre dans son téléphone : désert blanc, un rond qui tourne au loin.
 3. « Tourne… tourne » : le rond ralentit, une toile d'araignée s'y accroche.
 4. « plus d'une personne sur deux » : une file de dix personnes sur un quai, plus de la moitié descend. Petit texte : Source : Google, 2017.
-5. « Il porte » : le site est un petit coureur carré en 3D. On empile sur son dos une télé, un panneau géant, douze gadgets.
-6. « un frigo » : le frigo tombe en dernier, il court quand même, au ralenti, héroïque. Texte : AVEC UN FRIGO.
+5. « Il porte » : le site devient le petit coureur jaune. Des objets en code lui tombent dessus : une télé, un panneau géant, douze gadgets.
+6. « un frigo » : V021 plein écran, il court avec le frigo, au ralenti, héroïque. Texte : AVEC UN FRIGO.
 7. « on pose le frigo » : un objet enlevé par phrase, il se redresse à chaque fois.
 8. « un petit téléphone » : essai en haut d'une colline avec une seule barre de réseau.
 9. « Et un ! » : même plan que le 1. Le chiffre 1 n'a pas fini de tomber que la page est ouverte.
@@ -801,26 +818,28 @@ Lis CLAUDE.md puis GENESIS-2027.md. Produis la vidéo n° 10 de la série g28, �
 
 FICHIERS
 - videos/g28-10/voix.wav : la voix off (texte exact dans GENESIS-2027.md)
+- public/banque-veo/V022-porte-jaune.mp4
+- public/banque-veo/V023-maison-poupee.mp4
 S'il manque un fichier, arrête-toi et dis-moi lequel. Ne le remplace pas.
-Aucun plan Veo : toutes les images sont faites en code.
+Les plans Veo sont les images fortes de la vidéo : montre-les plein écran, nets, avec leur propre son quand il est bon. Vérifie leur format. S'ils sont en paysage, recadre-les en 9:16 sans les déformer. Tous les textes, écrans et logos sont ajoutés en code par-dessus.
 
 FORMAT
 1080 x 1920, 30 images par seconde, durée = la voix + 1,5 s.
 Composition G2810, dossier src/videos/g28/v10/. Tout est en français.
 
 DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
-1. « Toc, toc, toc » : une porte jaune plein écran tremble à chaque coup dès l'image 0. Un œil dans le judas. Texte : TOC TOC TOC.
-2. « C'est le plugin » : la porte s'ouvre : une petite boîte souriante en cravate, avec une prise électrique à la place des pieds.
+1. « Toc, toc, toc » : V022 plein écran dès l'image 0. Cale les trois coups de la porte sur les trois « toc » (ajuste la vitesse, pas la voix). Texte : TOC TOC TOC.
+2. « C'est le plugin » : V022 s'ouvre. Dans l'embrasure, ajoutée en code : une petite boîte souriante en cravate, avec une prise électrique à la place des pieds.
 3. « un double de tes clés » : il sort en reculant, on voit la clé briller dans son dos.
 4. « pour les photos, pour la météo » : ils arrivent en file, l'un avec un appareil photo, l'autre avec son nuage de pluie personnel.
 5. « Tu vends des chaussures ! » : il pleut dans la boutique de chaussures.
-6. « Vingt plugins » : maison en coupe, pleine à craquer, vingt clés pendent au mur. Compteur : 20.
-7. « celui de 2019 » : il dort dans la cave, couvert de poussière, la fenêtre grande ouverte derrière lui.
+6. « Vingt plugins » : V023, la maison s'allume pièce par pièce, pleine à craquer, vingt clés pendent au mur. Compteur : 20.
+7. « celui de 2019 » : la fin de V023 avance vers la cave, fenêtre grande ouverte. Le vieux plugin y dort, ajouté en code.
 8. « neuf sur dix » : dix fenêtres s'ouvrent, neuf ont une clé de plugin. Petit texte : Source : Patchstack, 2026.
 9. « en quelques heures » : une horloge fait cinq tours, des ombres approchent du jardin. Reste drôle, pas effrayant.
 10. « le tour de la maison » : une lampe torche passe de pièce en pièce. Les utiles reçoivent un badge, les autres leur manteau.
 11. « juste les portes qu'il faut » : la maison se replie et devient petite, claire, solide.
-12. « cette fois, c'est nous » : même porte qu'au 1. Elle s'ouvre sur le logo Genesis Studio + texte de fin.
+12. « cette fois, c'est nous » : V022 de nouveau. La lumière dorée s'ouvre sur le logo Genesis Studio + texte de fin.
 
 COULEURS
 Maison de poupée en jaune, bleu canard et brique. Nuit étoilée douce dehors.
