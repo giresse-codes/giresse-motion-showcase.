@@ -4,12 +4,12 @@ Plans propres, colorés, sans texte, sans logo, sans visage. On les réutilise. 
 
 | Numéro | Fichier | Ce qu'on voit | Vidéos | État |
 |---|---|---|---|---|
-| V001 | `V001-burger-couches-jaune.mp4` | Les couches se séparent puis se remettent en place, fond jaune | 1, puis toute vidéo restaurant | prêt (paysage 1280x720, 10 s) ; version verticale : `public/g27-01/V001-vertical.mp4` |
-| V002 | `V002-burger-fromage-corail.mp4` | Fromage qui coule et vapeur, très près, fond corail | 1, 10 | prêt (paysage 1280x720, 10 s) ; version verticale : `public/g27-01/V002-vertical.mp4` |
-| V003 | `V003-basket-couleur.mp4` | Une basket sans marque, fond vif | 4, 12 | à générer |
-| V004 | `V004-jus-eclaboussure.mp4` | Jus de mangue et éclaboussure au ralenti | 6, 10 | à générer |
-| V005 | `V005-seau-cinema.mp4` | Un seau en plastique filmé comme une star | 14 | à générer |
-| V006 | `V006-jus-matiere.mp4` | Matière orange très près, utilisable en boucle | 6 | à générer |
+| V001 | `V001-burger-couches-jaune.mp4` | Les couches se séparent puis se remettent en place, fond jaune | g27-01, g28-01 | prêt (paysage 1280x720, 10 s) ; version verticale : `public/g27-01/V001-vertical.mp4` |
+| V002 | `V002-burger-fromage-corail.mp4` | Fromage qui coule et vapeur, très près, fond corail | g27-01, g28-01 | prêt (paysage 1280x720, 10 s) ; version verticale : `public/g27-01/V002-vertical.mp4` |
+| V003 | `V003-basket-couleur.mp4` | Une basket sans marque, fond vif | g28-03 | à générer |
+| V004 | `V004-jus-eclaboussure.mp4` | Jus de mangue et éclaboussure au ralenti | en réserve | à générer |
+| V005 | `V005-seau-cinema.mp4` | Un seau en plastique filmé comme une star | en réserve | à générer |
+| V006 | `V006-jus-matiere.mp4` | Matière orange très près, utilisable en boucle | en réserve | à générer |
 
 Images : `I001-burger-jaune.png`, `I002-burger-corail.png`, `I003-burger-photo-ratee.png`.
 
@@ -100,4 +100,9 @@ Use the attached image as the exact first frame. Vertical 9:16, 8 seconds, one c
 5-6 s: one single large drop falls into the bucket, a small splash rises just above the rim.
 6-8 s: the rain stops, the camera stops, the bucket stands still, the last circles fade on the ground.
 The bucket never moves, never tips over, and keeps the same cobalt blue and the same shape. The sky stays orange and pink. No lightning, no fire, no person, no hand, no animal, no building, no text, no logo. Audio: light rain, one deep drop falling into a plastic bucket, no music, no voice.
+```
+
+### Image I007, I007-basket-photo-ratee.png (Gemini, avec I004 en référence)
+```
+Use the attached sneaker image as reference: same shoe, same white leather, same coral heel, same cobalt laces. Turn it into a bad, hurried phone photo, vertical 9:16. The single shoe lies slightly tilted on a beige tiled floor, at night, lit only by a harsh phone flash that burns the white leather and throws a hard black shadow. The whole photo is a little blurry from hand shake, tilted by 7 degrees, dull greenish colors. At the bottom left edge, the tip of a bare adult foot in a plastic sandal enters the frame by mistake. A broom handle leans in the background. The shoe itself is clean and new, only the photo is bad. No logo, no brand sign, no text, no face, no person visible except the tip of the foot.
 ```
