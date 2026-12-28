@@ -507,7 +507,7 @@ DÉROULÉ, calé sur les mots de la voix (jamais sur des secondes fixes)
 8. « une montre, une maison, une voiture » : trois objets 3D, un par phrase, chacun s'ouvre, se construit ou tourne avec le doigt.
 9. « on te le dit » : un interrupteur 3D : OUI / NON. Il se pose sur NON, puis un clin d'œil.
 10. « un téléphone normal » : le même site tourne sur un téléphone à l'écran rayé.
-11. « Tu vends quoi ? » : un socle vide tourne avec le doigt. Logo Genesis Studio + WhatsApp.
+11. « Tu vends quoi ? » : un socle vide tourne avec le doigt. Logo Genesis Studio + texte de fin.
 
 COULEURS
 Casque blanc et orange sur fond vert d'eau. Vieux site gris. Montre dorée, maison terre cuite, voiture bleue. Aucun fond noir.
